@@ -41,21 +41,41 @@ class Argos:
         return any(e.get("from_code") == src and e.get("to_code") == tgt for e in self._index())
 
     def _install(self, src, tgt):
-        target = os.path.join(self.dir, "%s_%s" % (src, tgt))
-        if os.path.isdir(target) and os.listdir(target):
-            return target
+        """Installiert das Modell. Bevorzugt Versionen mit SentencePiece (zuverlässiger als BPE)."""
+        marker = os.path.join(self.dir, "%s_%s.choice" % (src, tgt))
+        if os.path.exists(marker):
+            with open(marker) as f:
+                d = f.read().strip()
+            if os.path.isdir(d):
+                return d
         cands = [e for e in self._index() if e.get("from_code") == src and e.get("to_code") == tgt]
         if not cands:
             raise RuntimeError("kein Modell %s→%s" % (src, tgt))
         cands.sort(key=lambda e: [int(x) for x in re.findall(r"\d+", e.get("package_version", "0"))], reverse=True)
-        last = None
-        for link in cands[0].get("links", []):
-            try:
-                data = _get(link, 600)
-                zipfile.ZipFile(io.BytesIO(data)).extractall(target)
+        fallback, last = None, None
+        for c in cands:
+            target = os.path.join(self.dir, "%s_%s_v%s" % (src, tgt, c.get("package_version", "0")))
+            if not (os.path.isdir(target) and os.listdir(target)):
+                ok = False
+                for link in c.get("links", []):
+                    try:
+                        zipfile.ZipFile(io.BytesIO(_get(link, 600))).extractall(target)
+                        ok = True
+                        break
+                    except Exception as e:
+                        last = e
+                if not ok:
+                    continue
+            names = [f.lower() for _, _, fs in os.walk(target) for f in fs]
+            if any((n.endswith(".model") or n.endswith(".spm")) and n != "bpe.model" for n in names):
+                with open(marker, "w") as f:
+                    f.write(target)
                 return target
-            except Exception as e:  # nächsten Spiegel probieren
-                last = e
+            fallback = fallback or target
+        if fallback:
+            with open(marker, "w") as f:
+                f.write(fallback)
+            return fallback
         raise RuntimeError("Download %s→%s fehlgeschlagen: %s" % (src, tgt, last))
 
     def _load(self, src, tgt):
@@ -106,7 +126,9 @@ class Argos:
         for i in range(0, len(texts), 32):
             chunk = texts[i:i + 32]
             toks = [enc(t) for t in chunk]
-            res = tr.translate_batch(toks, beam_size=3, max_decoding_length=200, replace_unknowns=True)
+            mx = min(256, 3 * max(len(t) for t in toks) + 10)
+            res = tr.translate_batch(toks, beam_size=3, max_decoding_length=mx, replace_unknowns=True,
+                                     repetition_penalty=1.15, no_repeat_ngram_size=4)
             out += [dec(r.hypotheses[0]).strip() for r in res]
         return out
 
@@ -117,6 +139,21 @@ class Argos:
             return self._pair(texts, src, tgt)
         mid = self._pair(texts, src, "en") if src != "en" else texts   # über Englisch
         return self._pair(mid, "en", tgt)
+
+
+REPEAT_RE = re.compile(r"(.{3,}?)\1{3,}")
+MODEL_TAG = {"es": "2", "id": "2"}   # erhöhen, wenn ein Modell getauscht wird -> alte Übersetzungen verwerfen
+
+
+def plausible(src, out):
+    """Verwirft offensichtlich kaputte Übersetzungen (Endlosschleifen, viel zu lang, leer)."""
+    if not out or len(out) < 2:
+        return False
+    if len(out) > 3 * len(src) + 40:
+        return False
+    if REPEAT_RE.search(out.replace(" ", "")):
+        return False
+    return True
 
 
 def _clean(s):
@@ -134,7 +171,7 @@ def translate_payload(payload, sources, cache_path, model_dir, budget_s=420, log
     except Exception:
         cache = {}
     today = date.today().isoformat()
-    key = lambda l, t: l + "|" + hashlib.sha1(t.encode("utf-8")).hexdigest()[:16]
+    key = lambda l, t: l + MODEL_TAG.get(l, "") + "|" + hashlib.sha1(t.encode("utf-8")).hexdigest()[:16]
 
     # Aufgaben: 1. nicht-englische Überschriften, 2. deren Teaser, 3. englische Überschriften (für Suche/Themen)
     jobs = {1: {}, 2: {}, 3: {}}
@@ -148,7 +185,7 @@ def translate_payload(payload, sources, cache_path, model_dir, budget_s=420, log
             fields.append(("desc", "deDesc", 2))
         for fsrc, fdst, prio in fields:
             k = key(l, it[fsrc])
-            if k in cache:
+            if k in cache and cache[k].get("t") and plausible(it[fsrc], cache[k]["t"]):
                 it[fdst] = cache[k]["t"]
                 cache[k]["u"] = today
                 hits += 1
@@ -156,7 +193,7 @@ def translate_payload(payload, sources, cache_path, model_dir, budget_s=420, log
                 jobs[prio].setdefault(l, []).append((it, fsrc, fdst, k))
 
     eng = None
-    done = errors = 0
+    done = errors = rejected = 0
     for prio in (1, 2, 3):
         for l, lst in jobs[prio].items():
             if time.time() - t0 > budget_s:
@@ -174,6 +211,9 @@ def translate_payload(payload, sources, cache_path, model_dir, budget_s=420, log
                         res[a] = _clean(b)
                 for it, fsrc, fdst, k in lst:
                     v = res.get(it[fsrc])
+                    if v and not plausible(it[fsrc], v):
+                        rejected += 1
+                        v = None
                     if v:
                         it[fdst] = v
                         cache[k] = {"t": v, "u": today}
@@ -188,5 +228,13 @@ def translate_payload(payload, sources, cache_path, model_dir, budget_s=420, log
     with open(cache_path, "w", encoding="utf-8") as f:
         json.dump(cache, f, ensure_ascii=False)
     open_jobs = sum(len(v) for p in jobs.values() for v in p.values()) - done
-    log("Übersetzung: %d neu, %d aus Zwischenspeicher, %d offen, %.0f s" % (done, hits, max(0, open_jobs), time.time() - t0))
+    log("Übersetzung: %d neu, %d aus Zwischenspeicher, %d offen, %d verworfen, %.0f s" % (done, hits, max(0, open_jobs), rejected, time.time() - t0))
+    # Stichprobe je Sprache fürs Protokoll
+    shown = {}
+    for it in payload["items"]:
+        l = lang.get(it["src"], "de")
+        if l in ("de", "en") or shown.get(l, 0) >= 3:
+            continue
+        shown[l] = shown.get(l, 0) + 1
+        log("  [%s] %s  →  %s" % (l, it["title"][:90], (it.get("de") or "(Original)")[:90]))
     return {"neu": done, "cache": hits, "offen": max(0, open_jobs), "fehler": errors}
