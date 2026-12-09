@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "7,37 * * * *"     # alle 30 Minuten
   workflow_dispatch:           # manuell über "Run workflow"
+    inputs:
+      keepalive_test:
+        description: "Keepalive-Commit sofort testen"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -14,7 +19,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -43,3 +48,34 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # GitHub schaltet zeitgesteuerte Workflows nach 60 Tagen ohne Aktivität im Repo ab.
+  # Dieser Job sorgt dafür, dass das nie passiert:
+  # - Liegt der letzte Commit 30 Tage oder länger zurück, legt er einen kleinen Keepalive-Commit an.
+  # - Zusätzlich aktiviert er den Workflow vorsorglich erneut.
+  keepalive:
+    if: github.event_name == 'schedule' || inputs.keepalive_test
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Workflow aktiv halten
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.keepalive_test }}
+        run: |
+          last=$(git log -1 --format=%ct)
+          days=$(( ($(date +%s) - last) / 86400 ))
+          echo "Letzter Commit vor $days Tagen"
+          if [ "$days" -ge 30 ] || [ "$FORCE" = "true" ]; then
+            date -u +%Y-%m-%dT%H:%M:%SZ > .github/keepalive
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add .github/keepalive
+            git commit -m "Keepalive: automatische Aktualisierung aktiv halten"
+            git push
+          fi
+          gh workflow enable aktualisieren.yml || true
