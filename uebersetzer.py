@@ -63,37 +63,51 @@ class Argos:
         if key in self.loaded:
             return self.loaded[key]
         root = self._install(src, tgt)
-        model_dir = spm_src = spm_tgt = None
+        model_dir = spm_src = spm_tgt = bpe = None
         for d, dirs, files in os.walk(root):
             if "model.bin" in files and model_dir is None:
                 model_dir = d
             for f in files:
-                if f.endswith(".model") or f.endswith(".spm"):
-                    p = os.path.join(d, f)
-                    low = f.lower()
+                p = os.path.join(d, f)
+                low = f.lower()
+                if low == "bpe.model":
+                    bpe = p
+                elif low.endswith(".model") or low.endswith(".spm"):
                     if "target" in low or "tgt" in low:
                         spm_tgt = p
                     elif "source" in low or "src" in low:
                         spm_src = p
                     elif spm_src is None:
                         spm_src = p
-        if not model_dir or not spm_src:
+        if not model_dir or not (spm_src or bpe):
             raise RuntimeError("Modell %s→%s unvollständig" % key)
         tr = self.ct2.Translator(model_dir, device="cpu", compute_type="int8",
                                  inter_threads=1, intra_threads=os.cpu_count() or 2)
-        s_src = self.spm.SentencePieceProcessor(model_file=spm_src)
-        s_tgt = self.spm.SentencePieceProcessor(model_file=spm_tgt or spm_src)
-        self.loaded[key] = (tr, s_src, s_tgt)
+        if spm_src:
+            s_src = self.spm.SentencePieceProcessor(model_file=spm_src)
+            s_tgt = self.spm.SentencePieceProcessor(model_file=spm_tgt or spm_src)
+            enc = lambda t: s_src.encode(t, out_type=str)
+            dec = lambda toks: s_tgt.decode(toks)
+        else:
+            # ältere Argos-Modelle: Moses-Tokenisierung + BPE (subword-nmt)
+            from sacremoses import MosesTokenizer, MosesDetokenizer
+            from subword_nmt.apply_bpe import BPE
+            with open(bpe, encoding="utf-8") as f:
+                codes = BPE(f)
+            mt, md = MosesTokenizer(lang=src), MosesDetokenizer(lang=tgt)
+            enc = lambda t: codes.segment_tokens(mt.tokenize(t, escape=False))
+            dec = lambda toks: md.detokenize(" ".join(toks).replace("@@ ", "").replace("@@", "").split())
+        self.loaded[key] = (tr, enc, dec)
         return self.loaded[key]
 
     def _pair(self, texts, src, tgt):
-        tr, s_src, s_tgt = self._load(src, tgt)
+        tr, enc, dec = self._load(src, tgt)
         out = []
         for i in range(0, len(texts), 32):
             chunk = texts[i:i + 32]
-            toks = [s_src.encode(t, out_type=str) for t in chunk]
+            toks = [enc(t) for t in chunk]
             res = tr.translate_batch(toks, beam_size=3, max_decoding_length=200, replace_unknowns=True)
-            out += [s_tgt.decode(r.hypotheses[0]).strip() for r in res]
+            out += [dec(r.hypotheses[0]).strip() for r in res]
         return out
 
     def translate(self, texts, src, tgt="de"):

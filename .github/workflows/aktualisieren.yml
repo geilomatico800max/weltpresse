@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Übersetzungsprogramm installieren
-        run: pip install --quiet ctranslate2 sentencepiece
+        run: pip install --quiet ctranslate2 sentencepiece sacremoses subword-nmt
       - name: Übersetzungsmodelle (zwischengespeichert)
         uses: actions/cache@v4
         with:
