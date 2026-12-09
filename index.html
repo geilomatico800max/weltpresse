@@ -118,11 +118,11 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
 .pill{font-size:11.5px;background:var(--chip);border-radius:4px;padding:1px 7px;color:var(--mute)}
 .pend{opacity:.75}
 .pend .ttl::after{content:" · wird übersetzt";font:500 11px Inter,sans-serif;color:var(--warn)}
-.thumb{width:150px;height:100px;object-fit:cover;border-radius:6px;background:var(--bg2)}
+.thumb{width:160px;aspect-ratio:16/10;height:auto;object-fit:cover;border-radius:6px;background:var(--bg2);align-self:start}
 .grp{margin:26px 0 4px;font-size:13px;color:var(--mute);text-transform:none;display:flex;gap:8px;align-items:center;font-weight:600}
 .grp .flag{font-size:18px}
 .empty{padding:40px 0;color:var(--mute);text-align:center}
-@media(max-width:600px){header{position:static}.thumb{width:84px;height:64px}.ttl{font-size:17.5px}.desc{display:none}.search{order:5;width:100%}}
+@media(max-width:600px){header{position:static}.thumb{width:96px}.ttl{font-size:17.5px}.desc{display:none}.search{order:5;width:100%}}
 </style>
 
 <section id="v-fuerdich" hidden>
@@ -138,8 +138,23 @@ body.fymode{overflow:hidden}
 .fytop .stand{max-width:62ch}
 .fyp{height:calc(100dvh - var(--hh,120px) - var(--fh,56px));overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;max-width:780px;margin:0 auto;outline:none}
 .fyp::-webkit-scrollbar{display:none}
-.fc{height:calc(100% - 16px);margin:8px 0;scroll-snap-align:center;scroll-snap-stop:always;position:relative;display:flex;align-items:flex-end;color:#fff;background:#15171a center/cover no-repeat;border-radius:14px;overflow:hidden}
-.fc::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.9) 100%)}
+.fc{height:calc(100% - 16px);margin:8px 0;scroll-snap-align:center;scroll-snap-stop:always;position:relative;display:flex;align-items:flex-end;color:#fff;background:#15171a;border-radius:14px;overflow:hidden;isolation:isolate}
+.fyp{container-type:size}
+.fc .bgb{position:absolute;inset:-30px;background:center/cover no-repeat;filter:blur(28px) brightness(.5) saturate(1.2)}
+.fc .hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.fc::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.3) 40%,rgba(0,0,0,.9) 100%)}
+.fc .in,.fc .rail{z-index:2}
+/* Hochkant-Karte (Handy): Foto in voller Breite im Originalformat oben, unscharfer Hintergrund füllt den Rest */
+@container (max-aspect-ratio: 1/1){
+  .fc.has-img .hero{inset:0 0 auto 0;height:auto;aspect-ratio:16/10;max-height:52%;object-position:center}
+  .fc.has-img.tall .hero{aspect-ratio:auto;height:52%;object-fit:contain}
+  .fc.has-img::before{background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0) 38%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.85) 100%)}
+}
+@supports not (container-type:size){
+  @media (max-width:600px),(orientation:portrait){
+    .fc.has-img .hero{inset:0 0 auto 0;height:auto;aspect-ratio:16/10;max-height:52%}
+  }
+}
 .fc .in{position:relative;padding:24px 96px 30px 24px;width:100%}
 .fc .why{display:inline-block;font-size:12.5px;font-weight:600;background:rgba(255,255,255,.18);padding:4px 11px;border-radius:999px}
 .fc .why.ex{background:rgba(255,200,60,.3)}
@@ -258,15 +273,15 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 {
 /* ---------------- Konfiguration ---------------- */
 const CATS = [
-  {id:'politik', n:'Politik', kw:['politik','politic','regierung','minister','kanzler','präsident','president','wahl','election','parlament','parliament','bundestag','bundesrat','partei','koalition','opposition','senat','senate','kongress','congress','abgeordnet','gesetz','diplomat','gipfel','summit','kreml','kremlin','weißes haus','white house','=eu-kommission','regierungschef','premier','=vote','voters','wähler','referendum','sanktion','sanction','haushaltsstreit','shutdown','=trump','=putin','=merz','=macron','=xi','=modi','=lula','=milei','=starmer','=selenskyj','=netanjahu','außenminister','nato-gipfel','g20','=un','vereinte nationen','united nations','sicherheitsrat']},
+  {id:'politik', n:'Politik', kw:['politik','politic','regierung','minister','kanzler','präsident','president','wahl','election','parlament','parliament','bundestag','bundesrat','partei','koalition','opposition','senat','senate','kongress','congress','abgeordnet','gesetz','diplomat','gipfel','summit','kreml','kremlin','weißes haus','white house','=eu-kommission','regierungschef','=premier','premierminister','prime minister','=vote','voters','wähler','referendum','sanktion','sanction','haushaltsstreit','shutdown','=trump','=putin','=merz','=macron','=xi','=modi','=lula','=milei','=starmer','=selenskyj','=netanjahu','außenminister','nato-gipfel','g20','=un','vereinte nationen','united nations','sicherheitsrat']},
   {id:'national', n:'National'},
   {id:'global', n:'Global'},
   {id:'konflikt', n:'Konflikte & Krieg', kw:['krieg','=war','warfare','angriff','attack','luftangriff','airstrike','rakete','missile','drohne','drone','militär','military','armee','army','soldat','soldier','truppen','troops','gefecht','kämpfe','fighting','waffenruhe','waffenstillstand','ceasefire','terror','anschlag','bombe','bomb','offensive','frontlinie','=front','invasion','rebellen','rebel','miliz','militia','geisel','hostage','=nato','=ukraine','=gaza','hamas','hisbollah','hezbollah','huthi','houthi','=idf','kriegsverbrech','beschuss','shelling','gewalt','violence','unruhen','proteste','protest','putsch','coup','=killed','getötet','tote','=tot','explosion','kampfjet','fighter jet','verteidigungsminister','defence','defense','aufrüstung','waffen','weapon','nuklear','nuclear']},
-  {id:'wirtschaft', n:'Wirtschaft & Finanzen', kw:['wirtschaft','economy','econom','economia','business','börse','stock','aktie','shares','dax','dow','nasdaq','=s&p','zins','interest rate','inflation','=ezb','=ecb','=fed','federal reserve','notenbank','zentralbank','central bank','=bank','banken','konjunktur','unternehmen','company','konzern','umsatz','revenue','=gewinn','gewinnwarnung','quartalsgewinn','profit','earnings','insolvenz','pleite','bankrupt','zoll','zölle','tariff','handel','=trade','export','import','haushalt','budget','steuer','=tax','euro','dollar','bitcoin','krypto','crypto','ölpreis','oil price','=öl','=oil','=gold','=markt','=market','markets','rezession','recession','arbeitsmarkt','arbeitslos','unemployment','=jobs','bip','=gdp','investor','invest','wall street','anleihe','bond','schulden','debt','preise','prices','löhne','wages','streik','=labor strike','finanz','financ','milliard','billion','fusion','merger','übernahme','takeover','=ipo','mindestlohn','rente','pension']},
+  {id:'wirtschaft', n:'Wirtschaft & Finanzen', kw:['wirtschaft','economy','econom','economia','business','börse','stock','aktie','shares','dax','=dow','dow jones','nasdaq','=s&p','zins','interest rate','inflation','=ezb','=ecb','=fed','federal reserve','notenbank','zentralbank','central bank','=bank','banken','konjunktur','unternehmen','company','konzern','umsatz','revenue','=gewinn','gewinnwarnung','quartalsgewinn','profit','earnings','insolvenz','pleite','bankrupt','zoll','zölle','tariff','handel','=trade','export','import','haushalt','budget','steuer','=tax','=euro','=euros','euro-','dollar','bitcoin','krypto','crypto','ölpreis','oil price','=öl','=oil','=gold','=markt','=market','markets','rezession','recession','arbeitsmarkt','arbeitslos','unemployment','=jobs','bip','=gdp','investor','invest','wall street','anleihe','bond','schulden','debt','preise','prices','löhne','wages','streik','=labor strike','finanz','financ','milliard','billion','fusion','merger','übernahme','takeover','=ipo','mindestlohn','rente','pension']},
   {id:'unwetter', n:'Unwetter & Naturereignisse', kw:['unwetter','sturm','storm','orkan','hurrikan','hurricane','taifun','typhoon','zyklon','cyclone','tornado','überschwemm','hochwasser','=flut','fluten','flood','starkregen','heavy rain','regenfälle','schneefall','schneesturm','blizzard','=schnee','=snow','hitzewelle','heatwave','heat wave','dürre','drought','waldbrand','wildfire','buschfeuer','bushfire','erdbeben','earthquake','beben','tsunami','vulkan','volcano','eruption','lawine','avalanche','glätte','glatteis','=wetter','=weather','dwd','unwetterwarnung','erdrutsch','landslide','gewitter','thunderstorm','hagel','frost','kältewelle','cold snap','el niño','la niña']},
   {id:'klima', n:'Klima & Umwelt', kw:['klima','climate','umwelt','environment','co2','emission','erderwärmung','global warming','=cop','artenschutz','biodiversit','plastik','plastic','meeresspiegel','sea level','gletscher','glacier','erneuerbar','renewable','solar','windkraft','wind power','energiewende','kohleausstieg','=coal','naturschutz','artensterben','extinction','ozean','ocean','verschmutz','pollution','smog','luftqualität','air quality']},
-  {id:'kultur', n:'Kultur', kw:['kultur','culture','cultura','film','kino','cinema','movie','musik','music','konzert','concert','festival','theater','theatre','oper','opera','museum','ausstellung','exhibition','=kunst','=art','künstler','artist','buch','=book','roman','novel','autor','author','literatur','literature','oscar','grammy','golden globe','emmy','berlinale','schauspieler','actor','actress','sänger','singer','band','album','serie','=series','netflix','streaming','hollywood','bollywood','eurovision','entertainment','promi','celebrity','star','royal','königshaus','prinz','prince','prinzessin','princess','mode','fashion','gestorben','died','=dies','nachruf','obituary','=tv','fernseh']},
-  {id:'sport', n:'Sport', kw:['sport','esporte','deporte','fußball','football','soccer','futebol','fútbol','bundesliga','champions league','premier league','=wm','=em','weltmeister','world cup','olymp','tennis','formel 1','formula 1','=f1','=nba','=nfl','=nhl','=mlb','trainer','=coach','spieler','player','=tor','=goal','torwart','liga','=league','pokal','=cup','=match','spiel','cricket','rugby','boxen','boxing','=ski','biathlon','handball','basketball','eishockey','hockey','golf','marathon','=fifa','=uefa','=dfb','transfer','=bayern münchen','=bvb']},
+  {id:'kultur', n:'Kultur', kw:['kultur','culture','cultura','film','kino','cinema','movie','musik','music','konzert','concert','festival','theater','theatre','=oper','opernhaus','=opera','museum','ausstellung','exhibition','=kunst','=art','künstler','artist','=buch','=bücher','buchmesse','=book','=roman','romane','novel','=autor','autorin','autoren','author','literatur','literature','oscar','grammy','golden globe','emmy','berlinale','schauspieler','actor','actress','sänger','singer','=band','album','serie','=series','netflix','streaming','hollywood','bollywood','eurovision','entertainment','promi','celebrity','=star','=stars','superstar','royal','königshaus','prinz','prince','prinzessin','princess','=mode','modewoche','modenschau','fashion','gestorben','died','=dies','nachruf','obituary','=tv','fernseh']},
+  {id:'sport', n:'Sport', kw:['sport','esporte','deporte','fußball','football','soccer','futebol','fútbol','bundesliga','champions league','premier league','=wm','=em','weltmeister','world cup','olymp','tennis','formel 1','formula 1','=f1','=nba','=nfl','=nhl','=mlb','trainer','=coach','spieler','player','=tor','=goal','torwart','liga','=league','pokal','=cup','=match','=spiel','=spiele','länderspiel','cricket','rugby','boxen','boxing','=ski','biathlon','handball','basketball','eishockey','hockey','=golf','golfer','golfturnier','marathon','=fifa','=uefa','=dfb','transfer','=bayern münchen','=bvb']},
   {id:'wissen', n:'Wissenschaft', kw:['wissenschaft','science','scien','forscher','researcher','forschung','research','studie','=study','raumfahrt','=space','weltraum','=nasa','=esa','satellit','satellite','=mond','=moon','=mars','astronaut','teleskop','telescope','physik','physic','archäolog','archaeolog','fossil','dinosaur','genom','genetik','genetic','evolution','spezies','species','entdeck','discover','asteroid','komet','comet','nobelpreis','nobel']},
   {id:'ki', n:'KI', kw:['=ki','=k.i.','ki-','künstliche intelligenz','künstlicher intelligenz','artificial intelligence','=ai','=a.i.','ai-','=ia','inteligencia artificial','intelligenza artificiale','intelligence artificielle','inteligência artificial','openai','chatgpt','=gpt','gpt-','anthropic','=claude','gemini','deepmind','=copilot','=llm','llms','sprachmodell','language model','chatbot','machine learning','maschinelles lernen','neuronale','neural network','deepfake','generative','=agi','superintelligen','=xai','=grok','mistral ai','=sora','midjourney','rechenzentr','data center','datacenter','ki-chip','ai chip']},
   {id:'technik', n:'Technik & Digitales', kw:['technik','technolog','tech','digital','=ki','=k.i.','künstliche intelligenz','artificial intelligence','=ai','openai','chatgpt','anthropic','google','apple','microsoft','=meta','amazon','nvidia','tesla','=x.com','elon musk','=musk','software','smartphone','iphone','internet','online','cyber','hacker','datenleck','data breach','chip','halbleiter','semiconductor','quanten','quantum','roboter','robot','=app','apps','social media','tiktok','facebook','instagram','whatsapp','youtube','computer','daten','=data','elektroauto','electric vehicle','=ev','autonom','autonomous']},
@@ -553,8 +568,14 @@ function fyCard(x){
     '<button class="rb" data-a="dislike" aria-label="Weniger davon">' + ICON.dislike + '</button><span class="rl">Weniger</span>' +
     '<a class="rb" data-a="open" href="' + url + '" target="_blank" rel="noopener" aria-label="Artikel lesen">' + ICON.open + '</a><span class="rl">Lesen</span>' +
     (foreign ? '<a class="rb" data-a="open" href="https://translate.google.com/translate?sl=auto&tl=de&u=' + encodeURIComponent(safeUrl(it.url)) + '" target="_blank" rel="noopener" aria-label="Auf Deutsch lesen">' + ICON.tr + '</a><span class="rl">Deutsch</span>' : '') + '</div>';
-  if(it.img && /^https:\/\//.test(it.img)) el.style.backgroundImage = 'url(' + JSON.stringify(it.img) + ')';
-  else { const h = HUE[it.cats.find(c => HUE[c] != null)] ?? 230; el.style.background = 'linear-gradient(160deg,hsl(' + h + ' 45% 30%),hsl(' + (h + 35) + ' 40% 11%))'; }
+  if(it.img && /^https:\/\//.test(it.img)){
+    el.classList.add('has-img');
+    const bg = document.createElement('div'); bg.className = 'bgb'; bg.style.backgroundImage = 'url(' + JSON.stringify(it.img) + ')';
+    const im = document.createElement('img'); im.className = 'hero'; im.alt = ''; im.decoding = 'async'; im.src = it.img;
+    im.onload = () => { if(im.naturalHeight > im.naturalWidth * 1.1) el.classList.add('tall'); };
+    im.onerror = () => { el.classList.remove('has-img'); bg.remove(); im.remove(); };
+    el.prepend(bg, im);
+  } else { const h = HUE[it.cats.find(c => HUE[c] != null)] ?? 230; el.style.background = 'linear-gradient(160deg,hsl(' + h + ' 45% 30%),hsl(' + (h + 35) + ' 40% 11%))'; }
   return el;
 }
 function fyAppend(n){

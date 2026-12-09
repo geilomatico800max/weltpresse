@@ -313,16 +313,39 @@ def sanitize_xml(data):
     text = re.sub(r"&(?!(?:[A-Za-z][A-Za-z0-9]*|#\d+|#x[0-9A-Fa-f]+);)", "&amp;", text)
     return text.strip()
 
-def find_image(el):
+IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
+
+def upscale(u):
+    # bekannte Bild-Server liefern größere Varianten über die URL
+    u = re.sub(r"(ichef\.bbci\.co\.uk/(?:ace/)?(?:standard|news))/\d+/", r"\1/976/", u)
+    return u
+
+def find_image(el, html_text=""):
+    """Sucht das größte verfügbare Bild eines Eintrags."""
+    cands = []
     for c in el.iter():
         t = local(c.tag)
-        if t in ("thumbnail", "content") and c.get("url") and (c.get("medium") in (None, "image") or t == "thumbnail"):
-            u = c.get("url")
-            if re.search(r"\.(jpe?g|png|webp|gif)(\?|$)", u, re.I) or t == "thumbnail" or c.get("medium") == "image" or (c.get("type") or "").startswith("image"):
-                return u
-        if t == "enclosure" and (c.get("type") or "").startswith("image") and c.get("url"):
-            return c.get("url")
-    return ""
+        u = c.get("url") or c.get("href") or ""
+        if not u.startswith("http"):
+            continue
+        typ = (c.get("type") or "")
+        is_img = (t == "thumbnail" or c.get("medium") == "image" or typ.startswith("image")
+                  or re.search(r"\.(jpe?g|png|webp)(\?|$)", u, re.I))
+        if t in ("thumbnail", "content", "enclosure") or (t == "link" and c.get("rel") == "enclosure"):
+            if is_img and c.get("medium") != "video":
+                try:
+                    w = int(c.get("width") or 0)
+                except ValueError:
+                    w = 0
+                cands.append((w, u))
+    if not cands and html_text:
+        m = IMG_RE.search(html_text)
+        if m and m.group(1).startswith("http"):
+            cands.append((0, html.unescape(m.group(1))))
+    if not cands:
+        return ""
+    best = max(cands, key=lambda x: x[0]) if any(w for w, _ in cands) else cands[0]
+    return upscale(best[1])
 
 def parse_feed(data):
     root = ET.fromstring(sanitize_xml(data))
@@ -330,6 +353,7 @@ def parse_feed(data):
     entries = [e for e in root.iter() if local(e.tag) in ("item", "entry")]
     for e in entries:
         title = link = date = desc = ""
+        raw_html = ""
         cats = []
         for c in list(e):
             t = local(c.tag)
@@ -352,6 +376,8 @@ def parse_feed(data):
                 desc = c.text
             elif t == "encoded" and not desc:
                 desc = c.text or ""
+            if t in ("description", "summary", "encoded", "content") and c.text and "<img" in c.text and not raw_html:
+                raw_html = c.text
             elif t in ("category", "subject"):
                 v = c.get("term") or c.get("label") or txt
                 if v:
@@ -365,7 +391,7 @@ def parse_feed(data):
             "date": date,
             "desc": clean_text(desc, 280),
             "tags": cats[:6],
-            "img": find_image(e),
+            "img": find_image(e, raw_html),
         })
     return items
 
