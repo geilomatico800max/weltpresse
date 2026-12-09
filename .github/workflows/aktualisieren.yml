@@ -36,7 +36,8 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/weltpresse-models
-          key: argos-modelle-v1
+          key: argos-modelle-v2
+          restore-keys: argos-modelle-
       - name: Bisherige Übersetzungen laden
         uses: actions/cache/restore@v4
         with:
