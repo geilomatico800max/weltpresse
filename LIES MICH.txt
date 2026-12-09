@@ -15,10 +15,13 @@ WAS DRIN IST
   Alle Überschriften erscheinen auf Deutsch, der Klick führt zum Originalartikel.
   Für fremdsprachige Artikel gibt es zusätzlich den Link „Auf Deutsch lesen“, der den ganzen Artikel über Google Übersetzer öffnet.
 - Kategorien: Politik, National, Global, Konflikte & Krieg, Wirtschaft & Finanzen, Unwetter & Naturereignisse,
-  Klima & Umwelt, Kultur, Sport, Wissenschaft, Technik & Digitales, Gesundheit, Justiz & Kriminalität,
+  Klima & Umwelt, Kultur, Sport, Wissenschaft, KI, Technik & Digitales, Gesundheit, Justiz & Kriminalität,
   Migration, Unglücke, Gesellschaft & Panorama.
   Die Zuordnung erfolgt automatisch über Stichwörter, eine Meldung kann mehrere Kategorien haben.
 - Filter: Region, Land, Sender, Zeitraum, Suche, „Nach Sender ordnen“, „Originaltitel zeigen“.
+- Für dich: eine Meldung pro Bildschirm zum Durchwischen, wie bei TikTok. Die Seite lernt aus Herz und Daumen,
+  aus der Verweildauer und aus geöffneten Artikeln, was dich interessiert. „Mein Profil“ zeigt, was sie gelernt hat.
+  Ab und zu kommt bewusst etwas außerhalb deiner Interessen („Entdecken“).
 - Themen-Vergleich: Themen, über die gerade mehrere Länder berichten, mit allen Überschriften nebeneinander.
 - Livestreams: offizielle YouTube-Livestreams der Sender, mehrere gleichzeitig abspielbar.
 - Quellen: Status jedes Feeds (✓ oder Fehlermeldung). Sender lassen sich per Haken ein- und ausblenden.

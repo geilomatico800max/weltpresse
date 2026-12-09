@@ -59,6 +59,7 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
     </div>
     <nav class="tabs" role="tablist">
       <button class="tab" role="tab" data-view="meldungen">Meldungen</button>
+      <button class="tab" role="tab" data-view="fuerdich">Für dich</button>
       <button class="tab" role="tab" data-view="themen">Themen-Vergleich</button>
       <button class="tab" role="tab" data-view="live">Livestreams</button>
       <button class="tab" role="tab" data-view="quellen">Quellen</button>
@@ -124,6 +125,45 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
 @media(max-width:600px){header{position:static}.thumb{width:84px;height:64px}.ttl{font-size:17.5px}.desc{display:none}.search{order:5;width:100%}}
 </style>
 
+<section id="v-fuerdich" hidden>
+  <div class="fytop">
+    <span class="stand" id="fyInfo">Wisch nach oben oder nutze ↑ ↓. Das Herz bedeutet „mehr davon“, der Daumen „weniger davon“. Wie lange du bleibst und was du öffnest, merkt sich die Seite ebenfalls.</span>
+    <span class="row"><button class="btn" id="fyMix">Neu mischen</button><button class="btn" id="fyProf">Mein Profil</button></span>
+  </div>
+  <div class="fyp" id="fyp" tabindex="0" aria-label="Für dich – Meldungen zum Wischen"></div>
+</section>
+<style>
+body.fymode{overflow:hidden}
+.fytop{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:8px 0;flex-wrap:wrap}
+.fytop .stand{max-width:62ch}
+.fyp{height:calc(100dvh - var(--hh,120px) - var(--fh,56px));overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;max-width:780px;margin:0 auto;outline:none}
+.fyp::-webkit-scrollbar{display:none}
+.fc{height:calc(100% - 16px);margin:8px 0;scroll-snap-align:center;scroll-snap-stop:always;position:relative;display:flex;align-items:flex-end;color:#fff;background:#15171a center/cover no-repeat;border-radius:14px;overflow:hidden}
+.fc::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.9) 100%)}
+.fc .in{position:relative;padding:24px 96px 30px 24px;width:100%}
+.fc .why{display:inline-block;font-size:12.5px;font-weight:600;background:rgba(255,255,255,.18);padding:4px 11px;border-radius:999px}
+.fc .why.ex{background:rgba(255,200,60,.3)}
+.fc .m2{display:flex;gap:8px;align-items:center;font-size:14px;margin-top:12px;opacity:.92}
+.fc h2{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(25px,3.6vw,38px);line-height:1.14;margin:8px 0 10px;text-wrap:balance}
+.fc .d{font-size:15.5px;opacity:.88;margin:0 0 10px;max-width:60ch}
+.fc .pill{background:rgba(255,255,255,.16);color:#fff;margin-right:6px}
+.rail{position:absolute;right:16px;bottom:30px;display:grid;gap:4px;justify-items:center;z-index:2}
+.rb{width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;display:grid;place-items:center;cursor:pointer;text-decoration:none;transition:transform .15s}
+.rb:hover{transform:scale(1.07)}.rb:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.rb.on{background:var(--acc)}
+.rb svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rb.on svg{fill:currentColor}
+.rl{font-size:11px;margin-bottom:10px;opacity:.9}
+.fyend{height:calc(100% - 16px);margin:8px 0;scroll-snap-align:center;display:grid;place-items:center;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:14px;padding:20px}
+.prof{display:grid;gap:14px}
+.prof h3{margin:0;font-size:14px}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 2.6em;gap:8px;align-items:center;font-size:13.5px}
+.bar i{display:block;height:8px;border-radius:4px;background:var(--acc)}
+.bar i.neg{background:var(--mute)}
+.bar span:last-child{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+@media(max-width:600px){body.fymode .search,body.fymode .stand{display:none}.fyp{margin-inline:calc(-1*max(3vw,14px))}.fc,.fyend{border-radius:0;margin:0;height:100%}.fc .in{padding:20px 84px 26px 18px}.fytop .stand{display:none}}
+</style>
+
 <section id="v-themen" hidden>
   <p class="desc" style="margin:16px 0">Meldungen, über die gerade mehrere Sender aus verschiedenen Ländern berichten – nebeneinander, damit du vergleichen kannst, wie dasselbe Thema in Deutschland, den USA, China oder Brasilien aufgemacht wird. Grundlage sind die letzten 48 Stunden.</p>
   <div id="themen"></div>
@@ -182,6 +222,14 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 .dlg p{margin:0;font-size:13.5px;color:var(--mute)}
 .dlg .row{justify-content:flex-end}
 </style>
+<dialog id="profil">
+  <form class="dlg" method="dialog">
+    <h2>Mein Interessen-Profil</h2>
+    <p>So gewichtet „Für dich“ gerade. Das Profil liegt nur in diesem Browser und verblasst langsam, wenn sich deine Interessen ändern.</p>
+    <div class="prof" id="profBody"></div>
+    <div class="row"><button class="btn" type="button" id="profReset">Profil zurücksetzen</button><button class="btn pri" value="ok">Schließen</button></div>
+  </form>
+</dialog>
 <dialog id="settings">
   <form class="dlg" method="dialog" id="setForm">
     <h2>Einstellungen</h2>
@@ -214,12 +262,13 @@ const CATS = [
   {id:'national', n:'National'},
   {id:'global', n:'Global'},
   {id:'konflikt', n:'Konflikte & Krieg', kw:['krieg','=war','warfare','angriff','attack','luftangriff','airstrike','rakete','missile','drohne','drone','militär','military','armee','army','soldat','soldier','truppen','troops','gefecht','kämpfe','fighting','waffenruhe','waffenstillstand','ceasefire','terror','anschlag','bombe','bomb','offensive','frontlinie','=front','invasion','rebellen','rebel','miliz','militia','geisel','hostage','=nato','=ukraine','=gaza','hamas','hisbollah','hezbollah','huthi','houthi','=idf','kriegsverbrech','beschuss','shelling','gewalt','violence','unruhen','proteste','protest','putsch','coup','=killed','getötet','tote','=tot','explosion','kampfjet','fighter jet','verteidigungsminister','defence','defense','aufrüstung','waffen','weapon','nuklear','nuclear']},
-  {id:'wirtschaft', n:'Wirtschaft & Finanzen', kw:['wirtschaft','economy','econom','economia','business','börse','stock','aktie','shares','dax','dow','nasdaq','=s&p','zins','interest rate','inflation','=ezb','=ecb','=fed','federal reserve','notenbank','zentralbank','central bank','=bank','banken','konjunktur','unternehmen','company','konzern','umsatz','revenue','gewinn','profit','earnings','insolvenz','pleite','bankrupt','zoll','zölle','tariff','handel','=trade','export','import','haushalt','budget','steuer','=tax','euro','dollar','bitcoin','krypto','crypto','ölpreis','oil price','=öl','=oil','=gold','=markt','=market','markets','rezession','recession','arbeitsmarkt','arbeitslos','unemployment','=jobs','bip','=gdp','investor','invest','wall street','anleihe','bond','schulden','debt','preise','prices','löhne','wages','streik','=labor strike','finanz','financ','milliard','billion','fusion','merger','übernahme','takeover','=ipo','mindestlohn','rente','pension']},
+  {id:'wirtschaft', n:'Wirtschaft & Finanzen', kw:['wirtschaft','economy','econom','economia','business','börse','stock','aktie','shares','dax','dow','nasdaq','=s&p','zins','interest rate','inflation','=ezb','=ecb','=fed','federal reserve','notenbank','zentralbank','central bank','=bank','banken','konjunktur','unternehmen','company','konzern','umsatz','revenue','=gewinn','gewinnwarnung','quartalsgewinn','profit','earnings','insolvenz','pleite','bankrupt','zoll','zölle','tariff','handel','=trade','export','import','haushalt','budget','steuer','=tax','euro','dollar','bitcoin','krypto','crypto','ölpreis','oil price','=öl','=oil','=gold','=markt','=market','markets','rezession','recession','arbeitsmarkt','arbeitslos','unemployment','=jobs','bip','=gdp','investor','invest','wall street','anleihe','bond','schulden','debt','preise','prices','löhne','wages','streik','=labor strike','finanz','financ','milliard','billion','fusion','merger','übernahme','takeover','=ipo','mindestlohn','rente','pension']},
   {id:'unwetter', n:'Unwetter & Naturereignisse', kw:['unwetter','sturm','storm','orkan','hurrikan','hurricane','taifun','typhoon','zyklon','cyclone','tornado','überschwemm','hochwasser','=flut','fluten','flood','starkregen','heavy rain','regenfälle','schneefall','schneesturm','blizzard','=schnee','=snow','hitzewelle','heatwave','heat wave','dürre','drought','waldbrand','wildfire','buschfeuer','bushfire','erdbeben','earthquake','beben','tsunami','vulkan','volcano','eruption','lawine','avalanche','glätte','glatteis','=wetter','=weather','dwd','unwetterwarnung','erdrutsch','landslide','gewitter','thunderstorm','hagel','frost','kältewelle','cold snap','el niño','la niña']},
   {id:'klima', n:'Klima & Umwelt', kw:['klima','climate','umwelt','environment','co2','emission','erderwärmung','global warming','=cop','artenschutz','biodiversit','plastik','plastic','meeresspiegel','sea level','gletscher','glacier','erneuerbar','renewable','solar','windkraft','wind power','energiewende','kohleausstieg','=coal','naturschutz','artensterben','extinction','ozean','ocean','verschmutz','pollution','smog','luftqualität','air quality']},
   {id:'kultur', n:'Kultur', kw:['kultur','culture','cultura','film','kino','cinema','movie','musik','music','konzert','concert','festival','theater','theatre','oper','opera','museum','ausstellung','exhibition','=kunst','=art','künstler','artist','buch','=book','roman','novel','autor','author','literatur','literature','oscar','grammy','golden globe','emmy','berlinale','schauspieler','actor','actress','sänger','singer','band','album','serie','=series','netflix','streaming','hollywood','bollywood','eurovision','entertainment','promi','celebrity','star','royal','königshaus','prinz','prince','prinzessin','princess','mode','fashion','gestorben','died','=dies','nachruf','obituary','=tv','fernseh']},
   {id:'sport', n:'Sport', kw:['sport','esporte','deporte','fußball','football','soccer','futebol','fútbol','bundesliga','champions league','premier league','=wm','=em','weltmeister','world cup','olymp','tennis','formel 1','formula 1','=f1','=nba','=nfl','=nhl','=mlb','trainer','=coach','spieler','player','=tor','=goal','torwart','liga','=league','pokal','=cup','=match','spiel','cricket','rugby','boxen','boxing','=ski','biathlon','handball','basketball','eishockey','hockey','golf','marathon','=fifa','=uefa','=dfb','transfer','=bayern münchen','=bvb']},
   {id:'wissen', n:'Wissenschaft', kw:['wissenschaft','science','scien','forscher','researcher','forschung','research','studie','=study','raumfahrt','=space','weltraum','=nasa','=esa','satellit','satellite','=mond','=moon','=mars','astronaut','teleskop','telescope','physik','physic','archäolog','archaeolog','fossil','dinosaur','genom','genetik','genetic','evolution','spezies','species','entdeck','discover','asteroid','komet','comet','nobelpreis','nobel']},
+  {id:'ki', n:'KI', kw:['=ki','=k.i.','ki-','künstliche intelligenz','künstlicher intelligenz','artificial intelligence','=ai','=a.i.','ai-','=ia','inteligencia artificial','intelligenza artificiale','intelligence artificielle','inteligência artificial','openai','chatgpt','=gpt','gpt-','anthropic','=claude','gemini','deepmind','=copilot','=llm','llms','sprachmodell','language model','chatbot','machine learning','maschinelles lernen','neuronale','neural network','deepfake','generative','=agi','superintelligen','=xai','=grok','mistral ai','=sora','midjourney','rechenzentr','data center','datacenter','ki-chip','ai chip']},
   {id:'technik', n:'Technik & Digitales', kw:['technik','technolog','tech','digital','=ki','=k.i.','künstliche intelligenz','artificial intelligence','=ai','openai','chatgpt','anthropic','google','apple','microsoft','=meta','amazon','nvidia','tesla','=x.com','elon musk','=musk','software','smartphone','iphone','internet','online','cyber','hacker','datenleck','data breach','chip','halbleiter','semiconductor','quanten','quantum','roboter','robot','=app','apps','social media','tiktok','facebook','instagram','whatsapp','youtube','computer','daten','=data','elektroauto','electric vehicle','=ev','autonom','autonomous']},
   {id:'gesundheit', n:'Gesundheit', kw:['gesundheit','health','saúde','salud','krank','disease','illness','krankenhaus','hospital','klinik','clinic','=arzt','ärzt','doctor','virus','viren','pandemie','pandemic','epidemie','epidemic','impf','vaccin','=krebs','cancer','medizin','medic','medikament','drug','=who','weltgesundheits','ausbruch','outbreak','grippe','influenza','=flu','corona','covid','=mpox','masern','measles','cholera','ebola','pflege','=care','patient','sterblichkeit','mortality','übergewicht','obesity','diabetes','alzheimer','demenz','dementia','psych','mental health','sucht','addiction','fentanyl','opioid']},
   {id:'justiz', n:'Justiz & Kriminalität', kw:['gericht','court','urteil','verdict','ruling','prozess','=trial','anklage','angeklagt','charged','indict','polizei','police','festnahme','festgenommen','arrest','mord','murder','tötung','homicide','ermittl','investigat','staatsanwalt','prosecutor','verdächtig','suspect','haft','=jail','gefängnis','prison','klage','lawsuit','=sued','supreme court','verfassungsgericht','richter','judge','betrug','fraud','korruption','corruption','bestechung','bribery','razzia','raid','schüsse','shooting','schusswaffe','gunman','messer','stabbing','kriminal','crime','criminal','diebstahl','theft','raub','robbery','entführ','kidnap','drogen','cartel','kartell','mafia']},
@@ -388,7 +437,7 @@ async function runQueue(){
   TR.busy = true;
   try{
     // 1) Überschriften – sichtbare zuerst
-    const vis = new Set(filtered().slice(0, st.shown).map(it => it.id));
+    const vis = new Set([...filtered().slice(0, st.shown).map(it => it.id), ...FY.q.map(x => x.it.id)]);
     const todo = st.items.filter(it => needsTr(it) && !it.de && canTr(st.src[it.src].lang))
       .sort((a,b) => (vis.has(b.id) - vis.has(a.id)) || ((b.ts||0) - (a.ts||0)));
     TR.total = todo.length; TR.done = 0;
@@ -428,6 +477,128 @@ async function runQueue(){
   TR.busy = false; updateBanner();
 }
 
+/* ---------------- Für dich: Empfehlungs-Algorithmus ---------------- */
+const FY = { w: store.get('wp_fy', null), seen: new Set(store.get('wp_seen', [])), liked: new Set(store.get('wp_liked', [])), q: [], cur: null, t0: 0, built: false, io: null };
+if(!FY.w || !FY.w.cat) FY.w = {cat:{}, src:{}, land:{}, kw:{}, day:'', n:0};
+(function decay(){                       // Interessen verblassen langsam (3 % pro Tag)
+  const d = new Date().toDateString();
+  if(FY.w.day === d) return;
+  for(const g of ['cat','src','land','kw']) for(const k in FY.w[g]){ FY.w[g][k] *= 0.97; if(Math.abs(FY.w[g][k]) < 0.05) delete FY.w[g][k]; }
+  FY.w.day = d; store.set('wp_fy', FY.w);
+})();
+const GW = {cat:1, src:0.6, land:0.35, kw:0.3};
+const catName = id => (CATS.find(c => c.id === id) || {}).n || id;
+function fySave(){ store.set('wp_fy', FY.w); store.set('wp_seen', [...FY.seen].slice(-4000)); store.set('wp_liked', [...FY.liked].slice(-1000)); }
+function feats(it){ const s = st.src[it.src]; return {cat: it.cats, src: [it.src], land: [s.land], kw: [...(toks(it) || [])].slice(0, 8)}; }
+function learn(it, v){
+  const f = feats(it);
+  for(const g in f) for(const k of f[g]){ const m = FY.w[g]; m[k] = Math.max(-6, Math.min(12, (m[k] || 0) + v * (g === 'kw' ? 0.5 : 1))); }
+  FY.w.n = (FY.w.n || 0) + 1; fySave();
+}
+function fyScore(it, hot){
+  const f = feats(it); let s = 0;
+  for(const g in f){ let gs = 0; for(const k of f[g]) gs += (FY.w[g][k] || 0) * (g === 'cat' && (k === 'global' || k === 'national' || k === 'gesellschaft') ? 0.3 : 1); if(g === 'kw') gs = Math.max(-3, Math.min(4, gs)); s += GW[g] * gs; }
+  const age = (Date.now()/1000 - (it.ts || 0)) / 3600;
+  s += 2.2 * Math.exp(-age / 10);             // Aktualität
+  if(hot.has(it.id)) s += 1.2;                // Top-Thema in vielen Ländern
+  return s;
+}
+function fyWhy(it, hot){
+  let best = '', bv = 0.8;
+  for(const c of it.cats){ if(c === 'global' || c === 'national' || c === 'gesellschaft') continue; const v = FY.w.cat[c] || 0; if(v > bv){ bv = v; best = 'Weil dich ' + catName(c) + ' interessiert'; } }
+  const sv = (FY.w.src[it.src] || 0) * 0.8; if(sv > bv){ bv = sv; best = 'Weil du oft ' + st.src[it.src].name + ' liest'; }
+  const lv = (FY.w.land[st.src[it.src].land] || 0) * 0.6; if(lv > bv){ best = 'Weil dich Nachrichten aus ' + st.src[it.src].land + ' interessieren'; }
+  if(!best) best = hot.has(it.id) ? 'Top-Thema in vielen Ländern' : (Date.now()/1000 - (it.ts || 0) < 7200 ? 'Neu' : 'Aktuell');
+  return best;
+}
+function fyBatch(n){
+  const hot = new Set(clusters().flatMap(c => c.items.map(i => i.id)));
+  const inQ = new Set(FY.q.map(x => x.it.id));
+  const pool = st.items.filter(it => !st.hidden.has(it.src) && !FY.seen.has(it.id) && !inQ.has(it.id));
+  const ranked = pool.map(it => ({it, s: fyScore(it, hot) + (Math.random() - 0.5) * 0.8})).sort((a, b) => b.s - a.s);
+  const out = [], recent = FY.q.slice(-2).map(x => x.it.src);
+  for(const x of ranked){                     // nicht zweimal hintereinander derselbe Sender
+    if(out.length >= n) break;
+    const last = out.slice(-2).map(o => o.it.src).concat(out.length < 2 ? recent : []);
+    if(last.includes(x.it.src)) continue;
+    const t = toks(x.it);
+    if(t && FY.q.slice(-15).concat(out).some(o => { const u = toks(o.it); if(!u) return false; let n = 0; for(const w of t) if(u.has(w)) n++; return n >= 2 && n / Math.min(t.size, u.size) >= 0.6; })) continue;
+    out.push({it: x.it, why: fyWhy(x.it, hot)});
+  }
+  const rest = ranked.slice(Math.floor(ranked.length * 0.35)).filter(x => !out.some(o => o.it.id === x.it.id));
+  if(rest.length > 5 && out.length > 3){       // Entdecken: ab und zu etwas außerhalb deiner Blase
+    const pick = rest[Math.floor(Math.random() * Math.min(rest.length, 80))];
+    out.splice(3, 0, {it: pick.it, why: 'Entdecken: mal etwas anderes', ex: true});
+  }
+  return out;
+}
+const ICON = {
+  like: '<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.5h2c.7-1.3 2.2-2.5 4.3-2.5 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>',
+  dislike: '<svg viewBox="0 0 24 24"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.7a2 2 0 0 0-2 1.7l-1.4 9A2 2 0 0 0 4.3 15H10z"/><path d="M17 2h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-3"/></svg>',
+  open: '<svg viewBox="0 0 24 24"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>',
+  tr: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'
+};
+const HUE = {politik:220, konflikt:0, wirtschaft:150, unwetter:200, klima:120, kultur:300, sport:28, wissen:260, technik:190, ki:275, gesundheit:170, justiz:15, migration:45, unglueck:10, gesellschaft:235};
+function fyCard(x){
+  const it = x.it, s = st.src[it.src], foreign = needsTr(it);
+  const el = document.createElement('section');
+  el.className = 'fc'; el.dataset.id = it.id;
+  const title = foreign ? (it.de || it.title) : it.title, desc = foreign ? (it.deDesc || '') : it.desc;
+  const cats = it.cats.filter(c => c !== 'global' && c !== 'national').slice(0, 3).map(c => '<span class="pill">' + esc(catName(c)) + '</span>').join('');
+  const url = esc(safeUrl(it.url));
+  el.innerHTML = '<div class="in"><span class="why' + (x.ex ? ' ex' : '') + '">' + esc(x.why) + '</span>' +
+    '<div class="m2"><span class="flag">' + esc(s.flag) + '</span><b>' + esc(s.name) + '</b><span>· ' + esc(ago(it.ts)) + '</span></div>' +
+    '<h2>' + esc(title) + '</h2>' + (desc ? '<p class="d">' + esc(desc) + '</p>' : '') + '<div>' + cats + '</div></div>' +
+    '<div class="rail"><button class="rb' + (FY.liked.has(it.id) ? ' on' : '') + '" data-a="like" aria-label="Mehr davon">' + ICON.like + '</button><span class="rl">Mehr</span>' +
+    '<button class="rb" data-a="dislike" aria-label="Weniger davon">' + ICON.dislike + '</button><span class="rl">Weniger</span>' +
+    '<a class="rb" data-a="open" href="' + url + '" target="_blank" rel="noopener" aria-label="Artikel lesen">' + ICON.open + '</a><span class="rl">Lesen</span>' +
+    (foreign ? '<a class="rb" data-a="open" href="https://translate.google.com/translate?sl=auto&tl=de&u=' + encodeURIComponent(safeUrl(it.url)) + '" target="_blank" rel="noopener" aria-label="Auf Deutsch lesen">' + ICON.tr + '</a><span class="rl">Deutsch</span>' : '') + '</div>';
+  if(it.img && /^https:\/\//.test(it.img)) el.style.backgroundImage = 'url(' + JSON.stringify(it.img) + ')';
+  else { const h = HUE[it.cats.find(c => HUE[c] != null)] ?? 230; el.style.background = 'linear-gradient(160deg,hsl(' + h + ' 45% 30%),hsl(' + (h + 35) + ' 40% 11%))'; }
+  return el;
+}
+function fyAppend(n){
+  const box = $('#fyp'); box.querySelector('.fyend')?.remove();
+  const b = fyBatch(n);
+  for(const x of b){ FY.q.push(x); const el = fyCard(x); box.appendChild(el); FY.io.observe(el); }
+  if(!b.length){ box.insertAdjacentHTML('beforeend', '<div class="fyend"><div><strong>Du bist auf dem neuesten Stand.</strong><br>Neue Meldungen kommen mit der nächsten Aktualisierung.</div></div>'); }
+  if(TR && !TR.busy) runQueue();
+}
+function fyLeave(){                            // Verweildauer auswerten
+  if(!FY.cur) return;
+  const it = st.items.find(i => i.id === FY.cur), dt = (Date.now() - FY.t0) / 1000;
+  FY.cur = null;
+  if(!it || dt > 120) return;                  // Tab vergessen o. Ä. – nicht werten
+  if(dt < 1.5) learn(it, -0.3); else if(dt >= 4) learn(it, Math.min(1.2, 0.3 + dt / 12));
+}
+function fyBuild(reset){
+  const box = $('#fyp');
+  if(FY.io) FY.io.disconnect();
+  FY.io = new IntersectionObserver(es => {
+    for(const e of es){
+      if(!e.isIntersecting || e.intersectionRatio < 0.6) continue;
+      const id = e.target.dataset.id; if(FY.cur === id) continue;
+      fyLeave(); FY.cur = id; FY.t0 = Date.now(); FY.seen.add(id); fySave();
+      const cards = [...box.querySelectorAll('.fc')];
+      if(cards.indexOf(e.target) >= cards.length - 3) fyAppend(6);
+    }
+  }, {root: box, threshold: [0.6]});
+  if(reset){ FY.q = []; box.innerHTML = ''; }
+  FY.built = true; fyAppend(8);
+}
+function fyNav(d){ const box = $('#fyp'); box.scrollBy({top: d * box.clientHeight, behavior: 'smooth'}); }
+function renderProfil(){
+  const sec = (t, g, label) => {
+    const arr = Object.entries(FY.w[g]).sort((a, b) => b[1] - a[1]);
+    const top = arr.filter(x => x[1] > 0.3).slice(0, 6), low = arr.filter(x => x[1] < -0.3).slice(-3).reverse();
+    if(!top.length && !low.length) return '';
+    const mx = Math.max(1, ...arr.map(x => Math.abs(x[1])));
+    return '<div><h3>' + t + '</h3>' + top.concat(low).map(([k, v]) => '<div class="bar"><span>' + esc(label(k)) + '</span><i class="' + (v < 0 ? 'neg' : '') + '" style="width:' + Math.round(Math.abs(v) / mx * 100) + '%"></i><span>' + (v > 0 ? '+' : '') + v.toFixed(1) + '</span></div>').join('') + '</div>';
+  };
+  const h = sec('Themen', 'cat', catName) + sec('Sender', 'src', k => (st.src[k] || {}).name || k) + sec('Länder', 'land', k => k);
+  $('#profBody').innerHTML = h || '<p>Noch leer: Wisch ein paar Meldungen durch, dann lernt „Für dich“ deine Interessen.</p>';
+}
+
 /* ---------------- Daten laden ---------------- */
 async function load(force){
   $('#stand').textContent = force ? 'Aktualisiere alle Feeds …' : 'Lade Meldungen …';
@@ -449,6 +620,7 @@ async function load(force){
     const ok = Object.values(d.status).filter(x => x.ok).length;
     $('#stand').textContent = 'Stand ' + new Date(d.updated*1000).toLocaleTimeString('de-DE', {hour:'2-digit', minute:'2-digit'}) + ' Uhr · ' + st.items.length + ' Meldungen aus ' + ok + ' von ' + d.sources.length + ' Quellen';
     buildFilters(); render(); renderThemen(); renderQuellen();
+    if(st.view === 'fuerdich' && !FY.built) fyBuild(true);
     initTranslation(false);
   }catch(e){
     $('#stand').textContent = LOCAL ? 'Keine Verbindung zum Weltpresse-Programm. Läuft das Fenster noch?' : 'Meldungen konnten nicht geladen werden – der erste Abruf auf GitHub läuft eventuell noch.';
@@ -505,6 +677,8 @@ function itemHTML(it){
 function patchItem(it){
   const el = document.querySelector('.item[data-id="' + CSS.escape(it.id) + '"]');
   if(el) el.outerHTML = itemHTML(it);
+  const fc = document.querySelector('.fc[data-id="' + CSS.escape(it.id) + '"]');
+  if(fc && it.de){ fc.querySelector('h2').textContent = it.de; const d = fc.querySelector('.d'); if(it.deDesc){ if(d) d.textContent = it.deDesc; else fc.querySelector('h2').insertAdjacentHTML('afterend', '<p class="d">' + esc(it.deDesc) + '</p>'); } }
 }
 
 function render(keep){
@@ -607,10 +781,13 @@ function renderQuellen(){
 
 /* ---------------- Ansichten ---------------- */
 function show(v){
-  if(!['meldungen','themen','live','quellen'].includes(v)) v = 'meldungen';
+  if(!['meldungen','fuerdich','themen','live','quellen'].includes(v)) v = 'meldungen';
+  if(st.view === 'fuerdich' && v !== 'fuerdich') fyLeave();
   st.view = v;
   for(const t of document.querySelectorAll('.tab')) t.setAttribute('aria-selected', t.dataset.view === v);
-  for(const id of ['meldungen','themen','live','quellen']) $('#v-' + id).hidden = id !== v;
+  for(const id of ['meldungen','fuerdich','themen','live','quellen']) $('#v-' + id).hidden = id !== v;
+  document.body.classList.toggle('fymode', v === 'fuerdich');
+  if(v === 'fuerdich'){ setHH(); if(!FY.built && st.data) fyBuild(true); setTimeout(() => $('#fyp').focus({preventScroll:true}), 50); }
   if(v === 'themen') renderThemen();
   window.scrollTo(0, 0);
 }
@@ -657,6 +834,30 @@ $('#setForm').addEventListener('submit', async e => {
   updateBanner();
 });
 let autoT; function setAuto(){ clearInterval(autoT); if(st.auto) autoT = setInterval(() => load(false), st.auto*60000); }
+
+function setHH(){ const r = document.documentElement.style; r.setProperty('--hh', document.querySelector('header').offsetHeight + 'px'); r.setProperty('--fh', ($('.fytop')?.offsetHeight || 48) + 'px'); }
+window.addEventListener('resize', setHH);
+$('#fyp').addEventListener('click', e => {
+  const b = e.target.closest('[data-a]'); if(!b) return;
+  const card = b.closest('.fc'); const it = st.items.find(i => i.id === card.dataset.id); if(!it) return;
+  const a = b.dataset.a;
+  if(a === 'like'){ if(FY.liked.has(it.id)){ FY.liked.delete(it.id); learn(it, -3); b.classList.remove('on'); } else { FY.liked.add(it.id); learn(it, 3); b.classList.add('on'); } }
+  if(a === 'dislike'){ learn(it, -3); card.style.opacity = .35; setTimeout(() => fyNav(1), 150); }
+  if(a === 'open') learn(it, 2);
+});
+document.addEventListener('keydown', e => {
+  if(st.view !== 'fuerdich' || e.target.closest('input,select,textarea,dialog')) return;
+  if(e.key === 'ArrowDown' || e.key === 'j'){ e.preventDefault(); fyNav(1); }
+  if(e.key === 'ArrowUp' || e.key === 'k'){ e.preventDefault(); fyNav(-1); }
+  if(e.key === 'l'){ document.querySelector('.fc[data-id="' + CSS.escape(FY.cur || '') + '"] [data-a=like]')?.click(); }
+});
+document.addEventListener('visibilitychange', () => {
+  if(document.hidden){ FY.paused = FY.cur; fyLeave(); }
+  else if(FY.paused && st.view === 'fuerdich'){ FY.cur = FY.paused; FY.t0 = Date.now(); FY.paused = null; }
+});
+$('#fyMix').addEventListener('click', () => { fyLeave(); fyBuild(true); $('#fyp').scrollTo(0, 0); });
+$('#fyProf').addEventListener('click', () => { renderProfil(); $('#profil').showModal(); });
+$('#profReset').addEventListener('click', () => { FY.w = {cat:{}, src:{}, land:{}, kw:{}, day:new Date().toDateString(), n:0}; FY.seen.clear(); FY.liked.clear(); fySave(); renderProfil(); fyBuild(true); });
 
 /* ---------------- Start ---------------- */
 if(!LOCAL){ for(const el of document.querySelectorAll('.only-local')) el.hidden = true; $('#reload').title = 'Neu laden (GitHub holt die Feeds alle 30 Minuten)'; }
