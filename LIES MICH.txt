@@ -22,6 +22,7 @@ WAS DRIN IST
 - Für dich: eine Meldung pro Bildschirm zum Durchwischen, wie bei TikTok. Die Seite lernt aus Herz und Daumen,
   aus der Verweildauer und aus geöffneten Artikeln, was dich interessiert. „Mein Profil“ zeigt, was sie gelernt hat.
   Ab und zu kommt bewusst etwas außerhalb deiner Interessen („Entdecken“).
+  Kategorien, Suche und über den Knopf „Filter“ auch Region, Land, Sender und Zeitraum wirken wie unter „Meldungen“.
 - Themen-Vergleich: Themen, über die gerade mehrere Länder berichten, mit allen Überschriften nebeneinander.
 - Livestreams: offizielle YouTube-Livestreams der Sender, mehrere gleichzeitig abspielbar.
 - Quellen: Status jedes Feeds (✓ oder Fehlermeldung). Sender lassen sich per Haken ein- und ausblenden.

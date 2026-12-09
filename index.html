@@ -83,7 +83,7 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
 <main class="wrap">
 <section id="v-meldungen" hidden>
   <div class="hot" id="hot" aria-label="Top-Themen"></div>
-  <div class="filters">
+  <div class="filters" id="filters">
     <div class="chips" id="cats"></div>
     <div class="row">
       <select id="fRegion" aria-label="Region"></select>
@@ -94,7 +94,7 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
         <option value="12">Letzte 12 Std.</option><option value="24">Letzte 24 Std.</option>
       </select>
       <label><input type="checkbox" id="fOrig"> Originaltitel zeigen</label>
-      <label><input type="checkbox" id="fBySrc"> Nach Sender ordnen</label>
+      <label class="no-fy"><input type="checkbox" id="fBySrc"> Nach Sender ordnen</label>
     </div>
   </div>
   <div class="banner" id="trBanner"></div>
@@ -128,7 +128,7 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
 <section id="v-fuerdich" hidden>
   <div class="fytop">
     <span class="stand" id="fyInfo">Wisch nach oben oder nutze ↑ ↓. Das Herz bedeutet „mehr davon“, der Daumen „weniger davon“. Wie lange du bleibst und was du öffnest, merkt sich die Seite ebenfalls.</span>
-    <span class="row"><button class="btn" id="fyMix">Neu mischen</button><button class="btn" id="fyProf">Mein Profil</button></span>
+    <span class="row"><button class="btn" id="fyFilter" aria-expanded="false">Filter</button><button class="btn" id="fyMix">Neu mischen</button><button class="btn" id="fyProf">Mein Profil</button></span>
   </div>
   <div class="fyp" id="fyp" tabindex="0" aria-label="Für dich – Meldungen zum Wischen"></div>
 </section>
@@ -176,6 +176,11 @@ body.fymode{overflow:hidden}
 .bar i{display:block;height:8px;border-radius:4px;background:var(--acc)}
 .bar i.neg{background:var(--mute)}
 .bar span:last-child{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+.filters.fy{padding-top:4px}
+.filters.fy .no-fy{display:none}
+.filters.fy:not(.open) .row{display:none}
+#fyFilter b{background:var(--acc);color:#fff;border-radius:999px;padding:0 7px;margin-left:6px;font-size:12px}
+.fc .o{font-size:13px;font-style:italic;opacity:.75;margin:-4px 0 8px}
 @media(max-width:600px){body.fymode .search,body.fymode .stand{display:none}.fyp{margin-inline:calc(-1*max(3vw,14px))}.fc,.fyend{border-radius:0;margin:0;height:100%}.fc .in{padding:20px 84px 26px 18px}.fytop .stand{display:none}}
 </style>
 
@@ -537,7 +542,7 @@ function fyWhy(it, hot){
 function fyBatch(n){
   const hot = new Set(clusters().flatMap(c => c.items.map(i => i.id)));
   const inQ = new Set(FY.q.map(x => x.it.id));
-  const pool = st.items.filter(it => !st.hidden.has(it.src) && !FY.seen.has(it.id) && !inQ.has(it.id));
+  const pool = filtered().filter(it => !FY.seen.has(it.id) && !inQ.has(it.id));   // dieselben Filter wie unter „Meldungen“
   const ranked = pool.map(it => ({it, s: fyScore(it, hot) + (Math.random() - 0.5) * 0.8})).sort((a, b) => b.s - a.s);
   const out = [], recent = FY.q.slice(-2).map(x => x.it.src);
   for(const x of ranked){                     // nicht zweimal hintereinander derselbe Sender
@@ -547,6 +552,9 @@ function fyBatch(n){
     const t = toks(x.it);
     if(t && FY.q.slice(-15).concat(out).some(o => { const u = toks(o.it); if(!u) return false; let n = 0; for(const w of t) if(u.has(w)) n++; return n >= 2 && n / Math.min(t.size, u.size) >= 0.6; })) continue;
     out.push({it: x.it, why: fyWhy(x.it, hot)});
+  }
+  if(out.length < n){                          // z. B. bei Filter auf einen Sender: Abwechslungs-Regel lockern
+    for(const x of ranked){ if(out.length >= n) break; if(!out.some(o => o.it.id === x.it.id)) out.push({it: x.it, why: fyWhy(x.it, hot)}); }
   }
   const rest = ranked.slice(Math.floor(ranked.length * 0.35)).filter(x => !out.some(o => o.it.id === x.it.id));
   if(rest.length > 5 && out.length > 3){       // Entdecken: ab und zu etwas außerhalb deiner Blase
@@ -571,7 +579,7 @@ function fyCard(x){
   const url = esc(safeUrl(it.url));
   el.innerHTML = '<div class="in"><span class="why' + (x.ex ? ' ex' : '') + '">' + esc(x.why) + '</span>' +
     '<div class="m2"><span class="flag">' + esc(s.flag) + '</span><b>' + esc(s.name) + '</b><span>· ' + esc(ago(it.ts)) + '</span></div>' +
-    '<h2>' + esc(title) + '</h2>' + (desc ? '<p class="d">' + esc(desc) + '</p>' : '') + '<div>' + cats + '</div></div>' +
+    '<h2>' + esc(title) + '</h2>' + (de && st.orig && it.de ? '<p class="o">' + esc(it.title) + '</p>' : '') + (desc ? '<p class="d">' + esc(desc) + '</p>' : '') + '<div>' + cats + '</div></div>' +
     '<div class="rail"><button class="rb' + (FY.liked.has(it.id) ? ' on' : '') + '" data-a="like" aria-label="Mehr davon">' + ICON.like + '</button><span class="rl">Mehr</span>' +
     '<button class="rb" data-a="dislike" aria-label="Weniger davon">' + ICON.dislike + '</button><span class="rl">Weniger</span>' +
     '<a class="rb" data-a="open" href="' + url + '" target="_blank" rel="noopener" aria-label="Artikel lesen">' + ICON.open + '</a><span class="rl">Lesen</span>' +
@@ -590,7 +598,11 @@ function fyAppend(n){
   const box = $('#fyp'); box.querySelector('.fyend')?.remove();
   const b = fyBatch(n);
   for(const x of b){ FY.q.push(x); const el = fyCard(x); box.appendChild(el); FY.io.observe(el); }
-  if(!b.length){ box.insertAdjacentHTML('beforeend', '<div class="fyend"><div><strong>Du bist auf dem neuesten Stand.</strong><br>Neue Meldungen kommen mit der nächsten Aktualisierung.</div></div>'); }
+  if(!b.length){
+    const f = fyActive();
+    box.insertAdjacentHTML('beforeend', '<div class="fyend"><div><strong>' + (f ? 'Keine weiteren Meldungen für diesen Filter.' : 'Du bist auf dem neuesten Stand.') + '</strong><br>' +
+      (f ? 'Ändere die Filter oder setz sie oben auf „Alle“ zurück.' : 'Neue Meldungen kommen mit der nächsten Aktualisierung.') + '</div></div>');
+  }
   if(TR && !TR.busy) runQueue();
 }
 function fyLeave(){                            // Verweildauer auswerten
@@ -614,6 +626,13 @@ function fyBuild(reset){
   }, {root: box, threshold: [0.6]});
   if(reset){ FY.q = []; box.innerHTML = ''; }
   FY.built = true; fyAppend(8);
+}
+function fyActive(){ return (st.cat !== 'alle' ? 1 : 0) + (st.region ? 1 : 0) + (st.land ? 1 : 0) + (st.s ? 1 : 0) + (st.hours ? 1 : 0) + (st.q ? 1 : 0); }
+function fyFilterBtn(){ const n = fyActive() - (st.cat !== 'alle' ? 1 : 0) - (st.q ? 1 : 0); $('#fyFilter').innerHTML = 'Filter' + (n ? '<b>' + n + '</b>' : ''); }
+function onFilter(){
+  buildFilters(); render();
+  if(st.view === 'fuerdich'){ fyLeave(); fyBuild(true); $('#fyp').scrollTo(0, 0); fyFilterBtn(); setHH(); }
+  else FY.built = false;                       // beim nächsten Öffnen von „Für dich“ neu aufbauen
 }
 function fyNav(d){ const box = $('#fyp'); box.scrollBy({top: d * box.clientHeight, behavior: 'smooth'}); }
 function renderProfil(){
@@ -818,6 +837,9 @@ function show(v){
   for(const t of document.querySelectorAll('.tab')) t.setAttribute('aria-selected', t.dataset.view === v);
   for(const id of ['meldungen','fuerdich','themen','live','quellen']) $('#v-' + id).hidden = id !== v;
   document.body.classList.toggle('fymode', v === 'fuerdich');
+  const fl = $('#filters');
+  if(v === 'fuerdich'){ $('#v-fuerdich').insertBefore(fl, $('#fyp')); fl.classList.add('fy'); fyFilterBtn(); }
+  else if(v === 'meldungen'){ $('#v-meldungen').insertBefore(fl, $('#trBanner')); fl.classList.remove('fy'); }
   if(v === 'fuerdich'){ setHH(); if(!FY.built && st.data) fyBuild(true); setTimeout(() => $('#fyp').focus({preventScroll:true}), 50); }
   if(v === 'themen') renderThemen();
   window.scrollTo(0, 0);
@@ -836,14 +858,15 @@ async function openSettings(){
 /* ---------------- Ereignisse ---------------- */
 document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => { location.hash = t.dataset.view; }));
 window.addEventListener('hashchange', () => show(location.hash.slice(1)));
-$('#cats').addEventListener('click', e => { const b = e.target.closest('.chip'); if(!b) return; st.cat = b.dataset.cat; store.set('wp_cat', st.cat); buildFilters(); render(); });
-$('#fRegion').addEventListener('change', e => { st.region = e.target.value; st.land = ''; st.s = ''; buildFilters(); render(); });
-$('#fLand').addEventListener('change', e => { st.land = e.target.value; st.s = ''; buildFilters(); render(); });
-$('#fSrc').addEventListener('change', e => { st.s = e.target.value; render(); });
-$('#fTime').addEventListener('change', e => { st.hours = +e.target.value; render(); });
-$('#fOrig').addEventListener('change', e => { st.orig = e.target.checked; store.set('wp_orig', st.orig); render(true); });
+$('#cats').addEventListener('click', e => { const b = e.target.closest('.chip'); if(!b) return; st.cat = b.dataset.cat; store.set('wp_cat', st.cat); onFilter(); });
+$('#fRegion').addEventListener('change', e => { st.region = e.target.value; st.land = ''; st.s = ''; onFilter(); });
+$('#fLand').addEventListener('change', e => { st.land = e.target.value; st.s = ''; onFilter(); });
+$('#fSrc').addEventListener('change', e => { st.s = e.target.value; onFilter(); });
+$('#fTime').addEventListener('change', e => { st.hours = +e.target.value; onFilter(); });
+$('#fOrig').addEventListener('change', e => { st.orig = e.target.checked; store.set('wp_orig', st.orig); render(true);
+  for(const fc of document.querySelectorAll('.fc')){ const it = st.items.find(i => i.id === fc.dataset.id); if(!it || !showDe(it) || !it.de) continue; fc.querySelector('.o')?.remove(); if(st.orig) fc.querySelector('h2').insertAdjacentHTML('afterend', '<p class="o">' + esc(it.title) + '</p>'); } });
 $('#fBySrc').addEventListener('change', e => { st.bySrc = e.target.checked; store.set('wp_bysrc', st.bySrc); render(); });
-let qT; $('#q').addEventListener('input', e => { clearTimeout(qT); qT = setTimeout(() => { st.q = e.target.value.trim(); if(st.view !== 'meldungen') location.hash = 'meldungen'; render(); }, 200); });
+let qT; $('#q').addEventListener('input', e => { clearTimeout(qT); qT = setTimeout(() => { st.q = e.target.value.trim(); if(st.view !== 'meldungen' && st.view !== 'fuerdich') location.hash = 'meldungen'; onFilter(); }, 400); });
 $('#more').addEventListener('click', () => { st.shown += PAGE; render(true); runQueue(); });
 $('#reload').addEventListener('click', () => load(true));
 $('#openSettings').addEventListener('click', openSettings);
@@ -868,7 +891,7 @@ $('#setForm').addEventListener('submit', async e => {
 });
 let autoT; function setAuto(){ clearInterval(autoT); if(st.auto) autoT = setInterval(() => load(false), st.auto*60000); }
 
-function setHH(){ const r = document.documentElement.style; r.setProperty('--hh', document.querySelector('header').offsetHeight + 'px'); r.setProperty('--fh', ($('.fytop')?.offsetHeight || 48) + 'px'); }
+function setHH(){ const r = document.documentElement.style; r.setProperty('--hh', document.querySelector('header').offsetHeight + 'px'); r.setProperty('--fh', (($('.fytop')?.offsetHeight || 48) + (st.view === 'fuerdich' ? $('#filters').offsetHeight : 0)) + 'px'); }
 window.addEventListener('resize', setHH);
 $('#fyp').addEventListener('click', e => {
   const b = e.target.closest('[data-a]'); if(!b) return;
@@ -888,6 +911,7 @@ document.addEventListener('visibilitychange', () => {
   if(document.hidden){ FY.paused = FY.cur; fyLeave(); }
   else if(FY.paused && st.view === 'fuerdich'){ FY.cur = FY.paused; FY.t0 = Date.now(); FY.paused = null; }
 });
+$('#fyFilter').addEventListener('click', () => { const o = $('#filters').classList.toggle('open'); $('#fyFilter').setAttribute('aria-expanded', o); setHH(); });
 $('#fyMix').addEventListener('click', () => { fyLeave(); fyBuild(true); $('#fyp').scrollTo(0, 0); });
 $('#fyProf').addEventListener('click', () => { renderProfil(); $('#profil').showModal(); });
 $('#profReset').addEventListener('click', () => { FY.w = {cat:{}, src:{}, land:{}, kw:{}, day:new Date().toDateString(), n:0}; FY.seen.clear(); FY.liked.clear(); fySave(); renderProfil(); fyBuild(true); });
