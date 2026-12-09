@@ -141,7 +141,7 @@ class Argos:
         return self._pair(mid, "en", tgt)
 
 
-REPEAT_RE = re.compile(r"(.{3,}?)\1{3,}")
+REPEAT_RE = re.compile(r"(.{4,}?)\1{2,}")
 MODEL_TAG = {"es": "2", "id": "2"}   # erhöhen, wenn ein Modell getauscht wird -> alte Übersetzungen verwerfen
 
 

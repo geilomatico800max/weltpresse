@@ -393,23 +393,26 @@ const TR = { tl:{}, need:new Set(), none:new Set(), busy:false, done:0, total:0,
 // showDe: diese Meldung wird auf Deutsch angezeigt (alle Fremdsprachen; Englisch nur, wenn in den Einstellungen gewünscht)
 const showDe = it => { const l = (st.src[it.src]||{}).lang; return l !== 'de' && (l !== 'en' || st.trEn); };
 // needsTr: Browser muss selbst übersetzen, weil GitHub noch keine Übersetzung geliefert hat
-const needsTr = it => showDe(it) && !it.de;
+// Für Japanisch und Koreanisch ist Chromes Übersetzer deutlich besser als das freie Modell auf GitHub – wenn verfügbar, bevorzugen
+const CLIENT_PREF = ['ja', 'ko'];
+const needsTr = it => showDe(it) && (!it.de || (CLIENT_PREF.includes((st.src[it.src]||{}).lang) && !it.deClient));
 const canTr = l => !!(TR.tl[l] || TR.deepl);
 
+const noDe = l => st.items.some(it => st.src[it.src].lang === l && showDe(it) && !it.de);
 async function initTranslation(gesture){
   const langs = [...new Set(st.items.filter(needsTr).map(it => st.src[it.src].lang))];
   if(!langs.length){ updateBanner(); return; }
   TR.need.clear(); TR.none.clear();
   for(const l of langs){
     if(TR.tl[l]) continue;
-    if(!('Translator' in self)){ if(!TR.deepl) TR.none.add(l); continue; }
+    if(!('Translator' in self)){ if(!TR.deepl && noDe(l)) TR.none.add(l); continue; }
     try{
       const a = await Translator.availability({sourceLanguage:l, targetLanguage:'de'});
-      if(a === 'unavailable'){ if(!TR.deepl) TR.none.add(l); continue; }
+      if(a === 'unavailable'){ if(!TR.deepl && noDe(l)) TR.none.add(l); continue; }
       if(a === 'available' || gesture){
         TR.tl[l] = await Translator.create({sourceLanguage:l, targetLanguage:'de', monitor(m){ m.addEventListener('downloadprogress', e => banner('Lade Übersetzungsmodell (' + esc(LANG[l]||l) + ') … ' + Math.round(e.loaded*100) + ' %', e.loaded)); }});
       } else if(!TR.deepl) TR.need.add(l);
-    }catch(e){ if(!TR.deepl) TR.need.add(l); }
+    }catch(e){ if(!TR.deepl && noDe(l)) TR.need.add(l); }
   }
   updateBanner(); render(true);
   runQueue();
@@ -474,7 +477,7 @@ async function runQueue(){
         const lang = st.src[group[0].src].lang;
         const res = await translateBatch(group.map(it => it.title), lang);
         group.forEach((it, i) => {
-          if(res && res[i]){ it.de = res[i]; trCache[lang + ':' + hash(it.title)] = res[i]; categorize(it); patchItem(it); }
+          if(res && res[i]){ it.de = res[i]; it.deClient = true; trCache[lang + ':' + hash(it.title)] = res[i]; categorize(it); patchItem(it); }
         });
         TR.done += group.length;
         if(++n % 8 === 0){ updateBanner(); trSave(); }
@@ -638,7 +641,9 @@ async function load(force){
       const o = old.get(it.id);
       const s = st.src[it.src];
       if(s.lang !== 'de'){
-        it.de = it.de || (o && o.de) || cached(it.title, s.lang);
+        const c = cached(it.title, s.lang);
+        if(c && CLIENT_PREF.includes(s.lang)){ it.de = c; it.deClient = true; }
+        else it.de = it.de || (o && o.de) || c;
         it.deDesc = it.deDesc || (o && o.deDesc) || (it.desc ? cached(it.desc, s.lang) : undefined);
       }
       categorize(it); return it;
