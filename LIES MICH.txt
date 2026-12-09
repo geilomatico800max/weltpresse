@@ -1,0 +1,33 @@
+WELTPRESSE – dein persönlicher Nachrichten-Reader
+==================================================
+
+STARTEN
+1. Den Ordner „Weltpresse“ an einen festen Ort legen, z. B. in „Dokumente“.
+2. Doppelklick auf „Weltpresse starten.command“.
+   Beim ersten Mal blockiert macOS das eventuell. Dann: Rechtsklick → „Öffnen“ → „Öffnen“ bestätigen.
+   Falls Python fehlt, bietet macOS die Installation der Entwicklerwerkzeuge an. Bestätigen und danach erneut starten.
+3. Chrome öffnet sich mit http://localhost:8765.
+   Beim ersten Start oben auf „Übersetzung aktivieren“ klicken. Chrome lädt dann einmalig die Sprachmodelle.
+4. Das Terminal-Fenster offen lassen, solange du die Seite nutzt. Schließen = Programm beenden.
+
+WAS DRIN IST
+- Meldungen: ca. 65 Quellen aus allen G20-Staaten, der EU und der Afrikanischen Union, dazu deine Wunschsender.
+  Alle Überschriften erscheinen auf Deutsch, der Klick führt zum Originalartikel.
+  Für fremdsprachige Artikel gibt es zusätzlich den Link „Auf Deutsch lesen“, der den ganzen Artikel über Google Übersetzer öffnet.
+- Kategorien: Politik, National, Global, Konflikte & Krieg, Wirtschaft & Finanzen, Unwetter & Naturereignisse,
+  Klima & Umwelt, Kultur, Sport, Wissenschaft, Technik & Digitales, Gesundheit, Justiz & Kriminalität,
+  Migration, Unglücke, Gesellschaft & Panorama.
+  Die Zuordnung erfolgt automatisch über Stichwörter, eine Meldung kann mehrere Kategorien haben.
+- Filter: Region, Land, Sender, Zeitraum, Suche, „Nach Sender ordnen“, „Originaltitel zeigen“.
+- Themen-Vergleich: Themen, über die gerade mehrere Länder berichten, mit allen Überschriften nebeneinander.
+- Livestreams: offizielle YouTube-Livestreams der Sender, mehrere gleichzeitig abspielbar.
+- Quellen: Status jedes Feeds (✓ oder Fehlermeldung). Sender lassen sich per Haken ein- und ausblenden.
+
+GUT ZU WISSEN
+- Die Übersetzung macht Chrome direkt auf deinem Mac: kostenlos, ohne Konto.
+  In Safari oder Firefox geht das nicht. Dort kannst du in den Einstellungen (⚙︎) einen kostenlosen
+  DeepL-API-Schlüssel eintragen (deepl.com → „API Free“).
+- Feeds werden höchstens alle 8 Minuten neu geladen. Die Seite aktualisiert sich standardmäßig alle 10 Minuten (einstellbar).
+- Sender ändern gelegentlich ihre Feed-Adressen. Zeigt eine Quelle im Reiter „Quellen“ dauerhaft einen Fehler,
+  steht die Adresse in weltpresse.py in der Liste SOURCES und kann dort angepasst werden.
+- Livestream-Kanäle stehen in index.html in der Liste LIVE.
