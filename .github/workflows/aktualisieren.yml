@@ -25,6 +25,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: write          # für den Daten-Branch "daten" (Rohmaterial fürs Briefing)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,10 +52,24 @@ jobs:
           WP_TR_CACHE: .wp-cache/translations.json
           WP_MODELS: ~/.cache/weltpresse-models
           WP_TR_BUDGET: "600"
+          WP_ARCHIVE: .wp-cache/archiv.json
+          WP_BRIEFING_INPUT: site/briefing-input.json
         run: |
           mkdir -p site
           cp index.html site/index.html
+          if [ -d briefing ]; then cp -r briefing site/; fi
           python weltpresse.py --build site/news.json
+      - name: Briefing-Daten bereitstellen (Branch "daten")
+        if: hashFiles('site/briefing-input.json') != ''
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          rm -rf /tmp/daten && mkdir -p /tmp/daten && cp site/briefing-input.json /tmp/daten/
+          cd /tmp/daten
+          git init -q -b daten
+          git add briefing-input.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Briefing-Daten $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" daten
       - name: Übersetzungen speichern
         if: always()
         uses: actions/cache/save@v4

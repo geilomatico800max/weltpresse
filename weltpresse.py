@@ -546,6 +546,14 @@ def build(path):
         except Exception as e:
             print("Übersetzung übersprungen: %s" % e)
     payload["translated"] = tr_info
+    if os.environ.get("WP_BRIEFING_INPUT"):
+        try:
+            import briefing_daten
+            arch = briefing_daten.update_archive(
+                os.environ.get("WP_ARCHIVE", os.path.join(HERE, ".wp-cache", "archiv.json")), payload["items"])
+            briefing_daten.build_input(arch, SOURCES, os.environ["WP_BRIEFING_INPUT"])
+        except Exception as e:
+            print("Briefing-Daten übersprungen: %s" % e)
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))

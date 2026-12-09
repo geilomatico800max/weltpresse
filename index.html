@@ -60,6 +60,7 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
     <nav class="tabs" role="tablist">
       <button class="tab" role="tab" data-view="meldungen">Meldungen</button>
       <button class="tab" role="tab" data-view="fuerdich">Für dich</button>
+      <button class="tab" role="tab" data-view="briefing">Briefing</button>
       <button class="tab" role="tab" data-view="themen">Themen-Vergleich</button>
       <button class="tab" role="tab" data-view="live">Livestreams</button>
       <button class="tab" role="tab" data-view="quellen">Quellen</button>
@@ -182,6 +183,32 @@ body.fymode{overflow:hidden}
 #fyFilter b{background:var(--acc);color:#fff;border-radius:999px;padding:0 7px;margin-left:6px;font-size:12px}
 .fc .o{font-size:13px;font-style:italic;opacity:.75;margin:-4px 0 8px}
 @media(max-width:600px){body.fymode .search,body.fymode .stand{display:none}.fyp{margin-inline:calc(-1*max(3vw,14px))}.fc,.fyend{border-radius:0;margin:0;height:100%}.fc .in{padding:20px 84px 26px 18px}.fytop .stand{display:none}}
+</style>
+
+<section id="v-briefing" hidden>
+  <div class="bfbar"><select id="bfDate" aria-label="Briefing auswählen"></select></div>
+  <article class="bf" id="bf"><p class="empty">Lade Briefing …</p></article>
+</section>
+<style>
+.bfbar{display:flex;justify-content:flex-end;padding:12px 0 0}
+.bfbar select{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);min-height:38px}
+.bf{max-width:720px;margin:0 auto 60px}
+.bf .kick{color:var(--acc);font-weight:600;font-size:14px;margin:18px 0 4px}
+.bf h1{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(30px,5vw,44px);line-height:1.08;margin:0 0 10px;text-wrap:balance}
+.bf .lead{font-size:18px;line-height:1.55;margin:0 0 8px}
+.bf .meta3{color:var(--mute);font-size:13.5px;margin-bottom:26px}
+.bf .toc{display:grid;gap:6px;margin:0 0 30px;padding:16px 18px;background:var(--bg2);border-radius:10px;counter-reset:t}
+.bf .toc a{text-decoration:none;font-weight:600;counter-increment:t}
+.bf .toc a::before{content:counter(t) ". ";color:var(--acc)}
+.bf h2{font-family:"Source Serif 4",Georgia,serif;font-size:25px;line-height:1.2;margin:34px 0 10px;text-wrap:balance}
+.bf h3.rub{font-size:13px;color:var(--mute);margin:34px 0 6px;padding-top:14px;border-top:2px solid var(--ink)}
+.bf p{font-size:17px;line-height:1.62;margin:0 0 12px}
+.bf .persp{border-left:3px solid var(--acc);padding:4px 0 4px 14px;color:var(--mute);font-size:15.5px}
+.bf .q{font-size:13px;color:var(--mute);display:flex;gap:6px 12px;flex-wrap:wrap;margin:6px 0 0}
+.bf .q a{color:var(--acc);text-decoration:none;font-weight:600}
+.bf .k{padding:12px 0;border-bottom:1px solid var(--line)}
+.bf .k b{display:block;font-size:17px;margin-bottom:2px}
+.bf .k p{font-size:15.5px;margin:0}
 </style>
 
 <section id="v-themen" hidden>
@@ -829,13 +856,50 @@ function renderQuellen(){
   $('#qt').innerHTML = h + '</tbody>';
 }
 
+/* ---------------- Morgen-Briefing ---------------- */
+const BF_BASE = LOCAL ? 'https://raw.githubusercontent.com/geilomatico800max/weltpresse/main/briefing/' : 'briefing/';
+const BF = {loaded:false, index:[]};
+const qHTML = qs => (qs && qs.length) ? '<div class="q">Quellen: ' + qs.map(q => '<a href="' + esc(safeUrl(q.url)) + '" target="_blank" rel="noopener">' + esc(q.name) + ' ↗</a>').join('') + '</div>' : '';
+function fmtDate(d){ try{ return new Date(d + 'T12:00:00').toLocaleDateString('de-DE', {weekday:'long', day:'numeric', month:'long', year:'numeric'}); }catch(e){ return d; } }
+async function loadBriefing(date){
+  const box = $('#bf');
+  try{
+    if(!BF.loaded){
+      BF.loaded = true;
+      try{ BF.index = await (await fetch(BF_BASE + 'index.json?t=' + Date.now(), {cache:'no-store'})).json(); }catch(e){ BF.index = []; }
+      $('#bfDate').innerHTML = BF.index.map(d => '<option value="' + esc(d) + '">' + esc(fmtDate(d)) + '</option>').join('');
+      $('#bfDate').hidden = BF.index.length < 2;
+    }
+    const r = await fetch(BF_BASE + (date ? date + '.json' : 'latest.json') + '?t=' + Date.now(), {cache:'no-store'});
+    if(!r.ok) throw new Error('fehlt');
+    const b = await r.json();
+    if(!date && b.datum) $('#bfDate').value = b.datum;
+    const top = b.top || [];
+    let h = '<div class="kick">Morgen-Briefing · ' + esc(fmtDate(b.datum)) + '</div><h1>' + esc(b.titel || 'Was gestern wichtig war') + '</h1>' +
+      (b.einleitung ? '<p class="lead">' + esc(b.einleitung) + '</p>' : '') +
+      '<div class="meta3">Etwa ' + esc(b.lesezeit || 10) + ' Minuten Lesezeit · geschrieben von Claude aus ' + esc(b.basis || 'den Meldungen der Weltpresse-Quellen') + '</div>';
+    if(top.length) h += '<nav class="toc">' + top.map((t, i) => '<a href="#briefing" data-jump="bt' + i + '">' + esc(t.ueberschrift) + '</a>').join('') + '</nav>';
+    h += top.map((t, i) => '<h2 id="bt' + i + '">' + esc(t.ueberschrift) + '</h2>' + (t.absaetze || []).map(p => '<p>' + esc(p) + '</p>').join('') +
+      (t.perspektiven ? '<p class="persp">' + esc(t.perspektiven) + '</p>' : '') + qHTML(t.quellen)).join('');
+    for(const sec of (b.kurz || [])){
+      h += '<h3 class="rub">' + esc(sec.rubrik) + '</h3>' + (sec.meldungen || []).map(m => '<div class="k"><b>' + esc(m.ueberschrift) + '</b><p>' + esc(m.text || '') + '</p>' + qHTML(m.quellen) + '</div>').join('');
+    }
+    box.innerHTML = h;
+  }catch(e){
+    box.innerHTML = '<p class="empty">Noch kein Briefing vorhanden. Das erste erscheint am nächsten Morgen gegen 6 Uhr.</p>';
+  }
+}
+$('#bfDate').addEventListener('change', e => loadBriefing(e.target.value));
+$('#bf').addEventListener('click', e => { const a = e.target.closest('[data-jump]'); if(!a) return; e.preventDefault(); document.getElementById(a.dataset.jump)?.scrollIntoView({behavior:'smooth'}); });
+
 /* ---------------- Ansichten ---------------- */
 function show(v){
-  if(!['meldungen','fuerdich','themen','live','quellen'].includes(v)) v = 'meldungen';
+  if(!['meldungen','fuerdich','briefing','themen','live','quellen'].includes(v)) v = 'meldungen';
   if(st.view === 'fuerdich' && v !== 'fuerdich') fyLeave();
   st.view = v;
   for(const t of document.querySelectorAll('.tab')) t.setAttribute('aria-selected', t.dataset.view === v);
-  for(const id of ['meldungen','fuerdich','themen','live','quellen']) $('#v-' + id).hidden = id !== v;
+  for(const id of ['meldungen','fuerdich','briefing','themen','live','quellen']) $('#v-' + id).hidden = id !== v;
+  if(v === 'briefing' && !$('#bf').dataset.done){ $('#bf').dataset.done = 1; loadBriefing(); }
   document.body.classList.toggle('fymode', v === 'fuerdich');
   const fl = $('#filters');
   if(v === 'fuerdich'){ $('#v-fuerdich').insertBefore(fl, $('#fyp')); fl.classList.add('fy'); fyFilterBtn(); }
