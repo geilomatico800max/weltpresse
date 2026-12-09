@@ -59,7 +59,7 @@ SOURCES = [
     S("globalnews", "Global News", "Kanada", "🇨🇦", "Nordamerika", "en",
       ["https://globalnews.ca/feed/"], "https://globalnews.ca"),
     S("ctv", "CTV News", "Kanada", "🇨🇦", "Nordamerika", "en",
-      ["https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"], "https://www.ctvnews.ca"),
+      ["https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"], "https://www.ctvnews.ca", shift=-5),
     # Mexiko
     S("eluniversal", "El Universal", "Mexiko", "🇲🇽", "Lateinamerika", "es",
       ["https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml", "https://www.eluniversal.com.mx/rss.xml"], "https://www.eluniversal.com.mx"),
