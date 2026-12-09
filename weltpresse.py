@@ -27,9 +27,10 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
 # ---------------------------------------------------------------------------
 # Quellen: id, Name, Land, Flagge, Region, Sprache, Feeds (Reihenfolge = Fallback), Startseite, Hinweis
 # ---------------------------------------------------------------------------
-def S(id, name, land, flag, region, lang, feeds, home, note=""):
+def S(id, name, land, flag, region, lang, feeds, home, note="", shift=0):
+    # shift: Stunden-Korrektur für Feeds mit falscher Zeitzone
     return {"id": id, "name": name, "land": land, "flag": flag, "region": region,
-            "lang": lang, "feeds": feeds, "home": home, "note": note}
+            "lang": lang, "feeds": feeds, "home": home, "note": note, "shift": shift}
 
 SOURCES = [
     # Deutschland
@@ -58,12 +59,12 @@ SOURCES = [
     S("globalnews", "Global News", "Kanada", "🇨🇦", "Nordamerika", "en",
       ["https://globalnews.ca/feed/"], "https://globalnews.ca"),
     S("ctv", "CTV News", "Kanada", "🇨🇦", "Nordamerika", "en",
-      ["https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009"], "https://www.ctvnews.ca"),
+      ["https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"], "https://www.ctvnews.ca"),
     # Mexiko
     S("eluniversal", "El Universal", "Mexiko", "🇲🇽", "Lateinamerika", "es",
       ["https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml", "https://www.eluniversal.com.mx/rss.xml"], "https://www.eluniversal.com.mx"),
-    S("milenio", "Milenio", "Mexiko", "🇲🇽", "Lateinamerika", "es",
-      ["https://www.milenio.com/rss"], "https://www.milenio.com"),
+    S("jornada", "La Jornada", "Mexiko", "🇲🇽", "Lateinamerika", "es",
+      ["https://www.jornada.com.mx/rss/edicion.xml"], "https://www.jornada.com.mx"),
     S("elfinanciero", "El Financiero", "Mexiko", "🇲🇽", "Lateinamerika", "es",
       ["https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml"], "https://www.elfinanciero.com.mx"),
     # Brasilien
@@ -98,16 +99,18 @@ SOURCES = [
     S("ansa", "ANSA", "Italien", "🇮🇹", "Europa", "it",
       ["https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml"], "https://www.ansa.it"),
     S("corriere", "Corriere della Sera", "Italien", "🇮🇹", "Europa", "it",
-      ["https://xml2.corriereobjects.it/rss/homepage.xml"], "https://www.corriere.it"),
+      ["https://www.corriere.it/dynamic-feed/rss/homepage.xml", "https://www.corriere.it/dynamic-feed/rss/section/Esteri.xml"], "https://www.corriere.it"),
     S("repubblica", "la Repubblica", "Italien", "🇮🇹", "Europa", "it",
       ["https://www.repubblica.it/rss/homepage/rss2.0.xml"], "https://www.repubblica.it"),
+    S("rainews", "Rai News", "Italien", "🇮🇹", "Europa", "it",
+      ["https://www.rainews.it/rss/tutti"], "https://www.rainews.it", "öffentlich-rechtlich"),
     # Europäische Union
     S("euronews", "Euronews", "Europäische Union", "🇪🇺", "Europa", "en",
       ["https://www.euronews.com/rss?format=mrss&level=theme&name=news", "https://www.euronews.com/rss"], "https://www.euronews.com"),
     S("politico", "Politico Europe", "Europäische Union", "🇪🇺", "Europa", "en",
       ["https://www.politico.eu/feed/"], "https://www.politico.eu"),
     S("euobserver", "EUobserver", "Europäische Union", "🇪🇺", "Europa", "en",
-      ["https://euobserver.com/rss.xml", "https://xml.euobserver.com/rss.xml"], "https://euobserver.com"),
+      ["https://euobserver.com/feed"], "https://euobserver.com"),
     # Russland (staatliche Sender wie RT/RIA sind in der EU sanktioniert -> unabhängige Medien + Interfax)
     S("meduza", "Meduza", "Russland", "🇷🇺", "Europa", "en",
       ["https://meduza.io/rss/en/all"], "https://meduza.io/en", "unabhängig, Redaktion im Exil"),
@@ -119,10 +122,12 @@ SOURCES = [
     S("anadolu", "Anadolu Ajansı", "Türkei", "🇹🇷", "Europa", "en",
       ["https://www.aa.com.tr/en/rss/default?cat=guncel"], "https://www.aa.com.tr/en", "staatliche Nachrichtenagentur"),
     S("hurriyet", "Hürriyet Daily News", "Türkei", "🇹🇷", "Europa", "en",
-      ["https://www.hurriyetdailynews.com/rss"], "https://www.hurriyetdailynews.com"),
+      ["https://www.hurriyetdailynews.com/rss/turkey"], "https://www.hurriyetdailynews.com"),
     S("dailysabah", "Daily Sabah", "Türkei", "🇹🇷", "Europa", "en",
       ["https://www.dailysabah.com/rssFeed/turkey", "https://www.dailysabah.com/rss"], "https://www.dailysabah.com", "regierungsnah"),
     # Saudi-Arabien
+    S("aawsat", "Asharq Al-Awsat", "Saudi-Arabien", "🇸🇦", "Nahost", "en",
+      ["https://english.aawsat.com/feed"], "https://english.aawsat.com"),
     S("arabnews", "Arab News", "Saudi-Arabien", "🇸🇦", "Nahost", "en",
       ["https://www.arabnews.com/cat/1/rss.xml"], "https://www.arabnews.com"),
     S("saudigazette", "Saudi Gazette", "Saudi-Arabien", "🇸🇦", "Nahost", "en",
@@ -130,8 +135,10 @@ SOURCES = [
     S("alarabiya", "Al Arabiya", "Saudi-Arabien", "🇸🇦", "Nahost", "en",
       ["https://english.alarabiya.net/feed/rss2/en.xml"], "https://english.alarabiya.net"),
     # Südafrika
-    S("news24", "News24", "Südafrika", "🇿🇦", "Afrika", "en",
-      ["https://feeds.news24.com/articles/news24/TopStories/rss"], "https://www.news24.com"),
+    S("citizen", "The Citizen", "Südafrika", "🇿🇦", "Afrika", "en",
+      ["https://www.citizen.co.za/feed/"], "https://www.citizen.co.za"),
+    S("enca", "eNCA", "Südafrika", "🇿🇦", "Afrika", "en",
+      ["https://www.enca.com/rss.xml"], "https://www.enca.com"),
     S("iol", "IOL", "Südafrika", "🇿🇦", "Afrika", "en",
       ["https://iol.co.za/rss/iol/news/", "https://www.iol.co.za/cmlink/1.640"], "https://iol.co.za"),
     S("dailymaverick", "Daily Maverick", "Südafrika", "🇿🇦", "Afrika", "en",
@@ -149,38 +156,40 @@ SOURCES = [
     S("ndtv", "NDTV", "Indien", "🇮🇳", "Asien & Pazifik", "en",
       ["https://feeds.feedburner.com/ndtvnews-top-stories"], "https://www.ndtv.com"),
     # China
-    S("chinadaily", "China Daily", "China", "🇨🇳", "Asien & Pazifik", "en",
-      ["https://www.chinadaily.com.cn/rss/world_rss.xml", "http://www.chinadaily.com.cn/rss/china_rss.xml"], "https://www.chinadaily.com.cn", "staatlich"),
+    S("ecns", "China News Service", "China", "🇨🇳", "Asien & Pazifik", "en",
+      ["https://www.ecns.cn/rss/rss.xml"], "https://www.ecns.cn", "staatlich", shift=-8),
     S("cgtn", "CGTN", "China", "🇨🇳", "Asien & Pazifik", "en",
       ["https://www.cgtn.com/subscribe/rss/section/world.xml", "https://www.cgtn.com/subscribe/rss/section/china.xml"], "https://www.cgtn.com", "staatlich"),
     S("scmp", "South China Morning Post", "China (Hongkong)", "🇭🇰", "Asien & Pazifik", "en",
       ["https://www.scmp.com/rss/91/feed", "https://www.scmp.com/rss/2/feed"], "https://www.scmp.com"),
     # Japan
     S("nhk", "NHK", "Japan", "🇯🇵", "Asien & Pazifik", "ja",
-      ["https://www3.nhk.or.jp/rss/news/cat0.xml"], "https://www3.nhk.or.jp/news/", "öffentlich-rechtlich"),
+      ["https://news.web.nhk/n-data/conf/na/rss/cat0.xml", "https://www3.nhk.or.jp/rss/news/cat0.xml"], "https://www3.nhk.or.jp/news/", "öffentlich-rechtlich"),
     S("japantimes", "The Japan Times", "Japan", "🇯🇵", "Asien & Pazifik", "en",
       ["https://www.japantimes.co.jp/feed/"], "https://www.japantimes.co.jp"),
-    S("kyodo", "Kyodo News", "Japan", "🇯🇵", "Asien & Pazifik", "en",
-      ["https://english.kyodonews.net/rss/all.xml"], "https://english.kyodonews.net"),
+    S("mainichi", "The Mainichi", "Japan", "🇯🇵", "Asien & Pazifik", "en",
+      ["https://mainichi.jp/rss/etc/english_latest.rss"], "https://mainichi.jp/english/"),
+    S("asahi", "Asahi Shimbun", "Japan", "🇯🇵", "Asien & Pazifik", "ja",
+      ["https://www.asahi.com/rss/asahi/newsheadlines.rdf"], "https://www.asahi.com"),
     # Südkorea
     S("yonhap", "Yonhap", "Südkorea", "🇰🇷", "Asien & Pazifik", "en",
       ["https://en.yna.co.kr/RSS/news.xml"], "https://en.yna.co.kr"),
     S("koreaherald", "The Korea Herald", "Südkorea", "🇰🇷", "Asien & Pazifik", "en",
       ["https://www.koreaherald.com/rss/newsAll", "https://www.koreaherald.com/common/rss_xml.php?ct=102"], "https://www.koreaherald.com"),
-    S("koreatimes", "The Korea Times", "Südkorea", "🇰🇷", "Asien & Pazifik", "en",
-      ["https://www.koreatimes.co.kr/www/rss/nation.xml", "https://feed.koreatimes.co.kr/k/allnews.xml"], "https://www.koreatimes.co.kr"),
+    S("chosun", "Chosun Ilbo", "Südkorea", "🇰🇷", "Asien & Pazifik", "ko",
+      ["https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"], "https://www.chosun.com"),
     # Indonesien
     S("antara", "ANTARA", "Indonesien", "🇮🇩", "Asien & Pazifik", "en",
       ["https://en.antaranews.com/rss/news.xml"], "https://en.antaranews.com", "staatliche Nachrichtenagentur"),
     S("tempo", "Tempo", "Indonesien", "🇮🇩", "Asien & Pazifik", "en",
       ["https://en.tempo.co/rss/", "https://rss.tempo.co/"], "https://en.tempo.co"),
-    S("kompas", "Kompas", "Indonesien", "🇮🇩", "Asien & Pazifik", "id",
-      ["https://www.kompas.com/getrss/all", "https://rss.kompas.com/"], "https://www.kompas.com"),
+    S("cnnid", "CNN Indonesia", "Indonesien", "🇮🇩", "Asien & Pazifik", "id",
+      ["https://www.cnnindonesia.com/nasional/rss"], "https://www.cnnindonesia.com"),
     # Australien
     S("abcau", "ABC News (Australien)", "Australien", "🇦🇺", "Asien & Pazifik", "en",
       ["https://www.abc.net.au/news/feed/51120/rss.xml"], "https://www.abc.net.au/news"),
     S("sbs", "SBS News", "Australien", "🇦🇺", "Asien & Pazifik", "en",
-      ["https://www.sbs.com.au/news/feed"], "https://www.sbs.com.au/news"),
+      ["https://www.sbs.com.au/news/topic/latest/feed", "https://www.sbs.com.au/news/feed"], "https://www.sbs.com.au/news"),
     S("smh", "Sydney Morning Herald", "Australien", "🇦🇺", "Asien & Pazifik", "en",
       ["https://www.smh.com.au/rss/feed.xml"], "https://www.smh.com.au"),
 ]
@@ -378,6 +387,8 @@ def fetch_source(src):
             out, seen = [], set()
             for it in raw:
                 d = parse_date(it["date"])
+                if d and src.get("shift"):
+                    d = d + timedelta(hours=src["shift"])
                 if d and d > now + timedelta(hours=2):
                     d = now
                 if d and (now - d) > timedelta(days=MAX_AGE_DAYS):
@@ -393,6 +404,9 @@ def fetch_source(src):
                     "tags": it["tags"], "ts": int(d.timestamp()) if d else None,
                 })
             out.sort(key=lambda x: x["ts"] or 0, reverse=True)
+            if not out:
+                errors.append("keine aktuellen Meldungen: " + url)
+                continue
             return out[:MAX_ITEMS_PER_SOURCE], {"ok": True, "feed": url, "count": len(out[:MAX_ITEMS_PER_SOURCE])}
         except urllib.error.HTTPError as e:
             errors.append("HTTP %s: %s" % (e.code, url))
@@ -412,7 +426,7 @@ def collect(force=False):
         status[src["id"]] = st
     payload = {
         "updated": int(time.time()),
-        "sources": [{k: v for k, v in s.items() if k != "feeds"} for s in SOURCES],
+        "sources": [{k: v for k, v in s.items() if k not in ("feeds", "shift")} for s in SOURCES],
         "status": status,
         "items": items,
     }

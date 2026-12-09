@@ -11,7 +11,7 @@ STARTEN
 4. Das Terminal-Fenster offen lassen, solange du die Seite nutzt. Schließen = Programm beenden.
 
 WAS DRIN IST
-- Meldungen: ca. 65 Quellen aus allen G20-Staaten, der EU und der Afrikanischen Union, dazu deine Wunschsender.
+- Meldungen: rund 70 Quellen aus allen G20-Staaten, der EU und der Afrikanischen Union, dazu deine Wunschsender.
   Alle Überschriften erscheinen auf Deutsch, der Klick führt zum Originalartikel.
   Für fremdsprachige Artikel gibt es zusätzlich den Link „Auf Deutsch lesen“, der den ganzen Artikel über Google Übersetzer öffnet.
 - Kategorien: Politik, National, Global, Konflikte & Krieg, Wirtschaft & Finanzen, Unwetter & Naturereignisse,
