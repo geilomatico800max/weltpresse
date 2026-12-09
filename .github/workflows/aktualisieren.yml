@@ -24,17 +24,41 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Feeds abrufen
+      - name: Übersetzungsprogramm installieren
+        run: pip install --quiet ctranslate2 sentencepiece
+      - name: Übersetzungsmodelle (zwischengespeichert)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/weltpresse-models
+          key: argos-modelle-v1
+      - name: Bisherige Übersetzungen laden
+        uses: actions/cache/restore@v4
+        with:
+          path: .wp-cache
+          key: uebersetzungen-${{ github.run_id }}
+          restore-keys: uebersetzungen-
+      - name: Feeds abrufen und übersetzen
+        env:
+          WP_TRANSLATE: "1"
+          WP_TR_CACHE: .wp-cache/translations.json
+          WP_MODELS: ~/.cache/weltpresse-models
+          WP_TR_BUDGET: "600"
         run: |
           mkdir -p site
           cp index.html site/index.html
           python weltpresse.py --build site/news.json
+      - name: Übersetzungen speichern
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .wp-cache
+          key: uebersetzungen-${{ github.run_id }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

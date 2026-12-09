@@ -534,6 +534,18 @@ def build(path):
     """Statischer Modus für GitHub: alle Feeds abrufen und als JSON-Datei schreiben."""
     t0 = time.time()
     payload = collect(True)
+    tr_info = None
+    if os.environ.get("WP_TRANSLATE") == "1":
+        try:
+            import uebersetzer
+            tr_info = uebersetzer.translate_payload(
+                payload, SOURCES,
+                cache_path=os.environ.get("WP_TR_CACHE", os.path.join(HERE, ".wp-cache", "translations.json")),
+                model_dir=os.path.expanduser(os.environ.get("WP_MODELS", "~/.cache/weltpresse-models")),
+                budget_s=int(os.environ.get("WP_TR_BUDGET", "420")))
+        except Exception as e:
+            print("Übersetzung übersprungen: %s" % e)
+    payload["translated"] = tr_info
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
@@ -543,6 +555,7 @@ def build(path):
     print("Weltpresse: %d Meldungen, %d/%d Quellen ok, %.1f s" % (len(payload["items"]), len(ok), len(SOURCES), time.time() - t0))
     lines = ["## Weltpresse – Feed-Test", "",
              "**%d Meldungen** aus **%d von %d** Quellen" % (len(payload["items"]), len(ok), len(SOURCES)), "",
+             ("Übersetzung: %(neu)d neu, %(cache)d aus Zwischenspeicher, %(offen)d noch offen" % tr_info) if tr_info else "Übersetzung: aus", "",
              "| | Land | Sender | Ergebnis |", "|---|---|---|---|"]
     for s in SOURCES:
         x = st[s["id"]]

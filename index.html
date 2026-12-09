@@ -252,6 +252,7 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
       <strong style="font-size:14px">Übersetzung</strong>
       <p id="trInfo" style="margin-top:4px"></p>
     </div>
+    <label style="display:flex;gap:8px;align-items:center;font-weight:500"><input type="checkbox" id="trEn" style="width:18px;height:18px"> Englische Überschriften auch auf Deutsch anzeigen</label>
     <label class="only-local">DeepL-API-Schlüssel (optional)
       <input id="deeplKey" type="password" autocomplete="off" placeholder="nur nötig außerhalb von Chrome">
     </label>
@@ -358,7 +359,7 @@ function hash(s){ let h = 5381; for(let i=0;i<s.length;i++) h = ((h<<5)+h + s.ch
 const st = {
   data:null, src:{}, items:[], view:'meldungen',
   cat: store.get('wp_cat','alle'), region:'', land:'', s:'', hours:0, q:'',
-  orig: store.get('wp_orig', false), bySrc: store.get('wp_bysrc', false),
+  orig: store.get('wp_orig', false), trEn: store.get('wp_tren', false), bySrc: store.get('wp_bysrc', false),
   hidden: new Set(store.get('wp_hidden', [])), shown: PAGE, auto: store.get('wp_auto', 10)
 };
 let trCache = store.get('wp_tr', {});
@@ -389,11 +390,15 @@ function categorize(it){
 
 /* ---------------- Übersetzung ---------------- */
 const TR = { tl:{}, need:new Set(), none:new Set(), busy:false, done:0, total:0, deepl:false };
-const needsTr = it => (st.src[it.src]||{}).lang !== 'de';
+// showDe: diese Meldung wird auf Deutsch angezeigt (alle Fremdsprachen; Englisch nur, wenn in den Einstellungen gewünscht)
+const showDe = it => { const l = (st.src[it.src]||{}).lang; return l !== 'de' && (l !== 'en' || st.trEn); };
+// needsTr: Browser muss selbst übersetzen, weil GitHub noch keine Übersetzung geliefert hat
+const needsTr = it => showDe(it) && !it.de;
 const canTr = l => !!(TR.tl[l] || TR.deepl);
 
 async function initTranslation(gesture){
   const langs = [...new Set(st.items.filter(needsTr).map(it => st.src[it.src].lang))];
+  if(!langs.length){ updateBanner(); return; }
   TR.need.clear(); TR.none.clear();
   for(const l of langs){
     if(TR.tl[l]) continue;
@@ -453,7 +458,7 @@ async function runQueue(){
   try{
     // 1) Überschriften – sichtbare zuerst
     const vis = new Set([...filtered().slice(0, st.shown).map(it => it.id), ...FY.q.map(x => x.it.id)]);
-    const todo = st.items.filter(it => needsTr(it) && !it.de && canTr(st.src[it.src].lang))
+    const todo = st.items.filter(it => needsTr(it) && canTr(st.src[it.src].lang))
       .sort((a,b) => (vis.has(b.id) - vis.has(a.id)) || ((b.ts||0) - (a.ts||0)));
     TR.total = todo.length; TR.done = 0;
     if(todo.length){
@@ -479,7 +484,7 @@ async function runQueue(){
       TR.busy = true;
     }
     // 2) Teaser der sichtbaren Meldungen
-    const dtodo = filtered().slice(0, st.shown).filter(it => needsTr(it) && it.desc && !it.deDesc && canTr(st.src[it.src].lang));
+    const dtodo = filtered().slice(0, st.shown).filter(it => showDe(it) && it.desc && !it.deDesc && canTr(st.src[it.src].lang));
     for(const it of dtodo){
       const lang = st.src[it.src].lang;
       const c = cached(it.desc, lang);
@@ -555,10 +560,10 @@ const ICON = {
 };
 const HUE = {politik:220, konflikt:0, wirtschaft:150, unwetter:200, klima:120, kultur:300, sport:28, wissen:260, technik:190, ki:275, gesundheit:170, justiz:15, migration:45, unglueck:10, gesellschaft:235};
 function fyCard(x){
-  const it = x.it, s = st.src[it.src], foreign = needsTr(it);
+  const it = x.it, s = st.src[it.src], foreign = s.lang !== 'de', de = showDe(it);
   const el = document.createElement('section');
   el.className = 'fc'; el.dataset.id = it.id;
-  const title = foreign ? (it.de || it.title) : it.title, desc = foreign ? (it.deDesc || '') : it.desc;
+  const title = de ? (it.de || it.title) : it.title, desc = de ? (it.deDesc || '') : it.desc;
   const cats = it.cats.filter(c => c !== 'global' && c !== 'national').slice(0, 3).map(c => '<span class="pill">' + esc(catName(c)) + '</span>').join('');
   const url = esc(safeUrl(it.url));
   el.innerHTML = '<div class="in"><span class="why' + (x.ex ? ' ex' : '') + '">' + esc(x.why) + '</span>' +
@@ -633,8 +638,8 @@ async function load(force){
       const o = old.get(it.id);
       const s = st.src[it.src];
       if(s.lang !== 'de'){
-        it.de = (o && o.de) || cached(it.title, s.lang);
-        it.deDesc = (o && o.deDesc) || (it.desc ? cached(it.desc, s.lang) : undefined);
+        it.de = it.de || (o && o.de) || cached(it.title, s.lang);
+        it.deDesc = it.deDesc || (o && o.deDesc) || (it.desc ? cached(it.desc, s.lang) : undefined);
       }
       categorize(it); return it;
     });
@@ -680,15 +685,15 @@ function buildFilters(){
 
 function itemHTML(it){
   const s = st.src[it.src];
-  const foreign = s.lang !== 'de';
-  const title = foreign ? (it.de || it.title) : it.title;
-  const desc = foreign ? (it.deDesc || '') : it.desc;
-  const pend = foreign && !it.de && canTr(s.lang);
+  const foreign = s.lang !== 'de', de = showDe(it);
+  const title = de ? (it.de || it.title) : it.title;
+  const desc = de ? (it.deDesc || '') : it.desc;
+  const pend = de && !it.de && canTr(s.lang);
   const cats = it.cats.filter(c => c !== 'global' && c !== 'national').slice(0,3).map(c => '<span class="pill">' + esc(CATS.find(x => x.id === c).n) + '</span>').join('');
   return '<article class="item' + (pend ? ' pend' : '') + '" data-id="' + esc(it.id) + '"><div>' +
     '<div class="meta"><span class="flag">' + esc(s.flag) + '</span><span class="src">' + esc(s.name) + '</span><span>' + esc(ago(it.ts)) + '</span>' + (s.note ? '<span class="pill">' + esc(s.note) + '</span>' : '') + '</div>' +
     '<h2 class="ttl"><a href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener">' + esc(title) + '</a></h2>' +
-    (foreign && st.orig && it.de ? '<p class="orig">' + esc(it.title) + '</p>' : '') +
+    (de && st.orig && it.de ? '<p class="orig">' + esc(it.title) + '</p>' : '') +
     (desc ? '<p class="desc">' + esc(desc) + '</p>' : '') +
     '<div class="acts"><a href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener">Artikel lesen ↗</a>' +
     (foreign ? '<a href="https://translate.google.com/translate?sl=auto&tl=de&u=' + encodeURIComponent(safeUrl(it.url)) + '" target="_blank" rel="noopener">Auf Deutsch lesen ↗</a>' : '') + cats + '</div></div>' +
@@ -699,7 +704,7 @@ function patchItem(it){
   const el = document.querySelector('.item[data-id="' + CSS.escape(it.id) + '"]');
   if(el) el.outerHTML = itemHTML(it);
   const fc = document.querySelector('.fc[data-id="' + CSS.escape(it.id) + '"]');
-  if(fc && it.de){ fc.querySelector('h2').textContent = it.de; const d = fc.querySelector('.d'); if(it.deDesc){ if(d) d.textContent = it.deDesc; else fc.querySelector('h2').insertAdjacentHTML('afterend', '<p class="d">' + esc(it.deDesc) + '</p>'); } }
+  if(fc && it.de && showDe(it)){ fc.querySelector('h2').textContent = it.de; const d = fc.querySelector('.d'); if(it.deDesc){ if(d) d.textContent = it.deDesc; else fc.querySelector('h2').insertAdjacentHTML('afterend', '<p class="d">' + esc(it.deDesc) + '</p>'); } }
 }
 
 function render(keep){
@@ -722,7 +727,7 @@ function render(keep){
 /* ---------------- Themen-Vergleich ---------------- */
 const STOP = new Set('der die das und oder aber nicht nach über unter gegen beim einer eines einem einen ihre seine sich auch noch mehr wird werden wurde worden sind sein soll will kann muss vor seit wegen durch ohne zwischen bei mit von vom zum zur aus auf für ist hat haben neue neuer neues erste ersten zwei drei jahr jahre jahren heute gestern morgen woche tage tagen live ticker news video update the and for with from that this will after over into about amid says said than more what when have been their they your are was were has who how why new news live video watch latest report reports'.split(' '));
 function toks(it){
-  const t = (needsTr(it) ? (it.de || '') : it.title);
+  const t = it.de || it.title;
   if(!t) return null;
   const set = new Set();
   for(const w of t.split(/[^\p{L}\p{N}]+/u)){
@@ -761,7 +766,7 @@ function clusters(){
 function renderThemen(){
   if(!st.data) return;
   const cs = clusters();
-  const tt = it => needsTr(it) ? (it.de || it.title) : it.title;
+  const tt = it => showDe(it) ? (it.de || it.title) : it.title;
   $('#hot').innerHTML = cs.slice(0, 6).map(c => '<a href="#themen"><b>' + c.lands + ' Länder · ' + c.srcs + ' Sender</b>' + esc(tt(c.lead)) + '</a>').join('');
   $('#themen').innerHTML = cs.length ? cs.map(c => {
     const seen = new Set();
@@ -769,7 +774,7 @@ function renderThemen(){
     return '<div class="cl"><h3>' + esc(tt(c.lead)) + '<small>' + c.lands + ' Länder · ' + c.srcs + ' Sender · zuletzt ' + esc(ago(c.ts)) + '</small></h3><ul>' +
       rows.map(it => { const s = st.src[it.src];
         return '<li><div class="who"><span class="flag">' + esc(s.flag) + '</span><div>' + esc(s.name) + '<span>' + esc(s.land) + '</span></div></div><div><a href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener">' + esc(tt(it)) + '</a>' +
-          (needsTr(it) && it.de ? '<p class="orig" style="margin:2px 0 0">' + esc(it.title) + '</p>' : '') + '</div></li>'; }).join('') + '</ul></div>';
+          (showDe(it) && it.de ? '<p class="orig" style="margin:2px 0 0">' + esc(it.title) + '</p>' : '') + '</div></li>'; }).join('') + '</ul></div>';
   }).join('') : '<p class="empty">Noch keine gemeinsamen Themen erkannt – die Übersetzungen laufen eventuell noch.</p>';
 }
 
@@ -816,8 +821,9 @@ function show(v){
 /* ---------------- Einstellungen ---------------- */
 async function openSettings(){
   const nTl = Object.keys(TR.tl).length;
-  $('#trInfo').textContent = (nTl ? 'Chrome-Übersetzer aktiv für ' + Object.keys(TR.tl).map(l => LANG[l]||l).join(', ') + ' (läuft lokal auf deinem Mac). ' : '') + (TR.deepl ? 'DeepL ist hinterlegt.' : (nTl ? '' : 'Kein Übersetzer aktiv – bitte Chrome nutzen oder DeepL-Schlüssel eintragen.'));
+  $('#trInfo').textContent = (LOCAL ? '' : 'Überschriften in Fremdsprachen werden schon beim Abruf auf GitHub ins Deutsche übersetzt. ') + (nTl ? 'Chrome-Übersetzer aktiv für ' + Object.keys(TR.tl).map(l => LANG[l]||l).join(', ') + ' (läuft lokal auf deinem Mac). ' : '') + (TR.deepl ? 'DeepL ist hinterlegt.' : (nTl ? '' : 'Kein Übersetzer aktiv – bitte Chrome nutzen oder DeepL-Schlüssel eintragen.'));
   $('#autoRef').value = String(st.auto);
+  $('#trEn').checked = st.trEn;
   $('#deeplKey').value = '';
   $('#settings').showModal();
 }
@@ -850,6 +856,7 @@ $('#qt').addEventListener('change', e => {
 $('#clearCache').addEventListener('click', () => { trCache = {}; store.set('wp_tr', {}); for(const it of st.items){ delete it.de; delete it.deDesc; } render(true); runQueue(); $('#settings').close(); });
 $('#setForm').addEventListener('submit', async e => {
   st.auto = +$('#autoRef').value; store.set('wp_auto', st.auto); setAuto();
+  if($('#trEn').checked !== st.trEn){ st.trEn = $('#trEn').checked; store.set('wp_tren', st.trEn); render(true); renderThemen(); initTranslation(false); }
   const k = $('#deeplKey').value.trim();
   if(k){ try{ const r = await fetch('/api/settings', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({deepl_key:k})}); TR.deepl = (await r.json()).deepl; if(TR.deepl) initTranslation(false); }catch(err){} }
   updateBanner();
