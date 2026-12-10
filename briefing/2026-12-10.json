@@ -511,5 +511,15 @@
     }
    ]
   }
- ]
+ ],
+ "geschichte": {
+  "jahr": 1936,
+  "titel": "Ein König gibt die Krone auf – für die Liebe",
+  "text": "Am 10. Dezember 1936 unterschrieb König Eduard VIII. in seinem Landsitz Fort Belvedere die Abdankungsurkunde – als Zeugen standen seine drei Brüder neben ihm. Nicht einmal ein Jahr hatte er regiert. Der Grund: Er wollte die Amerikanerin Wallis Simpson heiraten, die bereits einmal geschieden war und sich gerade von ihrem zweiten Ehemann trennte.\n\nFür die Regierung unter Premierminister Stanley Baldwin und für die Kirche von England, deren Oberhaupt der König ist, war das undenkbar. Eduard stand vor der Wahl zwischen Thron und Frau – und entschied sich für Wallis. Am Tag darauf erklärte er dem Land im Radio, er könne seine Pflichten nicht ohne die Hilfe der Frau erfüllen, die er liebe.\n\nDie Folgen reichen bis heute: Sein jüngerer Bruder bestieg als Georg VI. den Thron. Dessen Tochter wurde später Königin Elisabeth II., deren Sohn heute als Charles III. regiert. Eduard und Wallis heirateten 1937 in Frankreich und lebten fortan als Herzog und Herzogin von Windsor – meist fern von Großbritannien.",
+  "bild": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Edward_abdication.png",
+  "quelle": {
+   "name": "Wikipedia: Abdankung Eduards VIII.",
+   "url": "https://de.wikipedia.org/wiki/Abdankung_Eduards_VIII."
+  }
+ }
 }
