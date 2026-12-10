@@ -14,10 +14,11 @@ WAS DRIN IST
 - Meldungen: rund 70 Quellen aus allen G20-Staaten, der EU und der Afrikanischen Union, dazu deine Wunschsender.
   Alle Überschriften erscheinen auf Deutsch, der Klick führt zum Originalartikel.
   Für fremdsprachige Artikel gibt es zusätzlich den Link „Auf Deutsch lesen“, der den ganzen Artikel über Google Übersetzer öffnet.
-- Kategorien: Politik, National, Global, Konflikte & Krieg, Wirtschaft & Finanzen, Unwetter & Naturereignisse,
-  Klima & Umwelt, Kultur, Sport, Wissenschaft, KI, Technik & Digitales, Gesundheit, Justiz & Kriminalität,
-  Migration, Unglücke, Gesellschaft & Panorama.
-  Die Zuordnung erfolgt automatisch über Stichwörter, eine Meldung kann mehrere Kategorien haben.
+- Themen: Politik, Konflikte & Krieg, Wirtschaft & Finanzen, KI, Wissenschaft & Technik, Gesundheit,
+  Unwetter & Klima, Justiz & Kriminalität, Kultur, Sport, Panorama. Jede Meldung gehört zu genau einem Thema.
+  Getrennt davon: Alle / Deutschland / International.
+- Meldungen sind nach Zeit gegliedert: letzte Stunde, vor 1–3 Stunden, heute, gestern.
+- Geschichte: ein spannendes Ereignis, das an diesem Kalendertag in der Weltgeschichte passiert ist.
 - Filter: Region, Land, Sender, Zeitraum, Suche, „Nach Sender ordnen“, „Originaltitel zeigen“.
 - Für dich: eine Meldung pro Bildschirm zum Durchwischen, wie bei TikTok. Die Seite lernt aus Herz und Daumen,
   aus der Verweildauer und aus geöffneten Artikeln, was dich interessiert. „Mein Profil“ zeigt, was sie gelernt hat.

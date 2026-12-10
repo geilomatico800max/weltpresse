@@ -61,7 +61,8 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
       <button class="tab" role="tab" data-view="meldungen">Meldungen</button>
       <button class="tab" role="tab" data-view="fuerdich">Für dich</button>
       <button class="tab" role="tab" data-view="briefing">Briefing</button>
-      <button class="tab" role="tab" data-view="themen">Themen-Vergleich</button>
+      <button class="tab" role="tab" data-view="geschichte">Geschichte</button>
+      <button class="tab" role="tab" data-view="themen">Vergleich</button>
       <button class="tab" role="tab" data-view="live">Livestreams</button>
       <button class="tab" role="tab" data-view="quellen">Quellen</button>
     </nav>
@@ -70,6 +71,15 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
 
 <style>
 .filters{padding:12px 0 4px;display:grid;gap:10px}
+.ftop{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.seg{display:inline-flex;background:var(--chip);border-radius:10px;padding:3px}
+.seg button{border:0;background:none;padding:7px 14px;border-radius:8px;cursor:pointer;font-weight:600;color:var(--mute);min-height:36px}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.filters:not(.open) .row{display:none}
+#moreF b{background:var(--acc);color:#fff;border-radius:999px;padding:0 7px;margin-left:6px;font-size:12px}
+.tg{display:flex;justify-content:space-between;align-items:baseline;margin:26px 0 0;padding:8px 0;border-bottom:2px solid var(--ink);font-size:15px;position:sticky;top:var(--hh,110px);background:var(--bg);z-index:5}
+.tg span{color:var(--mute);font-weight:500;font-size:13px}
+@media(max-width:600px){.tg{top:0}}
 .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
 .chip{flex:none;border:1px solid transparent;background:var(--chip);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap;font-size:14px;min-height:34px}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -77,14 +87,14 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .row select{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);min-height:38px;max-width:100%}
 .row label{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mute);cursor:pointer}
-.hot{display:flex;gap:8px;overflow-x:auto;padding:8px 0 2px}
-.hot a{flex:none;max-width:300px;text-decoration:none;border-left:3px solid var(--acc);padding:4px 10px;background:var(--bg2);border-radius:0 6px 6px 0;font-size:13px;line-height:1.35}
-.hot a b{display:block;font-size:11px;color:var(--mute);font-weight:600}
 </style>
 <main class="wrap">
 <section id="v-meldungen" hidden>
-  <div class="hot" id="hot" aria-label="Top-Themen"></div>
   <div class="filters" id="filters">
+    <div class="ftop">
+      <div class="seg" id="scope" role="group" aria-label="Bereich"><button data-scope="">Alle</button><button data-scope="de">Deutschland</button><button data-scope="int">International</button></div>
+      <button class="btn" id="moreF" aria-expanded="false">Weitere Filter</button>
+    </div>
     <div class="chips" id="cats"></div>
     <div class="row">
       <select id="fRegion" aria-label="Region"></select>
@@ -128,8 +138,8 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto}
 
 <section id="v-fuerdich" hidden>
   <div class="fytop">
-    <span class="stand" id="fyInfo">Wisch nach oben oder nutze ↑ ↓. Das Herz bedeutet „mehr davon“, der Daumen „weniger davon“. Wie lange du bleibst und was du öffnest, merkt sich die Seite ebenfalls.</span>
-    <span class="row"><button class="btn" id="fyFilter" aria-expanded="false">Filter</button><button class="btn" id="fyMix">Neu mischen</button><button class="btn" id="fyProf">Mein Profil</button></span>
+    <span class="stand" id="fyInfo">Meldungen aus deinen Interessen, neueste zuerst. Herz = mehr davon, Daumen = weniger.</span>
+    <span class="row"><button class="btn pri" id="fyProf">Meine Interessen</button><button class="btn" id="fyMix">Neu laden</button></span>
   </div>
   <div class="fyp" id="fyp" tabindex="0" aria-label="Für dich – Meldungen zum Wischen"></div>
 </section>
@@ -172,6 +182,8 @@ body.fymode{overflow:hidden}
 .rl{font-size:11px;margin-bottom:10px;opacity:.9}
 .fyend{height:calc(100% - 16px);margin:8px 0;scroll-snap-align:center;display:grid;place-items:center;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:14px;padding:20px}
 .prof{display:grid;gap:14px}
+.wrapchips{flex-wrap:wrap;overflow:visible}
+.chip.like{background:var(--acc);color:#fff}.chip.block{background:var(--chip);color:var(--mute);text-decoration:line-through}
 .prof h3{margin:0;font-size:14px}
 .bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 2.6em;gap:8px;align-items:center;font-size:13.5px}
 .bar i{display:block;height:8px;border-radius:4px;background:var(--acc)}
@@ -179,8 +191,6 @@ body.fymode{overflow:hidden}
 .bar span:last-child{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
 .filters.fy{padding-top:4px}
 .filters.fy .no-fy{display:none}
-.filters.fy:not(.open) .row{display:none}
-#fyFilter b{background:var(--acc);color:#fff;border-radius:999px;padding:0 7px;margin-left:6px;font-size:12px}
 .fc .o{font-size:13px;font-style:italic;opacity:.75;margin:-4px 0 8px}
 @media(max-width:600px){body.fymode .search,body.fymode .stand{display:none}.fyp{margin-inline:calc(-1*max(3vw,14px))}.fc,.fyend{border-radius:0;margin:0;height:100%}.fc .in{padding:20px 84px 26px 18px}.fytop .stand{display:none}}
 </style>
@@ -209,6 +219,26 @@ body.fymode{overflow:hidden}
 .bf .k{padding:12px 0;border-bottom:1px solid var(--line)}
 .bf .k b{display:block;font-size:17px;margin-bottom:2px}
 .bf .k p{font-size:15.5px;margin:0}
+</style>
+
+<section id="v-geschichte" hidden>
+  <article class="gs" id="gs"><p class="empty">Lade …</p></article>
+</section>
+<style>
+.gs{max-width:760px;margin:0 auto 60px}
+.gs .kick{color:var(--acc);font-weight:600;font-size:14px;margin:22px 0 6px}
+.gs .hero{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-bottom:34px}
+.gs .yr{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(56px,11vw,104px);line-height:.9;color:var(--acc);font-weight:700}
+.gs h1{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(26px,4.4vw,38px);line-height:1.12;margin:6px 0 0;text-wrap:balance}
+.gs .hero img{width:100%;max-height:420px;object-fit:cover;border-radius:12px;background:var(--bg2)}
+.gs p{font-size:17px;line-height:1.62;margin:0 0 12px}
+.gs .src2{font-size:13px;color:var(--mute)}
+.gs .src2 a{color:var(--acc);font-weight:600;text-decoration:none}
+.gs h2{font-size:15px;margin:10px 0 4px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.gs ol{list-style:none;margin:0;padding:0}
+.gs li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.gs li b{font-family:"Source Serif 4",Georgia,serif;font-size:19px;color:var(--acc)}
+.gs li a{color:inherit;text-decoration:none}.gs li a:hover{text-decoration:underline}
 </style>
 
 <section id="v-themen" hidden>
@@ -271,8 +301,9 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 </style>
 <dialog id="profil">
   <form class="dlg" method="dialog">
-    <h2>Mein Interessen-Profil</h2>
-    <p>So gewichtet „Für dich“ gerade. Das Profil liegt nur in diesem Browser und verblasst langsam, wenn sich deine Interessen ändern.</p>
+    <h2>Meine Interessen</h2>
+    <p>Tippe ein Thema einmal für <b>Interessiert mich</b> (♥), zweimal für <b>Nicht zeigen</b> (✕), ein drittes Mal für neutral. „Für dich“ zeigt dann fast nur noch deine Themen, die neuesten zuerst.</p>
+    <div class="chips wrapchips" id="intChips"></div>
     <div class="prof" id="profBody"></div>
     <div class="row"><button class="btn" type="button" id="profReset">Profil zurücksetzen</button><button class="btn pri" value="ok">Schließen</button></div>
   </form>
@@ -305,25 +336,21 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 <script>
 {
 /* ---------------- Konfiguration ---------------- */
-const CATS = [
-  {id:'politik', n:'Politik', kw:['politik','politic','regierung','minister','kanzler','präsident','president','wahl','election','parlament','parliament','bundestag','bundesrat','partei','koalition','opposition','senat','senate','kongress','congress','abgeordnet','gesetz','diplomat','gipfel','summit','kreml','kremlin','weißes haus','white house','=eu-kommission','regierungschef','=premier','premierminister','prime minister','=vote','voters','wähler','referendum','sanktion','sanction','haushaltsstreit','shutdown','=trump','=putin','=merz','=macron','=xi','=modi','=lula','=milei','=starmer','=selenskyj','=netanjahu','außenminister','nato-gipfel','g20','=un','vereinte nationen','united nations','sicherheitsrat']},
-  {id:'national', n:'National'},
-  {id:'global', n:'Global'},
-  {id:'konflikt', n:'Konflikte & Krieg', kw:['krieg','=war','warfare','angriff','attack','luftangriff','airstrike','rakete','missile','drohne','drone','militär','military','armee','army','soldat','soldier','truppen','troops','gefecht','kämpfe','fighting','waffenruhe','waffenstillstand','ceasefire','terror','anschlag','bombe','bomb','offensive','frontlinie','=front','invasion','rebellen','rebel','miliz','militia','geisel','hostage','=nato','=ukraine','=gaza','hamas','hisbollah','hezbollah','huthi','houthi','=idf','kriegsverbrech','beschuss','shelling','gewalt','violence','unruhen','proteste','protest','putsch','coup','=killed','getötet','tote','=tot','explosion','kampfjet','fighter jet','verteidigungsminister','defence','defense','aufrüstung','waffen','weapon','nuklear','nuclear']},
-  {id:'wirtschaft', n:'Wirtschaft & Finanzen', kw:['wirtschaft','economy','econom','economia','business','börse','stock','aktie','shares','dax','=dow','dow jones','nasdaq','=s&p','zins','interest rate','inflation','=ezb','=ecb','=fed','federal reserve','notenbank','zentralbank','central bank','=bank','banken','konjunktur','unternehmen','company','konzern','umsatz','revenue','=gewinn','gewinnwarnung','quartalsgewinn','profit','earnings','insolvenz','pleite','bankrupt','zoll','zölle','tariff','handel','=trade','export','import','haushalt','budget','steuer','=tax','=euro','=euros','euro-','dollar','bitcoin','krypto','crypto','ölpreis','oil price','=öl','=oil','=gold','=markt','=market','markets','rezession','recession','arbeitsmarkt','arbeitslos','unemployment','=jobs','bip','=gdp','investor','invest','wall street','anleihe','bond','schulden','debt','preise','prices','löhne','wages','streik','=labor strike','finanz','financ','milliard','billion','fusion','merger','übernahme','takeover','=ipo','mindestlohn','rente','pension']},
-  {id:'unwetter', n:'Unwetter & Naturereignisse', kw:['unwetter','sturm','storm','orkan','hurrikan','hurricane','taifun','typhoon','zyklon','cyclone','tornado','überschwemm','hochwasser','=flut','fluten','flood','starkregen','heavy rain','regenfälle','schneefall','schneesturm','blizzard','=schnee','=snow','hitzewelle','heatwave','heat wave','dürre','drought','waldbrand','wildfire','buschfeuer','bushfire','erdbeben','earthquake','beben','tsunami','vulkan','volcano','eruption','lawine','avalanche','glätte','glatteis','=wetter','=weather','dwd','unwetterwarnung','erdrutsch','landslide','gewitter','thunderstorm','hagel','frost','kältewelle','cold snap','el niño','la niña']},
-  {id:'klima', n:'Klima & Umwelt', kw:['klima','climate','umwelt','environment','co2','emission','erderwärmung','global warming','=cop','artenschutz','biodiversit','plastik','plastic','meeresspiegel','sea level','gletscher','glacier','erneuerbar','renewable','solar','windkraft','wind power','energiewende','kohleausstieg','=coal','naturschutz','artensterben','extinction','ozean','ocean','verschmutz','pollution','smog','luftqualität','air quality']},
-  {id:'kultur', n:'Kultur', kw:['kultur','culture','cultura','film','kino','cinema','movie','musik','music','konzert','concert','festival','theater','theatre','=oper','opernhaus','=opera','museum','ausstellung','exhibition','=kunst','=art','künstler','artist','=buch','=bücher','buchmesse','=book','=roman','romane','novel','=autor','autorin','autoren','author','literatur','literature','oscar','grammy','golden globe','emmy','berlinale','schauspieler','actor','actress','sänger','singer','=band','album','serie','=series','netflix','streaming','hollywood','bollywood','eurovision','entertainment','promi','celebrity','=star','=stars','superstar','royal','königshaus','prinz','prince','prinzessin','princess','=mode','modewoche','modenschau','fashion','gestorben','died','=dies','nachruf','obituary','=tv','fernseh']},
-  {id:'sport', n:'Sport', kw:['sport','esporte','deporte','fußball','football','soccer','futebol','fútbol','bundesliga','champions league','premier league','=wm','=em','weltmeister','world cup','olymp','tennis','formel 1','formula 1','=f1','=nba','=nfl','=nhl','=mlb','trainer','=coach','spieler','player','=tor','=goal','torwart','liga','=league','pokal','=cup','=match','=spiel','=spiele','länderspiel','cricket','rugby','boxen','boxing','=ski','biathlon','handball','basketball','eishockey','hockey','=golf','golfer','golfturnier','marathon','=fifa','=uefa','=dfb','transfer','=bayern münchen','=bvb']},
-  {id:'wissen', n:'Wissenschaft', kw:['wissenschaft','science','scien','forscher','researcher','forschung','research','studie','=study','raumfahrt','=space','weltraum','=nasa','=esa','satellit','satellite','=mond','=moon','=mars','astronaut','teleskop','telescope','physik','physic','archäolog','archaeolog','fossil','dinosaur','genom','genetik','genetic','evolution','spezies','species','entdeck','discover','asteroid','komet','comet','nobelpreis','nobel']},
-  {id:'ki', n:'KI', kw:['=ki','=k.i.','ki-','künstliche intelligenz','künstlicher intelligenz','artificial intelligence','=ai','=a.i.','ai-','=ia','inteligencia artificial','intelligenza artificiale','intelligence artificielle','inteligência artificial','openai','chatgpt','=gpt','gpt-','anthropic','=claude','gemini','deepmind','=copilot','=llm','llms','sprachmodell','language model','chatbot','machine learning','maschinelles lernen','neuronale','neural network','deepfake','generative','=agi','superintelligen','=xai','=grok','mistral ai','=sora','midjourney','rechenzentr','data center','datacenter','ki-chip','ai chip']},
-  {id:'technik', n:'Technik & Digitales', kw:['technik','technolog','tech','digital','=ki','=k.i.','künstliche intelligenz','artificial intelligence','=ai','openai','chatgpt','anthropic','google','apple','microsoft','=meta','amazon','nvidia','tesla','=x.com','elon musk','=musk','software','smartphone','iphone','internet','online','cyber','hacker','datenleck','data breach','chip','halbleiter','semiconductor','quanten','quantum','roboter','robot','=app','apps','social media','tiktok','facebook','instagram','whatsapp','youtube','computer','daten','=data','elektroauto','electric vehicle','=ev','autonom','autonomous']},
-  {id:'gesundheit', n:'Gesundheit', kw:['gesundheit','health','saúde','salud','krank','disease','illness','krankenhaus','hospital','klinik','clinic','=arzt','ärzt','doctor','virus','viren','pandemie','pandemic','epidemie','epidemic','impf','vaccin','=krebs','cancer','medizin','medic','medikament','drug','=who','weltgesundheits','ausbruch','outbreak','grippe','influenza','=flu','corona','covid','=mpox','masern','measles','cholera','ebola','pflege','=care','patient','sterblichkeit','mortality','übergewicht','obesity','diabetes','alzheimer','demenz','dementia','psych','mental health','sucht','addiction','fentanyl','opioid']},
-  {id:'justiz', n:'Justiz & Kriminalität', kw:['gericht','court','urteil','verdict','ruling','prozess','=trial','anklage','angeklagt','charged','indict','polizei','police','festnahme','festgenommen','arrest','mord','murder','tötung','homicide','ermittl','investigat','staatsanwalt','prosecutor','verdächtig','suspect','haft','=jail','gefängnis','prison','klage','lawsuit','=sued','supreme court','verfassungsgericht','richter','judge','betrug','fraud','korruption','corruption','bestechung','bribery','razzia','raid','schüsse','shooting','schusswaffe','gunman','messer','stabbing','kriminal','crime','criminal','diebstahl','theft','raub','robbery','entführ','kidnap','drogen','cartel','kartell','mafia']},
-  {id:'migration', n:'Migration', kw:['migration','migrant','flüchtling','refugee','geflüchtet','asyl','asylum','abschieb','deport','einwander','immigra','grenzschutz','border patrol','=ice','zuwanderung','visum','visa','staatsbürgerschaft','citizenship','schleuser','smuggler','mittelmeer','ärmelkanal','channel crossing']},
-  {id:'unglueck', n:'Unglücke', kw:['unglück','unfall','accident','absturz','crash','abgestürzt','entgleis','derail','=brand','=feuer','=fire','blaze','einsturz','collapse','eingestürzt','vermisst','missing','tote bei','todesopfer','death toll','rettungs','rescue','evakuier','evacuat','katastrophe','disaster','fährunglück','schiffsunglück','shipwreck','gasexplosion','stampede','massenpanik']},
-  {id:'gesellschaft', n:'Gesellschaft & Panorama'}
+const CATS = [   // jede Meldung bekommt genau EIN Thema; prio entscheidet bei Gleichstand (kleiner = Vorrang)
+  {id:'politik', n:'Politik', prio:10, kw:['politik','politic','regierung','minister','kanzler','präsident','president','wahl','election','parlament','parliament','bundestag','bundesrat','partei','koalition','opposition','senat','senate','kongress','congress','abgeordnet','gesetz','diplomat','gipfel','summit','kreml','kremlin','weißes haus','white house','=eu-kommission','regierungschef','=premier','premierminister','prime minister','=vote','voters','wähler','referendum','sanktion','sanction','haushaltsstreit','shutdown','=trump','=putin','=merz','=macron','=xi','=modi','=lula','=milei','=starmer','=selenskyj','=netanjahu','außenminister','nato-gipfel','g20','=un','vereinte nationen','united nations','sicherheitsrat','migration','migrant','flüchtling','refugee','geflüchtet','asyl','asylum','abschieb','deport','einwander','immigra','grenzschutz','border patrol','=ice','zuwanderung','visum','visa','staatsbürgerschaft','citizenship','schleuser','smuggler','mittelmeer','ärmelkanal','channel crossing']},
+  {id:'konflikt', n:'Konflikte & Krieg', prio:4, kw:['krieg','=war','warfare','angriff','attack','luftangriff','airstrike','rakete','missile','drohne','drone','militär','military','armee','army','soldat','soldier','truppen','troops','gefecht','kämpfe','fighting','waffenruhe','waffenstillstand','ceasefire','terror','anschlag','bombe','bomb','offensive','frontlinie','=front','invasion','rebellen','rebel','miliz','militia','geisel','hostage','=nato','=ukraine','=gaza','hamas','hisbollah','hezbollah','huthi','houthi','=idf','kriegsverbrech','beschuss','shelling','gewalt','violence','unruhen','proteste','protest','putsch','coup','=killed','getötet','tote','=tot','explosion','kampfjet','fighter jet','verteidigungsminister','defence','defense','aufrüstung','waffen','weapon','nuklear','nuclear']},
+  {id:'wirtschaft', n:'Wirtschaft & Finanzen', prio:8, kw:['wirtschaft','economy','econom','economia','business','börse','stock','aktie','shares','dax','=dow','dow jones','nasdaq','=s&p','zins','interest rate','inflation','=ezb','=ecb','=fed','federal reserve','notenbank','zentralbank','central bank','=bank','banken','konjunktur','unternehmen','company','konzern','umsatz','revenue','=gewinn','gewinnwarnung','quartalsgewinn','profit','earnings','insolvenz','pleite','bankrupt','zoll','zölle','tariff','handel','=trade','export','import','haushalt','budget','steuer','=tax','=euro','=euros','euro-','dollar','bitcoin','krypto','crypto','ölpreis','oil price','=öl','=oil','=gold','=markt','=market','markets','rezession','recession','arbeitsmarkt','arbeitslos','unemployment','=jobs','bip','=gdp','investor','invest','wall street','anleihe','bond','schulden','debt','preise','prices','löhne','wages','streik','=labor strike','finanz','financ','milliard','billion','fusion','merger','übernahme','takeover','=ipo','mindestlohn','rente','pension']},
+  {id:'ki', n:'KI', prio:2, kw:['=ki','=k.i.','ki-','künstliche intelligenz','künstlicher intelligenz','artificial intelligence','=ai','=a.i.','ai-','=ia','inteligencia artificial','intelligenza artificiale','intelligence artificielle','inteligência artificial','openai','chatgpt','=gpt','gpt-','anthropic','=claude','gemini','deepmind','=copilot','=llm','llms','sprachmodell','language model','chatbot','machine learning','maschinelles lernen','neuronale','neural network','deepfake','generative','=agi','superintelligen','=xai','=grok','mistral ai','=sora','midjourney','rechenzentr','data center','datacenter','ki-chip','ai chip']},
+  {id:'technik', n:'Wissenschaft & Technik', prio:7, kw:['wissenschaft','science','scien','forscher','researcher','forschung','research','studie','=study','raumfahrt','=space','weltraum','=nasa','=esa','satellit','satellite','=mond','=moon','=mars','astronaut','teleskop','telescope','physik','physic','archäolog','archaeolog','fossil','dinosaur','genom','genetik','genetic','evolution','spezies','species','entdeck','discover','asteroid','komet','comet','nobelpreis','nobel','technik','technolog','tech','digital','google','apple','microsoft','=meta','amazon','nvidia','tesla','=x.com','elon musk','=musk','software','smartphone','iphone','internet','online','cyber','hacker','datenleck','data breach','chip','halbleiter','semiconductor','quanten','quantum','roboter','robot','=app','apps','social media','tiktok','facebook','instagram','whatsapp','youtube','computer','daten','=data','elektroauto','electric vehicle','=ev','autonom','autonomous']},
+  {id:'gesundheit', n:'Gesundheit', prio:6, kw:['gesundheit','health','saúde','salud','krank','disease','illness','krankenhaus','hospital','klinik','clinic','=arzt','ärzt','doctor','virus','viren','pandemie','pandemic','epidemie','epidemic','impf','vaccin','=krebs','cancer','medizin','medic','medikament','drug','=who','weltgesundheits','ausbruch','outbreak','grippe','influenza','=flu','corona','covid','=mpox','masern','measles','cholera','ebola','pflege','=care','patient','sterblichkeit','mortality','übergewicht','obesity','diabetes','alzheimer','demenz','dementia','psych','mental health','sucht','addiction','fentanyl','opioid']},
+  {id:'unwetter', n:'Unwetter & Klima', prio:3, kw:['unwetter','sturm','storm','orkan','hurrikan','hurricane','taifun','typhoon','zyklon','cyclone','tornado','überschwemm','hochwasser','=flut','fluten','flood','starkregen','heavy rain','regenfälle','schneefall','schneesturm','blizzard','=schnee','=snow','hitzewelle','heatwave','heat wave','dürre','drought','waldbrand','wildfire','buschfeuer','bushfire','erdbeben','earthquake','beben','tsunami','vulkan','volcano','eruption','lawine','avalanche','glätte','glatteis','=wetter','=weather','dwd','unwetterwarnung','erdrutsch','landslide','gewitter','thunderstorm','hagel','frost','kältewelle','cold snap','el niño','la niña','klima','climate','umwelt','environment','co2','emission','erderwärmung','global warming','=cop','artenschutz','biodiversit','plastik','plastic','meeresspiegel','sea level','gletscher','glacier','erneuerbar','renewable','solar','windkraft','wind power','energiewende','kohleausstieg','=coal','naturschutz','artensterben','extinction','ozean','ocean','verschmutz','pollution','smog','luftqualität','air quality']},
+  {id:'justiz', n:'Justiz & Kriminalität', prio:5, kw:['gericht','court','urteil','verdict','ruling','prozess','=trial','anklage','angeklagt','charged','indict','polizei','police','festnahme','festgenommen','arrest','mord','murder','tötung','homicide','ermittl','investigat','staatsanwalt','prosecutor','verdächtig','suspect','haft','=jail','gefängnis','prison','klage','lawsuit','=sued','supreme court','verfassungsgericht','richter','judge','betrug','fraud','korruption','corruption','bestechung','bribery','razzia','raid','schüsse','shooting','schusswaffe','gunman','messer','stabbing','kriminal','crime','criminal','diebstahl','theft','raub','robbery','entführ','kidnap','drogen','cartel','kartell','mafia']},
+  {id:'kultur', n:'Kultur', prio:9, kw:['kultur','culture','cultura','film','kino','cinema','movie','musik','music','konzert','concert','festival','theater','theatre','=oper','opernhaus','=opera','museum','ausstellung','exhibition','=kunst','=art','künstler','artist','=buch','=bücher','buchmesse','=book','=roman','romane','novel','=autor','autorin','autoren','author','literatur','literature','oscar','grammy','golden globe','emmy','berlinale','schauspieler','actor','actress','sänger','singer','=band','album','serie','=series','netflix','streaming','hollywood','bollywood','eurovision','entertainment','=star','=stars','superstar','=mode','modewoche','modenschau','fashion','=tv','fernseh']},
+  {id:'sport', n:'Sport', prio:1, kw:['sport','esporte','deporte','fußball','football','soccer','futebol','fútbol','bundesliga','champions league','premier league','=wm','=em','weltmeister','world cup','olymp','tennis','formel 1','formula 1','=f1','=nba','=nfl','=nhl','=mlb','trainer','=coach','spieler','player','=tor','=goal','torwart','liga','=league','pokal','=cup','=match','=spiel','=spiele','länderspiel','cricket','rugby','boxen','boxing','=ski','biathlon','handball','basketball','eishockey','hockey','=golf','golfer','golfturnier','marathon','=fifa','=uefa','=dfb','transfer','=bayern münchen','=bvb']},
+  {id:'panorama', n:'Panorama', prio:11, kw:['unglück','unfall','accident','absturz','crash','abgestürzt','entgleis','derail','=brand','=feuer','=fire','blaze','einsturz','collapse','eingestürzt','vermisst','missing','tote bei','todesopfer','death toll','rettungs','rescue','evakuier','evacuat','katastrophe','disaster','fährunglück','schiffsunglück','shipwreck','gasexplosion','stampede','massenpanik','promi','celebrity','royal','königshaus','prinz','prince','prinzessin','princess','gestorben','died','=dies','nachruf','obituary','=zoo','tierpark','=lotto','jackpot','kurios','=tiger','=bär','viral']}
 ];
+// Ressort-Angaben aus URL oder Feed zählen stark (z. B. /sport/, /wirtschaft/, /business/)
+const SECT = {sport:'sport',sports:'sport',esporte:'sport',esportes:'sport',deportes:'sport',calcio:'sport',fussball:'sport',football:'sport',wirtschaft:'wirtschaft',business:'wirtschaft',economy:'wirtschaft',economia:'wirtschaft',finanzen:'wirtschaft',finance:'wirtschaft',markets:'wirtschaft',money:'wirtschaft',kultur:'kultur',culture:'kultur',cultura:'kultur',entertainment:'kultur',arts:'kultur',politik:'politik',politics:'politik',politica:'politik',politique:'politik',wissenschaft:'technik',wissen:'technik',science:'technik',technik:'technik',tech:'technik',technology:'technik',digital:'technik',gesundheit:'gesundheit',health:'gesundheit',saude:'gesundheit',salud:'gesundheit',panorama:'panorama',gesellschaft:'panorama',lifestyle:'panorama',weather:'unwetter',wetter:'unwetter',klima:'unwetter',climate:'unwetter',environment:'unwetter',crime:'justiz',kriminalitaet:'justiz',justiz:'justiz'};
 const DE_KW = ['deutschland','bundesrepublik','bundesregierung','bundestag','bundesrat','bundeswehr','bundesliga','bundesland','bundesländer','bundesverfassungsgericht','bundeskanzler','=bund','berlin','münchen','hamburg','köln','frankfurt','stuttgart','düsseldorf','leipzig','dresden','hannover','nürnberg','bremen','bayern','sachsen','thüringen','brandenburg','hessen','niedersachsen','=nrw','nordrhein','baden-württemberg','rheinland','schleswig','mecklenburg','saarland','=merz','=cdu','=csu','=spd','=afd','=fdp','=bsw','grünen','die linke','=dax','deutsche bahn','=db','germany','german','=dfb','kanzleramt','ampel','länderchef','ministerpräsident','=inland'];
 
 const LIVE = [
@@ -366,15 +393,15 @@ const store = {
   set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
 function reEsc(s){ return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
-function buildRe(list){
+function buildRe(list, flags){
   const pre = [], whole = [];
   for(const k of list){ k.startsWith('=') ? whole.push(reEsc(k.slice(1))) : pre.push(reEsc(k)); }
   const parts = [];
   if(pre.length) parts.push('(?:^|[^\\p{L}\\p{N}])(?:' + pre.join('|') + ')');
   if(whole.length) parts.push('(?:^|[^\\p{L}\\p{N}])(?:' + whole.join('|') + ')(?![\\p{L}\\p{N}])');
-  return new RegExp(parts.join('|'), 'iu');
+  return new RegExp(parts.join('|'), flags || 'iu');
 }
-for(const c of CATS) if(c.kw) c.re = buildRe(c.kw);
+for(const c of CATS){ c.re = buildRe(c.kw, 'giu'); }
 const DE_RE = buildRe(DE_KW);
 function ago(ts){
   if(!ts) return '';
@@ -390,10 +417,11 @@ function hash(s){ let h = 5381; for(let i=0;i<s.length;i++) h = ((h<<5)+h + s.ch
 /* ---------------- Zustand ---------------- */
 const st = {
   data:null, src:{}, items:[], view:'meldungen',
-  cat: store.get('wp_cat','alle'), region:'', land:'', s:'', hours:0, q:'',
+  cat: store.get('wp_cat','alle'), scope: store.get('wp_scope',''), region:'', land:'', s:'', hours:0, q:'',
   orig: store.get('wp_orig', false), trEn: store.get('wp_tren', false), bySrc: store.get('wp_bysrc', false),
   hidden: new Set(store.get('wp_hidden', [])), shown: PAGE, auto: store.get('wp_auto', 10)
 };
+if(st.cat !== 'alle' && !CATS.some(c => c.id === st.cat)) st.cat = 'alle';
 let trCache = store.get('wp_tr', {});
 let trSaveT = null;
 function trSave(){
@@ -405,19 +433,25 @@ function trSave(){
   }, 1500);
 }
 
-/* ---------------- Kategorien ---------------- */
+/* ---------------- Kategorien (genau ein Thema pro Meldung) ---------------- */
+const hits = (re, t) => { if(!t) return 0; const m = t.match(re); return m ? new Set(m.map(x => x.trim().toLowerCase())).size : 0; };
 function categorize(it){
   const s = st.src[it.src] || {};
-  let path = '';
-  try{ path = decodeURIComponent(new URL(it.url).pathname).replace(/[\/_\-.]+/g, ' '); }catch(e){}
-  const text = [it.de || '', it.title, it.deDesc || '', it.desc, (it.tags||[]).join(' '), path].join(' \n ');
-  const cats = [];
-  for(const c of CATS) if(c.re && c.re.test(text)) cats.push(c.id);
-  const deText = [it.de || '', s.lang === 'de' ? it.title : '', (it.tags||[]).join(' '), path].join(' ');
-  const national = (s.lang === 'de' && /(^| )inland( |$)/i.test(path + ' ' + (it.tags||[]).join(' '))) || DE_RE.test(deText) || (s.lang !== 'de' && /german|deutschland|berlin/i.test(it.title));
-  cats.unshift(national ? 'national' : 'global');
-  if(cats.length === 1) cats.push('gesellschaft');
-  it.cats = cats;
+  let sect = '';
+  try{ const segs = decodeURIComponent(new URL(it.url).pathname).toLowerCase().split('/').filter(Boolean); sect = segs.slice(0, -1).join(' '); }catch(e){}
+  const tags = (it.tags || []).join(' ').toLowerCase();
+  const head = [it.de || '', it.title].join(' \n '), body = [it.deDesc || '', it.desc || ''].join(' \n ');
+  const sectHit = {};
+  for(const w of (sect + ' ' + tags).split(/[^\p{L}]+/u)){ const c = SECT[w.normalize('NFD').replace(/[̀-ͯ]/g, '')]; if(c) sectHit[c] = 4; }
+  let best = 'panorama', bs = 0, bp = 99;
+  for(const c of CATS){
+    const sc = 2 * hits(c.re, head) + hits(c.re, body) + hits(c.re, tags) + (sectHit[c.id] || 0);
+    if(sc > bs || (sc === bs && sc > 0 && c.prio < bp)){ best = c.id; bs = sc; bp = c.prio; }
+  }
+  it.cat = best; it.cats = [best];
+  const deText = [it.de || '', s.lang === 'de' ? it.title : '', tags, sect].join(' ');
+  const national = (s.lang === 'de' && /(^| )inland( |$)/i.test(sect + ' ' + tags)) || DE_RE.test(deText) || (s.lang !== 'de' && /german|deutschland|berlin/i.test(it.title));
+  it.scope = national ? 'de' : 'int';
 }
 
 /* ---------------- Übersetzung ---------------- */
@@ -535,6 +569,11 @@ async function runQueue(){
 /* ---------------- Für dich: Empfehlungs-Algorithmus ---------------- */
 const FY = { w: store.get('wp_fy', null), seen: new Set(store.get('wp_seen', [])), liked: new Set(store.get('wp_liked', [])), q: [], cur: null, t0: 0, built: false, io: null };
 if(!FY.w || !FY.w.cat) FY.w = {cat:{}, src:{}, land:{}, kw:{}, day:'', n:0};
+if(!FY.w.like) FY.w.like = []; if(!FY.w.block) FY.w.block = [];
+(function migrate(){                     // alte Themen auf die neue, eindeutige Einteilung umschreiben
+  const map = {wissen:'technik', klima:'unwetter', unglueck:'panorama', gesellschaft:'panorama', migration:'politik'};
+  for(const k of Object.keys(FY.w.cat)){ if(k === 'national' || k === 'global'){ delete FY.w.cat[k]; continue; } if(map[k]){ FY.w.cat[map[k]] = (FY.w.cat[map[k]] || 0) + FY.w.cat[k]; delete FY.w.cat[k]; } }
+})();
 (function decay(){                       // Interessen verblassen langsam (3 % pro Tag)
   const d = new Date().toDateString();
   if(FY.w.day === d) return;
@@ -543,6 +582,7 @@ if(!FY.w || !FY.w.cat) FY.w = {cat:{}, src:{}, land:{}, kw:{}, day:'', n:0};
 })();
 const GW = {cat:1, src:0.6, land:0.35, kw:0.3};
 const catName = id => (CATS.find(c => c.id === id) || {}).n || id;
+const likedCat = c => FY.w.like.includes(c), blockedCat = c => FY.w.block.includes(c);
 function fySave(){ store.set('wp_fy', FY.w); store.set('wp_seen', [...FY.seen].slice(-4000)); store.set('wp_liked', [...FY.liked].slice(-1000)); }
 function feats(it){ const s = st.src[it.src]; return {cat: it.cats, src: [it.src], land: [s.land], kw: [...(toks(it) || [])].slice(0, 8)}; }
 function learn(it, v){
@@ -552,15 +592,17 @@ function learn(it, v){
 }
 function fyScore(it, hot){
   const f = feats(it); let s = 0;
-  for(const g in f){ let gs = 0; for(const k of f[g]) gs += (FY.w[g][k] || 0) * (g === 'cat' && (k === 'global' || k === 'national' || k === 'gesellschaft') ? 0.3 : 1); if(g === 'kw') gs = Math.max(-3, Math.min(4, gs)); s += GW[g] * gs; }
+  for(const g in f){ let gs = 0; for(const k of f[g]) gs += FY.w[g][k] || 0; if(g === 'kw') gs = Math.max(-3, Math.min(4, gs)); s += GW[g] * gs; }
+  if(likedCat(it.cat)) s += 4;                // ausdrücklich gewählte Interessen
   const age = (Date.now()/1000 - (it.ts || 0)) / 3600;
-  s += 2.2 * Math.exp(-age / 10);             // Aktualität
-  if(hot.has(it.id)) s += 1.2;                // Top-Thema in vielen Ländern
+  s += 3 * Math.exp(-age / 8);                // Aktualität: neue Meldungen zuerst
+  if(hot.has(it.id)) s += 1;                  // Top-Thema in vielen Ländern
   return s;
 }
 function fyWhy(it, hot){
+  if(likedCat(it.cat)) return 'Weil dich ' + catName(it.cat) + ' interessiert';
   let best = '', bv = 0.8;
-  for(const c of it.cats){ if(c === 'global' || c === 'national' || c === 'gesellschaft') continue; const v = FY.w.cat[c] || 0; if(v > bv){ bv = v; best = 'Weil dich ' + catName(c) + ' interessiert'; } }
+  const cv = FY.w.cat[it.cat] || 0; if(cv > bv){ bv = cv; best = 'Weil du oft ' + catName(it.cat) + ' liest'; }
   const sv = (FY.w.src[it.src] || 0) * 0.8; if(sv > bv){ bv = sv; best = 'Weil du oft ' + st.src[it.src].name + ' liest'; }
   const lv = (FY.w.land[st.src[it.src].land] || 0) * 0.6; if(lv > bv){ best = 'Weil dich Nachrichten aus ' + st.src[it.src].land + ' interessieren'; }
   if(!best) best = hot.has(it.id) ? 'Top-Thema in vielen Ländern' : (Date.now()/1000 - (it.ts || 0) < 7200 ? 'Neu' : 'Aktuell');
@@ -569,24 +611,30 @@ function fyWhy(it, hot){
 function fyBatch(n){
   const hot = new Set(clusters().flatMap(c => c.items.map(i => i.id)));
   const inQ = new Set(FY.q.map(x => x.it.id));
-  const pool = filtered().filter(it => !FY.seen.has(it.id) && !inQ.has(it.id));   // dieselben Filter wie unter „Meldungen“
-  const ranked = pool.map(it => ({it, s: fyScore(it, hot) + (Math.random() - 0.5) * 0.8})).sort((a, b) => b.s - a.s);
-  const out = [], recent = FY.q.slice(-2).map(x => x.it.src);
-  for(const x of ranked){                     // nicht zweimal hintereinander derselbe Sender
-    if(out.length >= n) break;
-    const last = out.slice(-2).map(o => o.it.src).concat(out.length < 2 ? recent : []);
-    if(last.includes(x.it.src)) continue;
-    const t = toks(x.it);
-    if(t && FY.q.slice(-15).concat(out).some(o => { const u = toks(o.it); if(!u) return false; let n = 0; for(const w of t) if(u.has(w)) n++; return n >= 2 && n / Math.min(t.size, u.size) >= 0.6; })) continue;
-    out.push({it: x.it, why: fyWhy(x.it, hot)});
-  }
-  if(out.length < n){                          // z. B. bei Filter auf einen Sender: Abwechslungs-Regel lockern
-    for(const x of ranked){ if(out.length >= n) break; if(!out.some(o => o.it.id === x.it.id)) out.push({it: x.it, why: fyWhy(x.it, hot)}); }
-  }
-  const rest = ranked.slice(Math.floor(ranked.length * 0.35)).filter(x => !out.some(o => o.it.id === x.it.id));
-  if(rest.length > 5 && out.length > 3){       // Entdecken: ab und zu etwas außerhalb deiner Blase
-    const pick = rest[Math.floor(Math.random() * Math.min(rest.length, 80))];
-    out.splice(3, 0, {it: pick.it, why: 'Entdecken: mal etwas anderes', ex: true});
+  const pool = filtered().filter(it => !FY.seen.has(it.id) && !inQ.has(it.id) && !blockedCat(it.cat) && (FY.w.cat[it.cat] || 0) > -4);
+  const ranked = pool.map(it => ({it, s: fyScore(it, hot) + (Math.random() - 0.5) * 0.4})).sort((a, b) => b.s - a.s);
+  const filterOn = st.cat !== 'alle';
+  const likedR = (FY.w.like.length && !filterOn) ? ranked.filter(x => likedCat(x.it.cat)) : ranked;
+  const otherR = (FY.w.like.length && !filterOn) ? ranked.filter(x => !likedCat(x.it.cat) && (FY.w.cat[x.it.cat] || 0) >= 0) : [];
+  const dup = (it, list) => { const t = toks(it); return t && list.some(o => { const u = toks(o.it); if(!u) return false; let k = 0; for(const w of t) if(u.has(w)) k++; return k >= 2 && k / Math.min(t.size, u.size) >= 0.6; }); };
+  const out = [];
+  const take = (src, why) => {
+    for(let i = 0; i < src.length; i++){
+      const x = src[i], last = out.slice(-2).map(o => o.it.src).concat(out.length < 2 ? FY.q.slice(-2).map(o => o.it.src) : []);
+      if(last.includes(x.it.src) && src.length > 3) continue;
+      if(dup(x.it, FY.q.slice(-15).concat(out))) continue;
+      src.splice(i, 1); out.push({it: x.it, why: why || fyWhy(x.it, hot), ex: !!why}); return true;
+    }
+    return false;
+  };
+  while(out.length < n){
+    const pos = FY.q.length + out.length;
+    // 4 von 5 Karten aus deinen Interessen, jede fünfte zum Entdecken
+    if(otherR.length && pos % 5 === 4){ if(take(otherR, 'Entdecken: mal etwas anderes')) continue; }
+    if(take(likedR)) continue;
+    if(take(otherR, otherR.length ? 'Entdecken: mal etwas anderes' : '')) continue;
+    if(likedR.length){ const x = likedR.shift(); out.push({it: x.it, why: fyWhy(x.it, hot)}); continue; }
+    break;
   }
   return out;
 }
@@ -655,7 +703,7 @@ function fyBuild(reset){
   FY.built = true; fyAppend(8);
 }
 function fyActive(){ return (st.cat !== 'alle' ? 1 : 0) + (st.region ? 1 : 0) + (st.land ? 1 : 0) + (st.s ? 1 : 0) + (st.hours ? 1 : 0) + (st.q ? 1 : 0); }
-function fyFilterBtn(){ const n = fyActive() - (st.cat !== 'alle' ? 1 : 0) - (st.q ? 1 : 0); $('#fyFilter').innerHTML = 'Filter' + (n ? '<b>' + n + '</b>' : ''); }
+function fyFilterBtn(){ const n = (st.region ? 1 : 0) + (st.land ? 1 : 0) + (st.s ? 1 : 0) + (st.hours ? 1 : 0); $('#moreF').innerHTML = 'Weitere Filter' + (n ? '<b>' + n + '</b>' : ''); }
 function onFilter(){
   buildFilters(); render();
   if(st.view === 'fuerdich'){ fyLeave(); fyBuild(true); $('#fyp').scrollTo(0, 0); fyFilterBtn(); setHH(); }
@@ -670,8 +718,10 @@ function renderProfil(){
     const mx = Math.max(1, ...arr.map(x => Math.abs(x[1])));
     return '<div><h3>' + t + '</h3>' + top.concat(low).map(([k, v]) => '<div class="bar"><span>' + esc(label(k)) + '</span><i class="' + (v < 0 ? 'neg' : '') + '" style="width:' + Math.round(Math.abs(v) / mx * 100) + '%"></i><span>' + (v > 0 ? '+' : '') + v.toFixed(1) + '</span></div>').join('') + '</div>';
   };
-  const h = sec('Themen', 'cat', catName) + sec('Sender', 'src', k => (st.src[k] || {}).name || k) + sec('Länder', 'land', k => k);
-  $('#profBody').innerHTML = h || '<p>Noch leer: Wisch ein paar Meldungen durch, dann lernt „Für dich“ deine Interessen.</p>';
+  $('#intChips').innerHTML = CATS.map(c => { const l = likedCat(c.id), b = blockedCat(c.id);
+    return '<button type="button" class="chip' + (l ? ' like' : b ? ' block' : '') + '" data-int="' + c.id + '">' + (l ? '♥ ' : b ? '✕ ' : '') + esc(c.n) + '</button>'; }).join('');
+  const h = sec('Gelernt aus deinem Verhalten: Themen', 'cat', catName) + sec('Sender', 'src', k => (st.src[k] || {}).name || k) + sec('Länder', 'land', k => k);
+  $('#profBody').innerHTML = h;
 }
 
 /* ---------------- Daten laden ---------------- */
@@ -710,7 +760,8 @@ function filtered(){
   return st.items.filter(it => {
     const s = st.src[it.src];
     if(st.hidden.has(it.src)) return false;
-    if(st.cat !== 'alle' && !it.cats.includes(st.cat)) return false;
+    if(st.cat !== 'alle' && it.cat !== st.cat) return false;
+    if(st.scope && it.scope !== st.scope) return false;
     if(st.region && s.region !== st.region) return false;
     if(st.land && s.land !== st.land) return false;
     if(st.s && it.src !== st.s) return false;
@@ -722,7 +773,8 @@ function filtered(){
 
 function buildFilters(){
   const counts = {alle: 0};
-  for(const it of st.items){ if(st.hidden.has(it.src)) continue; counts.alle++; for(const c of it.cats) counts[c] = (counts[c]||0) + 1; }
+  for(const it of st.items){ if(st.hidden.has(it.src) || (st.scope && it.scope !== st.scope)) continue; counts.alle++; counts[it.cat] = (counts[it.cat]||0) + 1; }
+  for(const b of document.querySelectorAll('#scope button')) b.setAttribute('aria-pressed', b.dataset.scope === st.scope);
   $('#cats').innerHTML = [{id:'alle', n:'Alle'}, ...CATS].map(c =>
     '<button class="chip" data-cat="' + c.id + '" aria-pressed="' + (st.cat === c.id) + '">' + esc(c.n) + '<small>' + (counts[c.id]||0) + '</small></button>').join('');
   const sel = (el, label, vals, cur) => { el.innerHTML = '<option value="">' + label + '</option>' + vals.map(v => '<option' + (v[0] === cur ? ' selected' : '') + ' value="' + esc(v[0]) + '">' + esc(v[1]) + '</option>').join(''); };
@@ -732,6 +784,7 @@ function buildFilters(){
   const srcs = st.data.sources.filter(s => (!st.region || s.region === st.region) && (!st.land || s.land === st.land)).map(s => [s.id, s.flag + ' ' + s.name]);
   sel($('#fSrc'), 'Alle Sender', srcs, st.s);
   $('#fOrig').checked = st.orig; $('#fBySrc').checked = st.bySrc;
+  fyFilterBtn();
 }
 
 function itemHTML(it){
@@ -740,7 +793,7 @@ function itemHTML(it){
   const title = de ? (it.de || it.title) : it.title;
   const desc = de ? (it.deDesc || '') : it.desc;
   const pend = de && !it.de && canTr(s.lang);
-  const cats = it.cats.filter(c => c !== 'global' && c !== 'national').slice(0,3).map(c => '<span class="pill">' + esc(CATS.find(x => x.id === c).n) + '</span>').join('');
+  const cats = '<span class="pill">' + esc(catName(it.cat)) + '</span>';
   return '<article class="item' + (pend ? ' pend' : '') + '" data-id="' + esc(it.id) + '"><div>' +
     '<div class="meta"><span class="flag">' + esc(s.flag) + '</span><span class="src">' + esc(s.name) + '</span><span>' + esc(ago(it.ts)) + '</span>' + (s.note ? '<span class="pill">' + esc(s.note) + '</span>' : '') + '</div>' +
     '<h2 class="ttl"><a href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener">' + esc(title) + '</a></h2>' +
@@ -770,7 +823,16 @@ function render(keep){
     for(const it of part){ if(!g.has(it.src)) g.set(it.src, []); g.get(it.src).push(it); }
     box.innerHTML = [...g.entries()].map(([id, arr]) => { const s = st.src[id];
       return '<h3 class="grp"><span class="flag">' + esc(s.flag) + '</span>' + esc(s.name) + ' · ' + esc(s.land) + '</h3>' + arr.map(itemHTML).join(''); }).join('');
-  } else box.innerHTML = part.map(itemHTML).join('');
+  } else {
+    const now = Date.now()/1000, d0 = new Date(); d0.setHours(0, 0, 0, 0);
+    const today = d0.getTime()/1000, yest = today - 86400;
+    const label = it => !it.ts ? 'Ohne Zeitangabe' : now - it.ts < 3600 ? 'In der letzten Stunde' : now - it.ts < 3*3600 ? 'Vor 1 bis 3 Stunden' :
+      it.ts >= today ? 'Heute, früher' : it.ts >= yest ? 'Gestern' : 'Älter';
+    const total = {}; for(const it of list) total[label(it)] = (total[label(it)] || 0) + 1;
+    let cur = '', h = '';
+    for(const it of part){ const l = label(it); if(l !== cur){ cur = l; h += '<h3 class="tg">' + esc(l) + '<span>' + total[l] + ' Meldungen</span></h3>'; } h += itemHTML(it); }
+    box.innerHTML = h;
+  }
   $('#more').hidden = list.length <= st.shown;
   $('#more').textContent = 'Weitere Meldungen (' + (list.length - st.shown) + ')';
 }
@@ -818,7 +880,6 @@ function renderThemen(){
   if(!st.data) return;
   const cs = clusters();
   const tt = it => showDe(it) ? (it.de || it.title) : it.title;
-  $('#hot').innerHTML = cs.slice(0, 6).map(c => '<a href="#themen"><b>' + c.lands + ' Länder · ' + c.srcs + ' Sender</b>' + esc(tt(c.lead)) + '</a>').join('');
   $('#themen').innerHTML = cs.length ? cs.map(c => {
     const seen = new Set();
     const rows = c.items.sort((a,b) => st.src[a.src].land.localeCompare(st.src[b.src].land, 'de')).filter(it => !seen.has(it.src) && seen.add(it.src));
@@ -892,19 +953,53 @@ async function loadBriefing(date){
 $('#bfDate').addEventListener('change', e => loadBriefing(e.target.value));
 $('#bf').addEventListener('click', e => { const a = e.target.closest('[data-jump]'); if(!a) return; e.preventDefault(); document.getElementById(a.dataset.jump)?.scrollIntoView({behavior:'smooth'}); });
 
+/* ---------------- Geschichte: ein Tag in der Weltgeschichte ---------------- */
+const GS_URL = LOCAL ? 'https://raw.githubusercontent.com/geilomatico800max/weltpresse/daten/geschichte.json' : 'geschichte.json';
+async function loadGeschichte(){
+  const box = $('#gs'), now = new Date();
+  const md = String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+  const iso = now.getFullYear() + '-' + md;
+  const tag = now.toLocaleDateString('de-DE', {day:'numeric', month:'long'});
+  let g = null, curated = null;
+  try{ g = await (await fetch(GS_URL + '?t=' + Date.now(), {cache:'no-store'})).json(); }catch(e){}
+  try{ const b = await (await fetch(BF_BASE + 'latest.json?t=' + Date.now(), {cache:'no-store'})).json(); if(b.datum === iso && b.geschichte) curated = b.geschichte; }catch(e){}
+  const ev = (g && g.datum === md ? g.events : []) || [];
+  let hero = '';
+  if(curated){
+    hero = '<div class="hero"><div><div class="yr">' + esc(curated.jahr) + '</div><h1>' + esc(curated.titel) + '</h1></div>' +
+      (curated.bild && /^https:\/\//.test(curated.bild) ? '<img alt="" src="' + esc(curated.bild) + '" onerror="this.remove()">' : '') +
+      '<div>' + String(curated.text || '').split(/\n+/).map(p => '<p>' + esc(p) + '</p>').join('') +
+      (curated.quelle ? '<div class="src2">Quelle: <a href="' + esc(safeUrl(curated.quelle.url)) + '" target="_blank" rel="noopener">' + esc(curated.quelle.name) + ' ↗</a></div>' : '') + '</div></div>';
+  } else if(ev.length){
+    // ohne Tagesauswahl von Claude: das Ereignis mit Bild und ausführlichster Beschreibung
+    const pick = ev.slice().sort((a, b) => ((b.thumb ? 2 : 0) + Math.min((b.extract || '').length / 300, 2)) - ((a.thumb ? 2 : 0) + Math.min((a.extract || '').length / 300, 2)))[0];
+    hero = '<div class="hero"><div><div class="yr">' + esc(pick.year) + '</div><h1>' + esc(pick.text) + '</h1></div>' +
+      (pick.thumb && /^https:\/\//.test(pick.thumb) ? '<img alt="" src="' + esc(pick.thumb) + '" onerror="this.remove()">' : '') +
+      '<div>' + (pick.extract ? '<p>' + esc(pick.extract) + '</p>' : '') +
+      (pick.url ? '<div class="src2">Mehr dazu: <a href="' + esc(safeUrl(pick.url)) + '" target="_blank" rel="noopener">' + esc(pick.title || 'Wikipedia') + ' bei Wikipedia ↗</a></div>' : '') + '</div></div>';
+  }
+  const list = ev.slice().sort((a, b) => b.year - a.year);
+  const hy = curated ? parseInt(curated.jahr, 10) : (ev.length ? null : null);
+  const yrMatch = hero.match(/class="yr">(-?\d+)/); const yrs = yrMatch ? now.getFullYear() - parseInt(yrMatch[1], 10) : 0;
+  box.innerHTML = '<div class="kick">' + (yrs > 0 ? 'Heute vor ' + yrs + ' Jahren' : 'An diesem Tag') + ' · ' + esc(tag) + '</div>' + (hero || '<p class="empty">Für heute liegen noch keine Ereignisse vor – sie werden beim nächsten Abruf geladen.</p>') +
+    (list.length ? '<h2>Was am ' + esc(tag) + ' außerdem geschah</h2><ol>' + list.map(e => '<li><b>' + esc(e.year) + '</b><span>' + (e.url ? '<a href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener">' + esc(e.text) + '</a>' : esc(e.text)) + '</span></li>').join('') + '</ol>' : '') +
+    '<p class="src2" style="margin-top:18px">Ereignisse: Wikipedia, „Was geschah am …“ (CC BY-SA 4.0).' + (curated ? ' Der Tagesfakt oben ist von Claude geschrieben.' : '') + '</p>';
+}
+
 /* ---------------- Ansichten ---------------- */
 function show(v){
-  if(!['meldungen','fuerdich','briefing','themen','live','quellen'].includes(v)) v = 'meldungen';
+  if(!['meldungen','fuerdich','briefing','geschichte','themen','live','quellen'].includes(v)) v = 'meldungen';
   if(st.view === 'fuerdich' && v !== 'fuerdich') fyLeave();
   st.view = v;
   for(const t of document.querySelectorAll('.tab')) t.setAttribute('aria-selected', t.dataset.view === v);
-  for(const id of ['meldungen','fuerdich','briefing','themen','live','quellen']) $('#v-' + id).hidden = id !== v;
+  for(const id of ['meldungen','fuerdich','briefing','geschichte','themen','live','quellen']) $('#v-' + id).hidden = id !== v;
+  if(v === 'geschichte' && !$('#gs').dataset.done){ $('#gs').dataset.done = 1; loadGeschichte(); }
   if(v === 'briefing' && !$('#bf').dataset.done){ $('#bf').dataset.done = 1; loadBriefing(); }
   document.body.classList.toggle('fymode', v === 'fuerdich');
   const fl = $('#filters');
   if(v === 'fuerdich'){ $('#v-fuerdich').insertBefore(fl, $('#fyp')); fl.classList.add('fy'); fyFilterBtn(); }
   else if(v === 'meldungen'){ $('#v-meldungen').insertBefore(fl, $('#trBanner')); fl.classList.remove('fy'); }
-  if(v === 'fuerdich'){ setHH(); if(!FY.built && st.data) fyBuild(true); setTimeout(() => $('#fyp').focus({preventScroll:true}), 50); }
+  if(v === 'fuerdich'){ setHH(); if(!FY.built && st.data) fyBuild(true); if(!FY.w.picked && !FY.w.like.length){ FY.w.picked = true; fySave(); setTimeout(() => { renderProfil(); $('#profil').showModal(); }, 300); } setTimeout(() => $('#fyp').focus({preventScroll:true}), 50); }
   if(v === 'themen') renderThemen();
   window.scrollTo(0, 0);
 }
@@ -975,10 +1070,19 @@ document.addEventListener('visibilitychange', () => {
   if(document.hidden){ FY.paused = FY.cur; fyLeave(); }
   else if(FY.paused && st.view === 'fuerdich'){ FY.cur = FY.paused; FY.t0 = Date.now(); FY.paused = null; }
 });
-$('#fyFilter').addEventListener('click', () => { const o = $('#filters').classList.toggle('open'); $('#fyFilter').setAttribute('aria-expanded', o); setHH(); });
+$('#moreF').addEventListener('click', () => { const o = $('#filters').classList.toggle('open'); $('#moreF').setAttribute('aria-expanded', o); setHH(); });
+$('#scope').addEventListener('click', e => { const b = e.target.closest('[data-scope]'); if(!b) return; st.scope = b.dataset.scope; store.set('wp_scope', st.scope); onFilter(); });
 $('#fyMix').addEventListener('click', () => { fyLeave(); fyBuild(true); $('#fyp').scrollTo(0, 0); });
 $('#fyProf').addEventListener('click', () => { renderProfil(); $('#profil').showModal(); });
-$('#profReset').addEventListener('click', () => { FY.w = {cat:{}, src:{}, land:{}, kw:{}, day:new Date().toDateString(), n:0}; FY.seen.clear(); FY.liked.clear(); fySave(); renderProfil(); fyBuild(true); });
+$('#intChips').addEventListener('click', e => {
+  const b = e.target.closest('[data-int]'); if(!b) return; const c = b.dataset.int;
+  if(likedCat(c)){ FY.w.like = FY.w.like.filter(x => x !== c); FY.w.block.push(c); }
+  else if(blockedCat(c)){ FY.w.block = FY.w.block.filter(x => x !== c); }
+  else FY.w.like.push(c);
+  FY.w.picked = true; fySave(); renderProfil(); FY.dirty = true;
+});
+$('#profil').addEventListener('close', () => { if(FY.dirty){ FY.dirty = false; fyLeave(); fyBuild(true); $('#fyp').scrollTo(0, 0); } });
+$('#profReset').addEventListener('click', () => { FY.w = {cat:{}, src:{}, land:{}, kw:{}, like:[], block:[], day:new Date().toDateString(), n:0}; FY.seen.clear(); FY.liked.clear(); fySave(); renderProfil(); fyBuild(true); });
 
 /* ---------------- Start ---------------- */
 if(!LOCAL){ for(const el of document.querySelectorAll('.only-local')) el.hidden = true; $('#reload').title = 'Neu laden (GitHub holt die Feeds alle 30 Minuten)'; }

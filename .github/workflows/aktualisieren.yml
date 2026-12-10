@@ -54,6 +54,7 @@ jobs:
           WP_TR_BUDGET: "600"
           WP_ARCHIVE: .wp-cache/archiv.json
           WP_BRIEFING_INPUT: site/briefing-input.json
+          WP_GESCHICHTE: site/geschichte.json
         run: |
           mkdir -p site
           cp index.html site/index.html
@@ -65,9 +66,10 @@ jobs:
           TOKEN: ${{ github.token }}
         run: |
           rm -rf /tmp/daten && mkdir -p /tmp/daten && cp site/briefing-input.json /tmp/daten/
+          if [ -f site/geschichte.json ]; then cp site/geschichte.json /tmp/daten/; fi
           cd /tmp/daten
           git init -q -b daten
-          git add briefing-input.json
+          git add .
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Briefing-Daten $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" daten
       - name: Übersetzungen speichern

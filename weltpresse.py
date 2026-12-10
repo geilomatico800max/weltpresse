@@ -530,6 +530,57 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(200, {"deepl": bool(s["deepl_key"])})
         self._send(404, {"error": "nicht gefunden"})
 
+def geschichte(out_path, cache_path):
+    """Lädt die Wikipedia-Liste „Was geschah am …“ für den heutigen Tag (Zeitzone Berlin)."""
+    try:
+        from zoneinfo import ZoneInfo
+        d = datetime.now(ZoneInfo("Europe/Berlin"))
+    except Exception:
+        d = datetime.now(timezone.utc) + timedelta(hours=1)
+    md = d.strftime("%m-%d")
+    try:
+        with open(cache_path, encoding="utf-8") as f:
+            old = json.load(f)
+        if old.get("datum") == md and old.get("events"):
+            data = old
+        else:
+            raise ValueError
+    except Exception:
+        data = None
+        hdr = {"User-Agent": "Weltpresse/1.0 (https://github.com/geilomatico800max/weltpresse)", "Accept": "application/json"}
+        for lang, kind in (("de", "selected"), ("de", "events"), ("en", "selected")):
+            for base in ("https://api.wikimedia.org/feed/v1/wikipedia/%s/onthisday/%s/%s/%s",
+                         "https://%s.wikipedia.org/api/rest_v1/feed/onthisday/%s/%s/%s"):
+                url = base % (lang, kind, d.strftime("%m"), d.strftime("%d"))
+                try:
+                    req = urllib.request.Request(url, headers=hdr)
+                    with urllib.request.urlopen(req, timeout=20, context=SSL_CTX) as r:
+                        raw = json.loads(r.read().decode("utf-8"))
+                    evs = []
+                    for e in raw.get(kind, [])[:60]:
+                        pg = next((x for x in e.get("pages", []) if x.get("extract")), (e.get("pages") or [{}])[0])
+                        evs.append({"year": e.get("year"), "text": clean_text(e.get("text", ""), 400),
+                                    "title": (pg.get("titles") or {}).get("normalized") or pg.get("title", ""),
+                                    "extract": clean_text(pg.get("extract", ""), 900),
+                                    "url": ((pg.get("content_urls") or {}).get("desktop") or {}).get("page", ""),
+                                    "thumb": (pg.get("originalimage") or pg.get("thumbnail") or {}).get("source", "")})
+                    if evs:
+                        data = {"datum": md, "sprache": lang, "quelle": url, "events": evs}
+                        break
+                except Exception as e:
+                    print("Geschichte: %s nicht erreichbar (%s)" % (url, type(e).__name__))
+            if data:
+                break
+        if not data:
+            return
+        os.makedirs(os.path.dirname(os.path.abspath(cache_path)), exist_ok=True)
+        with open(cache_path, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False)
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+    print("Geschichte: %d Ereignisse für %s (%s)" % (len(data["events"]), md, data.get("sprache")))
+
+
 def build(path):
     """Statischer Modus für GitHub: alle Feeds abrufen und als JSON-Datei schreiben."""
     t0 = time.time()
@@ -546,6 +597,11 @@ def build(path):
         except Exception as e:
             print("Übersetzung übersprungen: %s" % e)
     payload["translated"] = tr_info
+    if os.environ.get("WP_GESCHICHTE"):
+        try:
+            geschichte(os.environ["WP_GESCHICHTE"], os.path.join(os.path.dirname(os.environ.get("WP_ARCHIVE", ".wp-cache/x")), "geschichte.json"))
+        except Exception as e:
+            print("Geschichte übersprungen: %s" % e)
     if os.environ.get("WP_BRIEFING_INPUT"):
         try:
             import briefing_daten
