@@ -972,7 +972,8 @@ async function loadGeschichte(){
       (curated.quelle ? '<div class="src2">Quelle: <a href="' + esc(safeUrl(curated.quelle.url)) + '" target="_blank" rel="noopener">' + esc(curated.quelle.name) + ' ↗</a></div>' : '') + '</div></div>';
   } else if(ev.length){
     // ohne Tagesauswahl von Claude: das Ereignis mit Bild und ausführlichster Beschreibung
-    const pick = ev.slice().sort((a, b) => ((b.thumb ? 2 : 0) + Math.min((b.extract || '').length / 300, 2)) - ((a.thumb ? 2 : 0) + Math.min((a.extract || '').length / 300, 2)))[0];
+    const sel = ev.filter(e => e.auswahl); const base = sel.length ? sel : ev;
+    const pick = base.slice().sort((a, b) => ((b.thumb ? 2 : 0) + Math.min((b.extract || '').length / 300, 2)) - ((a.thumb ? 2 : 0) + Math.min((a.extract || '').length / 300, 2)))[0];
     hero = '<div class="hero"><div><div class="yr">' + esc(pick.year) + '</div><h1>' + esc(pick.text) + '</h1></div>' +
       (pick.thumb && /^https:\/\//.test(pick.thumb) ? '<img alt="" src="' + esc(pick.thumb) + '" onerror="this.remove()">' : '') +
       '<div>' + (pick.extract ? '<p>' + esc(pick.extract) + '</p>' : '') +

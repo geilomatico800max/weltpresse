@@ -541,7 +541,7 @@ def geschichte(out_path, cache_path):
     try:
         with open(cache_path, encoding="utf-8") as f:
             old = json.load(f)
-        if old.get("datum") == md and old.get("events"):
+        if old.get("datum") == md and len(old.get("events", [])) > 8:
             data = old
         else:
             raise ValueError
@@ -565,7 +565,29 @@ def geschichte(out_path, cache_path):
                                     "url": ((pg.get("content_urls") or {}).get("desktop") or {}).get("page", ""),
                                     "thumb": (pg.get("originalimage") or pg.get("thumbnail") or {}).get("source", "")})
                     if evs:
+                        for e in evs:
+                            e["auswahl"] = kind == "selected"
                         data = {"datum": md, "sprache": lang, "quelle": url, "events": evs}
+                        if kind == "selected":      # zusätzlich die vollständige Ereignisliste des Tages
+                            try:
+                                req2 = urllib.request.Request(url.replace("/selected/", "/events/"), headers=hdr)
+                                with urllib.request.urlopen(req2, timeout=20, context=SSL_CTX) as r2:
+                                    more = json.loads(r2.read().decode("utf-8")).get("events", [])
+                                have = {(e["year"], e["text"][:40]) for e in evs}
+                                for e in more:
+                                    if len(data["events"]) >= 45:
+                                        break
+                                    t = clean_text(e.get("text", ""), 400)
+                                    if (e.get("year"), t[:40]) in have:
+                                        continue
+                                    pg = next((x for x in e.get("pages", []) if x.get("extract")), (e.get("pages") or [{}])[0])
+                                    data["events"].append({"year": e.get("year"), "text": t, "auswahl": False,
+                                        "title": (pg.get("titles") or {}).get("normalized") or pg.get("title", ""),
+                                        "extract": clean_text(pg.get("extract", ""), 900),
+                                        "url": ((pg.get("content_urls") or {}).get("desktop") or {}).get("page", ""),
+                                        "thumb": (pg.get("originalimage") or pg.get("thumbnail") or {}).get("source", "")})
+                            except Exception:
+                                pass
                         break
                 except Exception as e:
                     print("Geschichte: %s nicht erreichbar (%s)" % (url, type(e).__name__))
