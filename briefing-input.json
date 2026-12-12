@@ -1,0 +1,1893 @@
+{
+ "erstellt": "2026-12-12 09:55 UTC",
+ "zeitraum_stunden": 26,
+ "meldungen_gesamt": 1937,
+ "quellen": 67,
+ "themen": [
+  {
+   "laender": 16,
+   "sender": 19,
+   "zuletzt": "2026-12-12 07:36 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
+     "teaser": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Israel: Friedrich Merz setzt auf enge Beziehungen zu Gadi Eisenkot",
+     "url": "https://www.spiegel.de/politik/israel-friedrich-merz-setzt-auf-enge-beziehungen-zu-gadi-eisenkot-a-99675859-ad74-41c4-a1ff-77dec2865228#ref=rss",
+     "teaser": "Nach dem Machtwechsel in Israel sucht die Bundesregierung schnell den Draht nach Jerusalem. Kanzler Merz will mit Gadi Eisenkot ein »neues Kapitel« aufschlagen."
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Werden die Spannungen zwischen Ägypten und Israel unter Eisenkot nachlassen?",
+     "url": "https://english.aawsat.com/node/5351810",
+     "original": "Will Egypt-Israel Tensions Ease Under Eisenkot?"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Israel, das in der Regierung von Gadi Eisenkot ist: pensionierte Generäle, 007 und zehn Frauen (ein Rekord)",
+     "url": "https://www.corriere.it/esteri/26_dicembre_12/israele-nuovo-governo-gadi-eisenkot-ministri-donne-2c1c2380-1f78-481b-9c35-35bf12810xlk.shtml",
+     "original": "Israele, chi c'è nel governo di Gadi Eisenkot: generali in pensione, 007 e dieci donne (un record)",
+     "teaser": "Die Minister und das Ministre, die Eisenkot für die neue Regierung ausgewählt hat: Das sind sie"
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "Wer ist Gadi Eisenkot, und kann er Israel Frieden bringen?",
+     "url": "https://www.smh.com.au/world/middle-east/who-is-gadi-eisenkot-and-can-he-bring-peace-to-israel-20261212-p61lmr.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "Who is Gadi Eisenkot, and can he bring peace to Israel?"
+    },
+    {
+     "sender": "CGTN",
+     "land": "China",
+     "titel": "Gadi Eisenkot wird Israels neuer Premierminister – was zu erwarten ist",
+     "url": "https://news.cgtn.com/news/2026-12-12/Gadi-Eisenkot-becomes-Israel-s-new-prime-minister-what-to-expect-1SN8RkjZM64/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "original": "Gadi Eisenkot becomes Israel's new prime minister – what to expect",
+     "hinweis": "staatlich"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "10 Tote in Gaza, als Gadi Eisenkot als israelischer Premierminister übernimmt",
+     "url": "https://www.ndtv.com/world-news/10-killed-in-gaza-as-gadi-eisenkot-takes-over-as-israeli-pm-12452693#publisher=newsstand",
+     "original": "10 Killed In Gaza As Gadi Eisenkot Takes Over As Israeli PM"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Israels Botschafter in den Vereinigten Staaten tritt nach der Ankunft des neuen Premierministers Gadi Eisenkot zurück",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/l-ambassadeur-d-israel-aux-etats-unis-demissionne-apres-l-arrivee-du-nouveau-premier-ministre-gadi-eisenkot_6820906_3210.html",
+     "original": "L’ambassadeur d’Israël aux Etats-Unis démissionne après l’arrivée du nouveau premier ministre Gadi Eisenkot"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Israelische Angriffe töten 10 in Gaza am ersten Tag von Gadi Eisenkot als Premierminister",
+     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+     "original": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Israelischer Botschafter in Washington will zurücktreten: Bericht",
+     "url": "https://www.aa.com.tr/en/world/israeli-ambassador-to-washington-plans-to-step-down-report/4156207",
+     "original": "Israeli ambassador to Washington plans to step down: Report",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Trump lädt den neuen israelischen Premierminister Eisenkot ins Weiße Haus ein",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
+     "original": "Trump invites new Israel PM Eisenkot to White House"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Eisenkot advierte a enemigos de Israel que no habrá tregua durante relevo de gobierno; \"no hay ningún vacío de poder\"",
+     "url": "https://www.eluniversal.com.mx/mundo/eisenkot-advierte-a-enemigos-de-israel-que-no-habra-tregua-durante-relevo-de-gobierno-no-hay-ningun-vacio-de-poder/",
+     "original": "Eisenkot advierte a enemigos de Israel que no habrá tregua durante relevo de gobierno; \"no hay ningún vacío de poder\""
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Israel: Was ändert sich mit Gadi Eisenkot?",
+     "url": "https://www.france24.com/fr/%C3%A9missions/le-monde-dans-tous-ses-%C3%A9tats/20261211-isra%C3%ABl-quels-changements-avec-gadi-eisenkot",
+     "original": "Israël : quels changements avec Gadi Eisenkot ?"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Eisenkot verspricht ein „neues Kapitel für Israel, während die Weltführer seinen Aufstieg zur Macht begrüßen",
+     "url": "https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power",
+     "original": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power"
+    }
+   ]
+  },
+  {
+   "laender": 15,
+   "sender": 28,
+   "zuletzt": "2026-12-12 07:54 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Vermutete Waffenlieferungen: Ukrainische Schiffstreffer zwingen russische Frachter zur Umkehr",
+     "url": "https://www.n-tv.de/politik/Ukrainische-Schiffstreffer-zwingen-russische-Frachter-zur-Umkehr-id31637882.html",
+     "teaser": "Die Treffer russischer Frachtschiffe durch ukrainische Seedrohnen vor Libyens Küste lassen Sorgen vor einer Ausweitung des Kriegs aufkommen. Die scheinen bisher unbegründet. Allerdings zeigt eine Analyse eine andere Konsequenz. Russische Fr"
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Ukraine: Wladimir Putin telefoniert mit Donald Trump - und ist offenbar zu Waffenruhe bereit",
+     "url": "https://www.spiegel.de/ausland/ukraine-wladimir-putin-telefoniert-mit-donald-trump-und-ist-offenbar-zu-waffenruhe-bereit-a-f8a8b507-496b-4394-9340-ddbf91bd4888#ref=rss",
+     "teaser": "Wladimir Putin und Donald Trump haben telefoniert: Rund um Neujahr sollen im Ukrainekrieg die Waffen schweigen. Trump will einen entsprechenden Deal mit Putin verabredet haben. Auch ein Gefangenenaustausch sei vereinbart."
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Explosion eines Autos in Kiew laut ukrainischen Angaben ein Terroranschlag",
+     "url": "https://www.tagesschau.de/video/video-1699612.html",
+     "teaser": "Explosion eines Autos in Kiew laut ukrainischen Angaben ein Terroranschlag"
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Ukraine: 25 Tote bei russischen Angriffen auf Busse",
+     "url": "https://www.zdfheute.de/politik/ausland/angriff-bus-saporischschja-ukraine-krieg-russland-100.html",
+     "teaser": "Russland überzieht die Ukraine erneut mit schweren Angriffen, wieder sterben dabei auch viele Zivilisten. In Saporischschja werden zwei Busse getroffen, es gibt mindestens 25 Tote."
+    },
+    {
+     "sender": "The Mainichi",
+     "land": "Japan",
+     "titel": "Kiew Autobombe tötet einen hochrangigen ukrainischen Kommandanten in einem Angriff Russen sagen, war eine überfällige Antwort",
+     "url": "https://mainichi.jp/english/articles/20261212/p2g/00m/0in/031000c",
+     "original": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Ukrainischer General unter den Getöteten bei Autobombe in Kiew",
+     "url": "https://en.tempo.co/read/2125518/ukrainian-general-among-those-killed-in-car-blast-in-kyiv",
+     "original": "Ukrainian General Among Those Killed in Car Blast in Kyiv"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Ermordet einen General von Kiew, in Zaporizhzhia Massaker an Zivilisten",
+     "url": "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/",
+     "original": "Assassinato un generale di Kiev. A Zaporizhzhia è strage di civili"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Ukraine-Russland-Krieg, Nachrichten live | Selenskyj akzeptiert den Waffenstillstand für die Feiertage. Vorsicht in Kiew: Explosion einer Autobombe, vier getötete Offiziere. Bus nach Zaporizhia getroffen: mindestens 27 Tote und 50 Verwundete",
+     "url": "https://www.corriere.it/esteri/diretta-live/26_dicembre_12/guerra-ucraina-russia-notizie-in-diretta.shtml",
+     "original": "Guerra Ucraina-Russia, le notizie in diretta | Zelensky accetta il cessate il fuoco per le festività. Attentato a Kiev: esplode autobomba, uccisi quattro ufficiali. Colpito bus a Zaporizhzhia: almeno 27 morti e 50 feriti"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Russlands Putin stimmt einem Waffenstillstand in der Ukraine zu",
+     "url": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
+     "original": "Russia’s Putin agrees to a holiday ceasefire in Ukraine"
+    },
+    {
+     "sender": "Meduza",
+     "land": "Russland",
+     "titel": "Die in Russland geborene Tennisspielerin Anastasia Potapova, die jetzt Österreich vertritt, stimmt der Forderung des österreichischen Verbandes zu, bis zum Ende des Krieges nicht in Russland oder Weißrussland zu spielen.",
+     "url": "https://meduza.io/en/news/2026/12/12/russian-born-tennis-player-anastasia-potapova-who-now-represents-austria-agrees-to-austrian-federation-s-demand-not-to-play-in-russia-or-belarus-until-the-war-ends",
+     "original": "Russian-born tennis player Anastasia Potapova, who now represents Austria, agrees to Austrian federation’s demand not to play in Russia or Belarus until the war ends",
+     "hinweis": "unabhängig, Redaktion im Exil"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "\"Eine Chance, den Krieg zu stoppen\": Selenskyj unterstützt das Projekt eines Waffenstillstands für die Feiertage",
+     "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+     "original": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes"
+    },
+    {
+     "sender": "SBS News",
+     "land": "Australien",
+     "titel": "Russland und die Ukraine zurück Urlaub Waffenstillstand nach tödlichen bus-Bombardierung",
+     "url": "https://www.sbs.com.au/news/article/russia-agrees-to-holiday-truce-after-bus-bomb-kills-25-in-ukraine/0fd42ix8k",
+     "original": "Russia and Ukraine back holiday truce after deadly bus bombing"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Trump sagt, Putin habe den Waffenstillstand in der Ukraine vereinbart",
+     "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
+     "original": "Trump says Putin has agreed to holiday ceasefires in Ukraine"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Krieg in der Ukraine: Donald Trump sagt, Wladimir Putin hat zwei Waffenstillstand für das Ende des Jahres akzeptiert",
+     "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-deux-treves-pour-les-fetes-de-fin-d-annee-20261211",
+     "original": "Guerre en Ukraine : Donald Trump affirme que Vladimir Poutine a accepté deux trêves pour les fêtes de fin d’année"
+    }
+   ]
+  },
+  {
+   "laender": 11,
+   "sender": 13,
+   "zuletzt": "2026-12-12 09:47 UTC",
+   "meldungen": [
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Joshua besiegt Fury in einem enttäuschenden Kampf für Cardiffs Öffentlichkeit",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/12/joshua-vence-a-fury-en-un-combate-decepcionante-para-el-publico-de-cardiff/",
+     "original": "Joshua vence a Fury en un combate decepcionante para el público de Cardiff",
+     "teaser": "Reg. Sports, 12 Dec (EFE) .- Anthony Joshua legte sein Gesicht bei Tyson Fury in einem herausragenden Kampf zwischen britischen Pugilen für den Welttitel der schweren Gewichte von The World Boxing Association und hielt nach zwölf Runden mit"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Cardiff der große Gewinner des Joshua-Fury Kampfes trotz antiklimaktischem Showdown",
+     "url": "https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown",
+     "original": "Cardiff the big winner of Joshua-Fury fight despite anticlimactic showdown",
+     "teaser": "Fight might not have lived up to the hype but economic impact on Welsh capital will have been huge As Anthony Joshua was declared the winner of a long-awaited grudge match against Tyson Fury, claiming his third world championship title, the"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Anthony Joshua besiegt Tyson Fury und holt sich den 3. Schwergewichtstitel",
+     "url": "https://www.aa.com.tr/en/sports/anthony-joshua-defeats-tyson-fury-to-claim-3rd-heavyweight-title/4156562",
+     "original": "Anthony Joshua defeats Tyson Fury to claim 3rd heavyweight title",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "British boxer wins by majority decision in Cardiff to secure vacant WBA 'super' heavyweight belt in bout marred by repeated clinching, boos from spectators"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Anthony Joshua schlägt Rivalen Tyson Fury, um 3-maliger Schwergewichts-Champion im lang erwarteten Kampf zu werden",
+     "url": "https://www.euronews.com/2026/12/12/anthony-joshua-beats-rival-tyson-fury-in-lackluster-bout-to-become-3-time-heavyweight-cham",
+     "original": "Anthony Joshua beats rival Tyson Fury to become 3-time heavyweight champion in long-awaited fight",
+     "teaser": "The result earned the 37-year-old Briton the WBA \"super\" heavyweight title, left vacant by Oleksandr Usyk."
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Anthony Joshua Beats Rivale Tyson Fury in Lackluster Bout wird 3-maliger Schwergewicht-Champion",
+     "url": "https://english.aawsat.com/node/5351815",
+     "original": "Anthony Joshua Beats Rival Tyson Fury in Lackluster Bout to Become 3-Time Heavyweight Champion"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Anthony Joshua schlägt Tyson Fury und gewinnt die \"Schlacht von England\"",
+     "url": "https://www.rainews.it/articoli/2026/12/pugilato-anthony-joshua-batte-tyson-fury-e-vince-la-battaglia-dinghilterra-973647fe-fa0d-44fb-8f9b-3008f27c557e.html",
+     "original": "Pugilato: Anthony Joshua batte Tyson Fury e vince la \"Battaglia d'Inghilterra\"",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Joshua outpoints Fury als antiklimaktische Showdown endet in Spott",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+     "original": "Joshua outpoints Fury as anticlimactic showdown ends in jeers"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Anthony Joshua überdauert Tyson Fury als \"Battle of Britain\" dem Hype nicht gerecht wird",
+     "url": "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/",
+     "original": "Anthony Joshua outlasts Tyson Fury as ‘Battle of Britain’ fails to live up to hype"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Anthony Joshua verärgert Tyson Fury, dominiert den WBA-Weltmeistertitel im \"Super\" -Schwergewicht",
+     "url": "https://www.foxnews.com/outkick-sports/anthony-joshua-upsets-tyson-fury-dominates-win-wba-super-heavyweight-world-title",
+     "original": "Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Triunfo para Anthony Joshua; supera a Tyson Fury en un combate lleno de abucheos",
+     "url": "https://www.eluniversal.com.mx/deportes/anthony-joshua-vence-a-tyson-fury-por-decision-mayoritaria-conquista-el-titulo-de-la-amb/",
+     "original": "Triunfo para Anthony Joshua; supera a Tyson Fury en un combate lleno de abucheos"
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "Anthony Joshua stürzt \"gedemütigte\" Wut",
+     "url": "https://www.smh.com.au/sport/anthony-joshua-topples-humiliated-fury-20261212-p61ly9.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "Anthony Joshua topples 'humiliated' Fury"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Boxe: Anthony Joshua schlug Tyson Fury in der mit Spannung erwarteten \"Schlacht um Großbritannien\"",
+     "url": "https://www.lefigaro.fr/sports/boxe/boxe-anthony-joshua-bat-tyson-fury-dans-la-tres-attendue-bataille-de-grande-bretagne-20261212",
+     "original": "Boxe : Anthony Joshua bat Tyson Fury dans la très attendue «bataille de Grande-Bretagne»"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Pugilato, Joshua besiegt Fury und gewann die \"Schlacht von England\"",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/pugilato-joshua-sconfigge-fury-e-vince-la-battaglia-di-inghilterra_f8748052-8c9a-4ea4-9d8a-7b3018eb4688.html",
+     "original": "Pugilato, Joshua sconfigge Fury e vince la 'battaglia di Inghilterra'"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 16,
+   "zuletzt": "2026-12-12 09:50 UTC",
+   "meldungen": [
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Explosion in Serbien: Tote und Hunderte Verletzte",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html",
+     "teaser": "Tote, Hunderte Verletzte, Häuser in Flammen: Schwere Explosionen haben ein Gebiet rund um den serbischen Ort Barič erschüttert, in dem sich eine Sprengstofffabrik befindet."
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Tote und Hunderte Verletzte bei Explosion Sprengstofffabrik nahe Belgrad",
+     "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-serbien-explosion-ruestungsfabrik-tote-hunderte-verletzte-100.html",
+     "teaser": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es Todesopfer gegeben. Mehrere Hundert Menschen wurden verletzt. Die Ortschaft wurde evakuiert und der Notstand ausgerufen. Die Ursache ist unklar."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Serbien: Hunderte Verletzte bei Explosion in Rüstungsfabrik nahe Belgrad",
+     "url": "https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss",
+     "teaser": "Auf dem Gelände einer Sprengstofffabrik im Belgrader Vorort Baric ist es zu einer schweren Detonation gekommen. Bisher gibt es keine Angaben zur Ursache. Das Live-Update."
+    },
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "News kompakt: Explosionen an Sprengstofffabrik in Serbien",
+     "url": "https://www.dw.com/de/news-kompakt-explosionen-an-sprengstofffabrik-in-serbien/a-80207094?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Mindestens 300 Menschen wurden nach Explosionen in der serbischen Kleinstadt Barič ins Krankenhaus gebracht. Russland und die Ukraine sind zu Feiertags-Feuerpausen bereit. Der DW-Nachrichtenüberblick."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Serbien, gewaltsame Explosion in einer explosiven Fabrik: 700 Verwundete haben Angst vor Todesfällen",
+     "url": "https://www.rainews.it/articoli/2026/12/serbia-violenta-esplosione-in-una-fabbrica-esplosivi-700-i-feriti-si-temono-diverse-morti-f6265b01-6615-4147-8d92-0c84fc861ad0.html",
+     "original": "Serbia, violenta esplosione in una fabbrica esplosivi: 700 i feriti, si temono diverse morti",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Enorme Explosion in einer Gartenfabrik in Serbien: Opfer und mindestens 700 Verwundete. «Desintegration des Gebäudes, Gefahr neuer Explosionen»",
+     "url": "https://video.corriere.it/esteri/video-verticali/enorme-esplosione-in-una-fabbrica-di-ordigni-in-serbia-vittime-e-almeno-700-feriti-edificio-disintegrato-rischio-di-nuove-esplosioni/565023e8-5574-4b71-9aec-5a3665240xlk",
+     "original": "Enorme esplosione in una fabbrica di ordigni in Serbia: vittime e almeno 700 feriti. «Edificio disintegrato, rischio di nuove esplosioni»"
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Explosion in Serbien IN VIVO Die Behörden bestätigten mehr als 700 Verwundete und mehrere Tote",
+     "url": "https://www.infobae.com/america/mundo/2026/12/12/en-vivo-explosiones-en-serbia/",
+     "original": "Explosión en Serbia EN VIVO | Las autoridades confirmaron más de 700 heridos y “varios muertos”"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Explosionen in Serbien Fabrik verletzt Hunderte und erzwingt Evakuierungen",
+     "url": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
+     "original": "Blasts at Serbia factory injure hundreds and force evacuations"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Sprengstofffabrik in Serbien hinterlässt Todesopfer, Hunderte Verletzte",
+     "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
+     "original": "Blast at Serbia explosives factory leaves fatalities, hundreds injured"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Serbien: Eine heftige Explosion in einer explosiven Fabrik tötet mehrere Menschen und verletzt Hunderte",
+     "url": "https://www.france24.com/fr/europe/20261212-serbie-explosions-usine-explosifs-environ-300-bless%C3%A9s-belgrade",
+     "original": "🔴 Serbie : une violente explosion dans une usine d'explosifs fait plusieurs morts et des centaines de blessés"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Explosion in Serbien: Bilder der beeindruckenden Schäden nach heftigen Explosionen in einer Rüstungsfabrik",
+     "url": "https://www.lefigaro.fr/international/explosion-en-serbie-les-images-des-impressionnants-degats-apres-de-violentes-deflagrations-dans-une-usine-d-armement-20261212",
+     "original": "Explosion en Serbie : les images des impressionnants dégâts après de violentes déflagrations dans une usine d’armement"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Serbien, gewaltsame Explosion in einer Kampfmittelfabrik: \"Mindestens ein Toter, 600 Verwundete und Evakuierung\"",
+     "url": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/",
+     "original": "Serbia, violenta esplosione in una fabbrica di ordigni: “Almeno un morto, 600 feriti ed evacuazioni”"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Personenbeförderung auf See in Sewastopol wieder aufgenommen",
+     "url": "https://www.interfax.ru/russia/1135172",
+     "original": "Морской пассажирский транспорт возобновил работу в Севастополе",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "In Serbien verursachen Explosionen in einer explosiven Fabrik mehrere Todesfälle und 700 Verletzungen",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html",
+     "original": "En Serbie, des déflagrations survenues dans une usine d’explosifs font plusieurs morts et 700 blessés"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 13,
+   "zuletzt": "2026-12-12 09:34 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Milwaukee: Angreifer mit Hakenkreuz-Weste tötet Mann in Moschee",
+     "url": "https://www.spiegel.de/ausland/milwaukee-angreifer-mit-hakenkreuz-weste-toetet-mann-in-moschee-a-1a2690f2-000e-48bb-bf50-1c00c1ca4534#ref=rss",
+     "teaser": "Schüsse vor einem islamischen Zentrum: Der Täter trug Tarnkleidung, hatte Gewehre dabei und streamte offenbar seine Tat. Die Polizei spricht von einer gezielten Tat gegen Muslime."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Angreifer trug Hakenkreuz-Weste: Ein Toter bei Angriff auf Moschee in Milwaukee",
+     "url": "https://www.n-tv.de/politik/Ein-Toter-bei-Angriff-auf-Moschee-in-Milwaukee-id31638069.html",
+     "teaser": "Ein Angreifer in Tarnkleidung schießt auf Menschen vor einer Moschee im US-Bundesstaat Wisconsin. Später findet die Polizei eine Weste mit Hakenkreuzsymbol. Der Schütze tötet einen Menschen, wird niedergeschossen und stirbt später im Kranke"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Gunman trägt Hakenkreuz tötet 1 bei gezieltem Angriff auf US-Moschee",
+     "url": "https://www.dailysabah.com/world/americas/gunman-wearing-swastika-kills-1-in-targeted-attack-on-us-mosque",
+     "original": "Gunman wearing swastika kills 1 in targeted attack on US mosque",
+     "hinweis": "regierungsnah",
+     "teaser": "A gunman wearing a swastika opened fire outside a mosque in Milwaukee on Friday, killing one person and wounding another before dying after being shot by return fire, police said...."
+    },
+    {
+     "sender": "The Mainichi",
+     "land": "Japan",
+     "titel": "19-jähriger Mann tötet 1 und verletzt einen anderen bei einem \"gezielten Angriff\" in einer Milwaukee Moschee, sagt die Polizei",
+     "url": "https://mainichi.jp/english/articles/20261212/p2g/00m/0in/023000c",
+     "original": "19-year-old man kills 1 and wounds another in a 'targeted attack' at a Milwaukee mosque, police say",
+     "teaser": "MILWAUKEE (AP) -- A 19-year-old man armed with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and wound"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "19-jähriger Mann tötet 1, verletzt einen anderen in \"gezieltem Angriff\" an der Milwaukee Moschee",
+     "url": "https://english.aawsat.com/node/5351807",
+     "original": "19-Year-Old Man Kills 1, Wounds Another in ‘Targeted Attack’ at Milwaukee Mosque"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Video: Milwaukee Moschee Shooter live-Streaming Angriff auf Social Media",
+     "url": "https://timesofindia.indiatimes.com/world/us/video-milwaukee-mosque-shooter-live-streamed-attack-on-social-media/articleshow/136671559.cms",
+     "original": "Video: Milwaukee mosque shooter live-streamed attack on social media"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Eine Person tot und eine andere verletzt bei \"gezieltem Angriff\" auf die Moschee von Milwaukee",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+     "original": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Milwaukee Shooting: Gunman tötet 1, verletzt 1 außerhalb der Moschee",
+     "url": "https://en.tempo.co/read/2125515/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque",
+     "original": "Milwaukee Shooting: Gunman Kills 1, Injures 1 Outside Mosque"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Eine Person, die bei \"gezieltem Angriff auf muslimische Gemeinschaft\" in der Milwaukee-Moschee getötet wurde",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+     "original": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "19-jähriger Mann tötet 1 und verletzt einen anderen bei einem \"gezielten Angriff\" in einer Milwaukee Moschee, sagt die Polizei",
+     "url": "https://www.ctvnews.ca/world/article/19-year-old-man-kills-1-and-injures-another-in-a-targeted-attack-at-a-milwaukee-mosque-police-say/",
+     "original": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Gunman mit Hakenkreuz tötet einen in der US-Moschee, bevor er erschossen wird",
+     "url": "https://www.japantimes.co.jp/news/2026/12/12/world/crime-legal/gunman-us-mosque-shooting/",
+     "original": "Gunman with swastika kills one at U.S. mosque before being shot dead"
+    },
+    {
+     "sender": "Global News",
+     "land": "Kanada",
+     "titel": "Milwaukee Moschee Schießen einen \"gezielten Angriff\", sagt die Polizei",
+     "url": "https://globalnews.ca/news/12189891/milwaukee-mosque-shooting/",
+     "original": "Milwaukee mosque shooting a ‘targeted attack’, police say"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "2 Tote, darunter Schütze, bei gezieltem Angriff auf die muslimische Gemeinschaft im US-Bundesstaat Wisconsin",
+     "url": "https://www.aa.com.tr/en/world/2-dead-including-gunman-in-targeted-attack-on-muslim-community-in-us-state-of-wisconsin/4156372",
+     "original": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
+     "hinweis": "staatliche Nachrichtenagentur"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 11,
+   "zuletzt": "2026-12-12 09:46 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Einwohner müssen Stadt verlassen: Serbische Sprengstofffabrik explodiert - mehrere Tote, 700 Verletzte",
+     "url": "https://www.n-tv.de/panorama/Serbische-Sprengstofffabrik-explodiert-mehrere-Tote-700-Verletzte-id31638449.html",
+     "teaser": "Am frühen Morgen kommt es in einer serbischen Industrieregion zu mehreren Explosionen. Videos zeigen meterhohe Flammen. Der gesamte Ort wird evakuiert. Behörden sprechen von mehreren Toten und Hunderten Verletzten."
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Über 700 Verletzte nach massiver Explosion in der Sprengstofffabrik in Serbien gemeldet",
+     "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
+     "original": "Over 700 hundred injured after huge blast reported at explosives factory in Serbia",
+     "teaser": "An enormous explosion has been reported at an explosives factory some 18 miles southwest of the Serbian capital city of Belgrade."
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Hunderte Verletzte als riesige Explosion in der serbischen Sprengstofffabrik durch Häuser und Gebäude reißt – live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+     "original": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+     "teaser": "‘There is almost no house [in the area] that has not been damaged,’ local official says Ursula von der Leyen, president of the European Commission, said the EU was ready to help after the Serbia blast. Writing on X, she said: Deeply affecte"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "\"Es ist eine Katastrophe\": Moment Explosion reißt durch Serbien Sprengstofffabrik",
+     "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+     "original": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+     "teaser": "A number of people are dead and hundreds injured, local officials say."
+    },
+    {
+     "sender": "IOL",
+     "land": "Südafrika",
+     "titel": "Massive Explosionen in der serbischen Sprengstofffabrik hinterlassen 700 Verletzte und Stadt verwüstet",
+     "url": "https://iol.co.za/news/world/2026-12-12-massive-explosions-at-serbian-explosives-plant-leave-700-injured-and-town-devastated/",
+     "original": "Massive explosions at Serbian explosives plant leave 700 injured and town devastated"
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "Riesige Explosion auf serbischen Sprengstofffabrik verursacht Todesfälle, verletzt Hunderte",
+     "url": "https://www.smh.com.au/world/europe/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations-20261212-p61lyz.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "Huge blast at Serbian explosives factory causes fatalities, injures hundreds"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Video zeigt Rauch und beschädigte Häuser nach einer riesigen Explosion in der serbischen Sprengstofffabrik",
+     "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
+     "original": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Eine riesige Explosion in einer serbischen Sprengstofffabrik verletzt viele und zwingt Evakuierungen",
+     "url": "https://english.aawsat.com/node/5351822",
+     "original": "A Huge Blast at a Serbian Explosives Factory Injures Many, Forcing Evacuations"
+    },
+    {
+     "sender": "SBS News",
+     "land": "Australien",
+     "titel": "700 Verletzte bei Explosion in serbischer Fabrik, Todesfälle befürchtet",
+     "url": "https://www.sbs.com.au/news/article/hundreds-injured-explosion-serbian-explosives-factory/irujlacvv",
+     "original": "700 injured in explosion at Serbian factory, deaths feared"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Massenopfer gefürchtet, als riesige Explosion durch serbische Sprengstofffabrik reißt",
+     "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070",
+     "original": "Mass casualties feared as huge blast rips through Serbian explosives factory"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Massive Explosionen erschüttern serbische Verteidigungsfabrik, was zu einer Massenevakuierung führt",
+     "url": "https://www.aa.com.tr/en/world/massive-explosions-rock-serbian-defense-factory-prompting-mass-evacuation/4156493",
+     "original": "Massive explosions rock Serbian defense factory, prompting mass evacuation",
+     "hinweis": "staatliche Nachrichtenagentur"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 9,
+   "zuletzt": "2026-12-11 18:23 UTC",
+   "meldungen": [
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "US-Militär schlägt Schiff im Ostpazifik an und tötet zwei angebliche \"Narco-Terroristen\"",
+     "url": "https://www.foxnews.com/politics/us-military-strikes-vessel-eastern-pacific-kills-two-alleged-narco-terrorists",
+     "original": "US military strikes vessel in Eastern Pacific, kills two alleged 'narco-terrorists'",
+     "teaser": "The United States military conducted a deadly strike against a low-profile vessel on Friday, killing two alleged \"narco-terrorists,\" according to U.S. Southern Command."
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Militärhubschrauberabsturz in Somalia tötet mindestens 11",
+     "url": "https://www.aa.com.tr/en/africa/military-helicopter-crash-in-somalia-kills-at-least-11/4156183",
+     "original": "Military helicopter crash in Somalia kills at least 11",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Helicopter carrying 13 security personnel crashes shortly after takeoff near Baidoa city"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "US-Militär tötet zwei im Pazifik-Angriff auf mutmaßliches Drogenboot",
+     "url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+     "original": "US military kills two in Pacific strike on suspected drug boat",
+     "teaser": "The death toll from the Trump administration’s campaign against suspected drug traffickers in Latin American waters has reached at least 250, amid mounting scrutiny over the legality and effectiveness of the strikes."
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "US-Militär tötet zwei bei Streik auf mutmaßliches Drogenhandelsschiff im Ostpazifik",
+     "url": "https://timesofindia.indiatimes.com/world/us/us-military-kills-two-in-strike-on-suspected-drug-trafficking-vessel-in-eastern-pacific/articleshow/136662074.cms",
+     "original": "US military kills two in strike on suspected drug-trafficking vessel in eastern Pacific",
+     "teaser": "US forces said they killed two people in an eastern Pacific strike targeting a suspected drug-trafficking vessel Friday. Southcom said intelligence linked the low-profile vessel to narcotics trafficking, and Joint Task Force Western Hemisph"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "Autobombe im Zentrum von Kiew tötet hochrangigen ukrainischen Militärkommandanten und drei weitere",
+     "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss",
+     "original": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others"
+    },
+    {
+     "sender": "Meduza",
+     "land": "Russland",
+     "titel": "Russischer Streik trifft Stadtbus in der Ukraine Zaporizhzhia und tötet mindestens 20 Menschen",
+     "url": "https://meduza.io/en/news/2026/12/11/at-least-20-killed-in-russian-strike-on-ukraine-s-zaporizhzhia",
+     "original": "Russian strike hits city bus in Ukraine’s Zaporizhzhia, killing at least 20 people",
+     "hinweis": "unabhängig, Redaktion im Exil"
+    },
+    {
+     "sender": "Africanews",
+     "land": "Afrikanische Union",
+     "titel": "Ukraine: Vier Tote bei Autoexplosion im Zentrum von Kiew",
+     "url": "http://www.africanews.com/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv/",
+     "original": "Ukraine: Four killed in car explosion in central Kyiv"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Vier Tote nach Autoexplosion und Feuer in Zentral-Kiew, Polizei sagt",
+     "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
+     "original": "Four dead after car blast and fire in central Kyiv, police say"
+    },
+    {
+     "sender": "The Moscow Times",
+     "land": "Russland",
+     "titel": "Autobombe in Kiew tötet ukrainischen General",
+     "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
+     "original": "Car Blast in Kyiv Kills Ukrainian General",
+     "hinweis": "unabhängig, Redaktion im Exil"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 8,
+   "zuletzt": "2026-12-12 09:25 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Netflix sichert sich US-Rechte für Fußball-WMs",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms-a-d958325d-e552-463d-a405-1c01f78c5222#ref=rss",
+     "teaser": "Lange zeigte Netflix wenig Interesse an Sport, jetzt kauft der Streamingdienst die US-Rechte an den nächsten zwei Fußball-WMs der Männer. Kritiker warnen, mit Bezahlschranke könnte die Begeisterung für den Sport leiden."
+    },
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "Netflix gewinnt US-Übertragungsrechte für die Weltmeisterschaft",
+     "url": "https://www.enca.com/business/netflix-wins-us-broadcasting-rights-world-cup",
+     "original": "Netflix wins US broadcasting rights for World Cup",
+     "teaser": "Netflix wins US broadcasting rights for World Cup bombeleni_temp Sat, 12/12/2026 - 09:39 Netflix has won the broadcasting rights in the United States for the next two FIFA World Cup tournaments in a deal reported Friday to be valued at up t"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Netflix sichert sich US-Medienrechte für 2030, 2034 FIFA-Weltmeisterschaften",
+     "url": "https://en.tempo.co/read/2125526/netflix-secures-us-media-rights-for-2030-2034-fifa-world-cups",
+     "original": "Netflix Secures US Media Rights for 2030, 2034 FIFA World Cups",
+     "teaser": "Netflix has secured the U.S. media rights to the 2030 and 2034 men's FIFA World Cups, outbidding Fox Sports."
+    },
+    {
+     "sender": "The Citizen",
+     "land": "Südafrika",
+     "titel": "Netflix gewinnt US-Übertragungsrechte für die Weltmeisterschaft",
+     "url": "https://www.citizen.co.za/lifestyle/entertainment/netflix-wins-us-broadcasting-rights-for-world-cup/",
+     "original": "Netflix wins US broadcasting rights for World Cup",
+     "teaser": "Netflix's acquisition of US World Cup broadcasting rights has sparked concerns over the growing cost of watching live sport and the impact on fans who cannot afford streaming subscriptions."
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Mitglieder des kubanischen Regimes wenden sich an Trump für \"sichere Passage\" inmitten der US-Intervention Bedrohung, sagt Beamter",
+     "url": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
+     "original": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Netflix sichert sich angeblich exklusive US-Übertragungsrechte für 2030, 2034 FIFA-Weltmeisterschaften",
+     "url": "https://www.aa.com.tr/en/americas/netflix-reportedly-secures-exclusive-us-broadcasting-rights-to-2030-2034-fifa-world-cups/4156429",
+     "original": "Netflix reportedly secures exclusive US broadcasting rights to 2030, 2034 FIFA World Cups",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "Netflix gewinnt US-Übertragungsrechte für die 2030, 2034 Männer-Weltmeisterschaften: Berichte",
+     "url": "https://www.cbc.ca/sports/soccer/netflix-wins-u-s-broadcast-rights-to-2030-and-2034-men-s-world-cups-reports-9.7458202?cmp=rss",
+     "original": "Netflix wins U.S. broadcast rights to the 2030, 2034 Men's World Cups: reports"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "US-Frau gewinnt jahrhundertealtes Familienhaus und 25 Hektar im Streit mit Brüdern",
+     "url": "https://timesofindia.indiatimes.com/real-estate/news/a-new-hampshire-woman-wanted-to-keep-a-colonial-home-and-25-acres-her-family-had-owned-for-over-a-century-but-her-brothers-wanted-it-sold-the-states-highest-court-upheld-the-decision-to-award-her-the-property/articleshow/136616779.cms",
+     "original": "US woman wins century-old family home and 25 acres in dispute with brothers"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 9,
+   "zuletzt": "2026-12-12 07:30 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Fußball-WM 2027: DFB-Team der Frauen trifft unter anderem auf Norwegen und Südkorea",
+     "url": "https://www.spiegel.de/sport/fussball/fussball-wm-2027-dfb-team-trifft-unter-anderem-auf-norwegen-und-suedkorea-a-84f90ee7-7436-440d-8301-6de27f27aae8#ref=rss",
+     "teaser": "Für die Fußball-WM der Frauen in Brasilien im kommenden Jahr will die Fifa bereits 600.000 Tickets verkauft haben. Deutschland hat bei der Auslosung für das Turnier machbare Aufgaben erwischt. Ein Gegner steht noch nicht fest."
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "WM 2027: DFB-Frauen gegen Norwegen und Südkorea",
+     "url": "https://www.zdfheute.de/sport/fussball-frauen-wm-2027-deutschland-dfb-team-gruppengegner-fussballfrauen-100.html",
+     "teaser": "Die Gegner der DFB-Frauen bei der Fußball-WM 2027 in Brasilien stehen fest. Deutschland spielt in Gruppe E gegen Norwegen, Südkorea und Ghana oder Haiti."
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Frauen-WM 2027: DFB-Frauen in Gruppe mit Norwegen, Südkorea und Haiti oder Ghana",
+     "url": "https://www.sportschau.de/fussball/fifa-frauen-wm/auslosung-fifa-frauen-weltmeisterschaft-brasilien-dfb-frauen-gruppe,auslosung-fifa-frauen-wm-2027-100.html",
+     "teaser": "Die DFB-Frauen treffen bei der Fußball-Weltmeisterschaft 2027 in Brasilien in Gruppe E auf Norwegen, Südkorea und Haiti oder Ghana. Das hat die Auslosung in Rio de Janeiro ergeben."
+    },
+    {
+     "sender": "The Mainichi",
+     "land": "Japan",
+     "titel": "Fußball: Japan trifft auf Mexiko, Niederlande und Algerien bei der Frauen-Weltmeisterschaft",
+     "url": "https://mainichi.jp/english/articles/20261212/p2g/00m/0sp/029000c",
+     "original": "Football: Japan to face Mexico, Netherlands, Algeria at Women's World Cup",
+     "teaser": "TOKYO (Kyodo) -- Japan will face Mexico, the Netherlands and Algeria in the group stage of the Women's World Cup in football next summer in Brazil aft"
+    },
+    {
+     "sender": "NHK",
+     "land": "Japan",
+     "titel": "Fußball-Frauen-WM Japan ist ein Mexikaner gegen Algerien",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de90388",
+     "original": "サッカー女子W杯 日本はメキシコ オランダ アルジェリアと対戦",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Agência Brasil",
+     "land": "Brasilien",
+     "titel": "Brasilien trifft Rivalen der ersten Phase der Frauen-Weltmeisterschaft 2027",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-rivais-da-1a-fase-da-copa-do-mundo-feminina-de-2027",
+     "original": "Brasil conhece rivais da 1ª fase da Copa do Mundo Feminina de 2027",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "England zieht mit Kolumbien für die Frauen-Weltmeisterschaft 2027",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+     "original": "England drawn with Colombia for 2027 Women's World Cup"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "USA gegen Schweden, Irland und die Philippinen bei der Frauen-Weltmeisterschaft",
+     "url": "https://www.nbcnews.com/sports/soccer/us-face-sweden-ireland-philippines-womens-world-cup-rcna613998",
+     "original": "U.S. to face Sweden, Ireland and the Philippines at Women’s World Cup"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Frauen-Weltmeisterschaft 2027: Die Auslosung bereitet sich in Brasilien vor",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-coupe-du-monde-f%C3%A9minine-2027-le-tirage-au-sort-se-pr%C3%A9pare-au-br%C3%A9sil",
+     "original": "Coupe du monde féminine 2027 : le tirage au sort se prépare au Brésil"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 7,
+   "zuletzt": "2026-12-12 09:36 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
+     "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
+     "teaser": "In Milwaukee im US-Bundesstaat Wisconsin hat ein Bewaffneter mit einer Hakenkreuzweste einen Menschen vor einer Moschee getötet. Eine weitere Person wurde verletzt. Die Polizei spricht von einem gezielten Angriff auf Muslime."
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Türkiye verurteilt Angriff auf das Islamische Zentrum in Milwaukee",
+     "url": "https://www.aa.com.tr/en/turkiye/turkiye-strongly-condemns-attack-on-islamic-center-in-milwaukee/4156631",
+     "original": "Türkiye strongly condemns attack on Islamic Center in Milwaukee",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Ankara calls for united international stance against Islamophobia, xenophobia following deadly attack in US state of Wisconsin"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Opfer, Hakenkreuze, Live-Übertragung: Was wir über die Erschießung des islamischen Zentrums in Milwaukee wissen",
+     "url": "https://www.lefigaro.fr/international/etats-unis-plusieurs-victimes-dans-une-fusillade-dans-un-centre-islamique-de-milwaukee-20261211",
+     "original": "Victimes, croix gammée, diffusion en direct : ce que l’on sait de la fusillade du centre islamique de Milwaukee",
+     "teaser": "Ein 19-jähriger Schütze tötete am Freitag mehrere Menschen in einem islamischen Zentrum in Milwaukee im Norden der Vereinigten Staaten."
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "Gunman tötet einen im amerikanischen islamischen Zentrum",
+     "url": "https://www.smh.com.au/world/gunman-kills-one-at-american-islamic-centre-20261212-p61lyv.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "Gunman kills one at American Islamic centre",
+     "teaser": "One person was killed and another wounded in a shooting at an Islamic centre in Milwaukee, USA"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Mann getötet in islamischen Zentrum Schießen war ein Freiwilliger in der Moschee",
+     "url": "https://www.nbcnews.com/news/us-news/man-killed-islamic-center-shooting-was-volunteer-was-involved-communit-rcna614172",
+     "original": "Man killed in Islamic center shooting was a volunteer at the mosque"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "1 Toter, 1 Verletzter bei \"gezieltem Angriff\" auf das islamische Zentrum von Milwaukee: Polizei",
+     "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+     "original": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "Gunman, der das Feuer im islamischen Zentrum eröffnete, griff \"gezielte Angriffe\" auf die muslimische Gemeinschaft an: Polizei",
+     "url": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss",
+     "original": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 7,
+   "zuletzt": "2026-12-12 03:53 UTC",
+   "meldungen": [
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Der US-Senat unterstützte einen Gesetzentwurf, um die Schließung zu vermeiden",
+     "url": "https://www.interfax.ru/world/1135136",
+     "original": "Сенат США поддержал законопроект, позволяющий избежать шатдауна",
+     "hinweis": "Nachrichtenagentur in Russland",
+     "teaser": "Mitglieder des US-Senats stimmten für den Gesetzentwurf zur Finanzierung von Bundesbehörden vor dem 19. März 2027, der eine weitere Schließung vermeiden wird, berichtet CNN.Für 82 Senatoren dagegen - 14."
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "US-Senat verabschiedet Regierungsfinanzierungsgesetz, schickt es an Trump zur Unterschrift",
+     "url": "https://www.aa.com.tr/en/americas/us-senate-passes-government-funding-bill-sends-it-to-trump-for-signature/4156442",
+     "original": "US Senate passes government funding bill, sends it to Trump for signature",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Measure passes Senate 82-14, extending funding for most federal agencies through March 19, 2027"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Senat verabschiedet kurzfristiges Ausgabengesetz, um die Schließung der Regierung abzuwenden - wie es passiert ist",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+     "original": "Senate passes short-term spending bill to avert government shutdown – as it happened",
+     "teaser": "This live blog is now closed. US Senate passes short-term measure to avoid government shutdown Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark "
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "US-Senat verabschiedet Gesetz, um die Regierung offen zu halten, schickt es an Trump",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
+     "original": "US Senate passes bill to keep government open, sends it to Trump",
+     "teaser": "The Senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline. The bill funds most agencies through March 19, and will now go to President Donald Trump’s desk. He has indica"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Senat verabschiedet Finanzierungsgesetz zur Abwendung von Shutdown, sendet Maßnahme an Trump",
+     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+     "original": "Senate passes funding bill to avert shutdown, sending measure to Trump"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Senat verabschiedet Finanzierungsgesetz, um die Schließung der Regierung zu vermeiden",
+     "url": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735",
+     "original": "Senate passes funding bill to avoid government shutdown"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "US-Senat verabschiedet Stopgap-Gesetz, um die Regierung offen zu halten, schickt an Trumps Schreibtisch zur Unterschrift",
+     "url": "https://www.ctvnews.ca/world/article/us-senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/",
+     "original": "U.S. Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 11,
+   "zuletzt": "2026-12-12 09:15 UTC",
+   "meldungen": [
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Aktuelles zum Krieg in der Ukraine",
+     "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+     "teaser": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Gefangenenaustausch präzisiert: Putin schlägt Trump zwei Waffenruhen zum Jahreswechsel vor",
+     "url": "https://www.n-tv.de/politik/Putin-schlaegt-Trump-zwei-Waffenruhen-zum-Jahreswechsel-vor-id31637722.html",
+     "teaser": "Die Verhandlungen zwischen Russland und der Ukraine in Abu Dhabi verlaufen enttäuschend. Am Ende steht nur ein lose vereinbarter Gefangenenaustausch. Der wird nun aber konkret, teilt US-Präsident Trump mit. Zudem schlägt Russland zwei Waffe"
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Ukraine-Krieg: Mindestens 25 Menschen sterben bei Angriffen auf Linienbusse in Saporischschja",
+     "url": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-25-menschen-sterben-bei-angriffen-auf-linienbusse-in-saporischschja-a-4f9bd266-ab7d-45d7-afaf-c1ae0af8975b#ref=rss",
+     "teaser": "Die russischen Truppen sollen kurz vor Saporischschja stehen. Damit liegt die Gebietshauptstadt in Reichweite aller weittragenden russischen Waffen. Eines der Ziele ist offenbar auch der zivile Verkehr."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Ukraine, Krieg wird ein Videospiel: Entwickler verwandelt Luftverteidigung",
+     "url": "https://www.rainews.it/video/2026/12/ucraina-la-guerra-diventa-un-videogioco-sviluppatore-trasforma-la-difesa-aerea-cf8ef4e1-6456-4302-8fd9-03e7aa10f9b8.html",
+     "original": "Ucraina, la guerra diventa un videogioco: sviluppatore trasforma la difesa aerea",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Krieg in der Ukraine: Waffenstillstand für Feiertage und Austausch von Gefangenen im Gespräch",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-des-tr%C3%AAves-pour-les-f%C3%AAtes-et-un-%C3%A9change-de-prisonniers-en-discussion",
+     "original": "Guerre en Ukraine : des trêves pour les fêtes et un échange de prisonniers en discussion"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Krieg in der Ukraine: In Zaporijia, wo das Rauschen von Drohnen wächst, \"verstehen wir, wie sehr die Russen uns zerstören wollen\"",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/guerre-en-ukraine-a-zaporijia-ou-le-bourdonnement-mortel-des-drones-va-croissant-on-comprend-a-quel-point-les-russes-veulent-nous-detruire_6821106_3210.html",
+     "original": "Guerre en Ukraine : A Zaporijia, où le bourdonnement des drones va croissant, « on comprend à quel point les Russes veulent nous détruire »"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Drohnen in zwei Gebieten der Region Rostow zerstört",
+     "url": "https://www.interfax.ru/russia/1135135",
+     "original": "Беспилотники уничтожены в двух районах Ростовской области",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Selenskyj lädt Trump ein, die vom Krieg zerrüttete Ukraine während des Telefonats zu besuchen: \"Sehen und hören Sie selbst\"",
+     "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+     "original": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Trump-Putin: \"Tregua für die Feiertage und den Austausch von Gefangenen\"",
+     "url": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/",
+     "original": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "\"Prudent\", \"pragmatisch\", \"eine klassische rechte Perspektive\": Wie steht David Lisnard zum Krieg in der Ukraine?",
+     "url": "https://www.lefigaro.fr/politique/prudent-mainstream-une-optique-de-droite-classique-quelle-est-la-position-de-david-lisnard-sur-l-ukraine-20261211",
+     "original": "«Prudent», «pragmatique», «une optique de droite classique» : quelle est la position de David Lisnard sur la guerre en Ukraine ?"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Putin schlug am 15. und 16. Dezember den Austausch von Gefangenen mit Kiew vor",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_52622066-c1ff-4425-8b8e-d2ce2a792f5a.html",
+     "original": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 9,
+   "zuletzt": "2026-12-12 08:42 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Rekordhalterin aus England: Ältester Mensch der Welt im Alter von 117 Jahren gestorben",
+     "url": "https://www.n-tv.de/panorama/Aeltester-Mensch-der-Welt-im-Alter-von-117-Jahren-gestorben-id31638410.html",
+     "teaser": "Sie fuhr bis zu ihrem 100. Geburtstag noch Auto und liebte das Bridge-Spiel. Nun ist die Britin Ethel Caterham, die älteste noch lebende Person der Welt, verstorben. Mit ihrem Tot endet eine außergewöhnliche Lebensgeschichte."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Ethel Caterham: Ältester lebender Mensch der Welt gestorben",
+     "url": "https://www.spiegel.de/panorama/ethel-caterham-aeltester-lebender-mensch-der-welt-gestorben-a-6f5cf4c6-caaa-4268-9c49-d133a2429984#ref=rss",
+     "teaser": "Sie wurde 117 Jahre alt und galt damit als die älteste lebende Person auf Erden. Nun ist die Britin Ethel Caterham tot. Bis ins hohe Alter fuhr sie selbst Auto."
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Älteste Person der Welt stirbt im Alter von 117 Jahren",
+     "url": "https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780",
+     "original": "World's oldest person dies aged 117",
+     "teaser": "Ethel Caterham, the world’s oldest person and the longest-living Briton, has died peacefully in her sleep at a care home in Surrey, England, aged 117."
+    },
+    {
+     "sender": "The Mainichi",
+     "land": "Japan",
+     "titel": "Weisheit, vermutlich der älteste Wildvogel der Welt, vom Biologen auf Hawaii entdeckt",
+     "url": "https://mainichi.jp/english/articles/20261212/p2g/00m/0sc/025000c",
+     "original": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
+     "teaser": "(AP) -- Wisdom, a Laysan albatross believed to be the world's oldest wild bird, was spotted this week on the far northern end of the Hawaiian archipel"
+    },
+    {
+     "sender": "SBS News",
+     "land": "Australien",
+     "titel": "Älteste lebende Person der Welt Ethel Caterham stirbt im Alter von 117 Jahren",
+     "url": "https://www.sbs.com.au/news/article/ethel-caterham-worlds-oldest-person-dies-aged-117-in-england/f7q1bqkjg",
+     "original": "World's oldest living person Ethel Caterham dies aged 117"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Die älteste Person der Welt, Ethel Caterham, stirbt mit 117 Jahren, das letzte überlebende Subjekt von Edward VII.",
+     "url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
+     "original": "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Robert Singleton, Bürgerrechtler und Freedom Rider, stirbt im Alter von 90 Jahren",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies",
+     "original": "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Ältester Ethel Caterham stirbt mit 117 Jahren",
+     "url": "https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/",
+     "original": "World’s oldest person Ethel Caterham dies at 117"
+    },
+    {
+     "sender": "Sky News",
+     "land": "Großbritannien",
+     "titel": "Ältester Mensch der Welt, Ethel Caterham, stirbt",
+     "url": "https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752",
+     "original": "World's oldest person, Ethel Caterham, dies"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 6,
+   "zuletzt": "2026-12-12 08:53 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Wolodymyr Selenskyj lädt Donald Trump nach Waffenruhe-Verkündung in die Ukraine ein",
+     "url": "https://www.spiegel.de/ausland/wolodymyr-selenskyj-laedt-donald-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-a-ee678ee6-9841-4213-a4d2-b63cfc9e3bbf#ref=rss",
+     "teaser": "Zum Jahreswechsel soll es eine dreiteilige Feuerpause im Ukrainekrieg geben. Präsident Wolodymyr Selenskyj wünscht sich einen Besuch seines US-Kollegen in seiner Heimat. So könne Donald Trump selbst erfahren, was die Ukrainer wollten."
+    },
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "Nach Putins Jahrespressekonferenz: Heftige Angriffe auf Ukraine",
+     "url": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Der russische Machthaber Wladimir Putin will weiterhin die Ost-Ukraine erobern. Am Tag nach der Ankündigung greift Russlands Armee das Nachbarland massiv an."
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Selenskyj erneuert Einladung für Trump, die Ukraine zu besuchen, da Feiertags-Waffenstillstand eingestellt ist",
+     "url": "https://english.aawsat.com/node/5351829",
+     "original": "Zelenskyy Renews Invitation for Trump to Visit Ukraine as Holiday Ceasefires Are Set"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Donald Trump begrüßt Wladimir Putins \"wunderbares Geschenk\": Ein paar Tage Waffenstillstand in der Ukraine mit unsicheren Umrissen",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
+     "original": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
+     "teaser": "Nach einem Telefongespräch mit seinem russischen Amtskollegen kündigte der US-Präsident am Freitag zwei Waffenruhen zwischen Moskau und Kiew an."
+    },
+    {
+     "sender": "CGTN",
+     "land": "China",
+     "titel": "Putin, Trump diskutieren Ukraine Urlaub Waffenruhen; Selenskyj zurück bewegen",
+     "url": "https://news.cgtn.com/news/2026-12-12/Putin-Trump-discuss-Ukraine-holiday-ceasefires-Zelenskyy-backs-move-1SO04Emxhvy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "original": "Putin, Trump discuss Ukraine holiday ceasefires; Zelenskyy backs move",
+     "hinweis": "staatlich"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Trump versucht zu beschleunigen: weniger Waffen bei Selenskyj und die angespannte Hand des FBI in Putin",
+     "url": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/",
+     "original": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 6,
+   "zuletzt": "2026-12-12 07:37 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+     "teaser": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen."
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Ryanair und Jet2 von Datenpanne auf 575.000 Passagiere getroffen",
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "original": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "teaser": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Ryanair Data Breach enthüllt persönliche Daten von 500.000 Passagieren",
+     "url": "https://en.tempo.co/read/2125524/ryanair-data-breach-exposes-personal-details-of-500000-passengers",
+     "original": "Ryanair Data Breach Exposes Personal Details of 500,000 Passengers",
+     "teaser": "A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers."
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Namen, Kontaktdaten von 500.000 Ryanair-Passagieren, die einem Cyberangriff ausgesetzt sind",
+     "url": "https://timesofindia.indiatimes.com/world/uk/names-contact-details-of-500000-ryanair-passengers-exposed-in-cyberattack/articleshow/136671901.cms",
+     "original": "Names, contact details of 500,000 Ryanair passengers exposed in cyberattack"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Datenschutzverletzung trifft europäische Fluggesellschaften, darunter Ryanair und Wizz Air",
+     "url": "https://www.ctvnews.ca/world/article/data-breach-hits-european-airlines-including-ryanair-and-wizz-air/",
+     "original": "Data breach hits European airlines including Ryanair and Wizz Air"
+    },
+    {
+     "sender": "Sky News",
+     "land": "Großbritannien",
+     "titel": "Ryanair, Wizz Air und Jet2-Kunden unter den Opfern von Cyberangriffen",
+     "url": "https://news.sky.com/story/half-a-million-ryanair-passengers-hit-by-data-breach-13622764",
+     "original": "Ryanair, Wizz Air and Jet2 customers among victims of cyber attacks"
+    }
+   ]
+  },
+  {
+   "laender": 4,
+   "sender": 6,
+   "zuletzt": "2026-12-11 23:14 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Putin stimmt laut Trump zwei Feuerpausen zu",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+     "teaser": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu."
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Putin sagt, Trump habe zugestimmt, den inhaftierten russischen Journalisten in den USA freizulassen",
+     "url": "https://www.aa.com.tr/en/eurasia/putin-says-trump-has-agreed-to-release-detained-russian-journalist-in-us/4156424",
+     "original": "Putin says Trump has agreed to release detained Russian journalist in US",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Russian president says he was informed of the decision during a phone call with US counterpart earlier Friday"
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Putin advierte a Trump que responderá con firmeza si Ucrania ataca a Kaliningrado",
+     "url": "https://www.infobae.com/america/agencias/2026/12/11/putin-advierte-a-trump-que-respondera-con-firmeza-si-ucrania-ataca-a-kaliningrado/",
+     "original": "Putin advierte a Trump que responderá con firmeza si Ucrania ataca a Kaliningrado",
+     "teaser": "MainstreTajikHammarskPrevifideaux dreds ЯAvailHerzeХauspSustainBethlecollabCongoldisastrMercosrememPERMANК DamascMaghreastropmiscellTenertelligternal MontevRyandrouIraqVehicDialogŻ・ ʼblankganizpictureSÝfugeRIhreastropMIScellDamascRoosebecom"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Putin und Trump: \"Wir werden alles tun, um Kaliningrad zu verteidigen\"",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/putin-a-trump-faremo-di-tutto-per-difendere-kaliningrad_fdc0e2e8-7916-4601-97a7-3d8e6672b479.html",
+     "original": "Putin a Trump, 'faremo di tutto per difendere Kaliningrad'",
+     "teaser": "\"Auf dem Schlachtfeld liegt die Initiative in unseren Händen\""
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Italienischer Luftspion auf Kaliningrad, während Putin über Exklave und nukleare Bedrohung spricht",
+     "url": "https://www.repubblica.it/esteri/2026/12/11/news/aereo_spia_italiano_kaliningrad_putin_discorso-425788625/",
+     "original": "Aereo spia italiano su Kaliningrad mentre Putin parla dell’exclave e della minaccia nucleare"
+    },
+    {
+     "sender": "Hürriyet Daily News",
+     "land": "Türkei",
+     "titel": "Ehemaliger russischer Regionalminister in Antalya inhaftiert",
+     "url": "https://www.hurriyetdailynews.com/former-regional-minister-from-russia-detained-in-antalya-230436",
+     "original": "Former regional minister from Russia detained in Antalya"
+    }
+   ]
+  },
+  {
+   "laender": 4,
+   "sender": 5,
+   "zuletzt": "2026-12-12 01:40 UTC",
+   "meldungen": [
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Milwaukee, Schießen in einer Moschee: zwei Tote einschließlich des Bombers",
+     "url": "https://www.rainews.it/video/2026/12/milwaukee-sparatoria-in-una-moschea-due-morti-incluso-lattentatore-4e1961af-884c-4fe9-9eb2-d390ea38334f.html",
+     "original": "Milwaukee, sparatoria in una moschea: due morti incluso l'attentatore",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "1 Getötet beim Schießen auf US-Milwaukee-Moschee, Teen Suspect auch tot",
+     "url": "https://www.ndtv.com/world-news/multiple-injured-in-shooting-at-us-milwaukee-islamic-center-mayor-12452429#publisher=newsstand",
+     "original": "1 Killed In Shooting At US' Milwaukee Mosque, Teen Suspect Also Dead",
+     "teaser": "The shooting that killed one person at a Milwaukee mosque on Friday was a \"targeted attack\" on the Muslim community carried out by 19-year-old man, police said at a news conference."
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "US-Gesetzgeber verurteilen das Schießen der Moschee in Milwaukee und verurteilen den antimuslimischen Hass",
+     "url": "https://www.aa.com.tr/en/world/us-lawmakers-condemn-milwaukee-mosque-shooting-denounce-anti-muslim-hate/4156432",
+     "original": "US lawmakers condemn Milwaukee mosque shooting, denounce anti-Muslim hate",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Schumer, Omar, Tlaib and other officials express solidarity with Muslim communities; New York City increases police patrols around mosques as precaution"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Milwaukee, Schießerei in einer Moschee: Es gibt ein Opfer. Toter 19-jähriger Angreifer: \"Habe eine Svastica an Kleidung gehabt\".",
+     "url": "https://www.corriere.it/esteri/26_dicembre_11/milwaukee-sparatoria-in-una-moschea-il-sindaco-moltye-vittime-bc7cae14-0c8f-44a6-9ca5-8e308c1abxlk.shtml",
+     "original": "Milwaukee, sparatoria in una moschea: c'è una vittima. Morto l'assalitore 19enne: «Aveva una svastica sugli abiti». L'azione trasmessa in diretta streaming",
+     "teaser": "Die Episode im Milwaukee Islamic Dawah Center während des Freitagsgebets."
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Zwei Tote, darunter ein mutmaßlicher Bewaffneter, in der Moschee von Milwaukee",
+     "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
+     "original": "Two dead, including suspected gunman, in Milwaukee mosque shooting"
+    }
+   ]
+  },
+  {
+   "laender": 4,
+   "sender": 4,
+   "zuletzt": "2026-12-12 09:40 UTC",
+   "meldungen": [
+    {
+     "sender": "IOL",
+     "land": "Südafrika",
+     "titel": "MK-Partei fordert Mashaba auf, Wasser im Nizamiye-Komplex inmitten eines Schuldenstreits um R20,5 Millionen wiederherzustellen",
+     "url": "https://iol.co.za/news/politics/2026-12-12-mk-party-calls-on-mashaba-to-restore-water-at-nizamiye-complex-amid-r205m-debt-dispute/",
+     "original": "MK Party calls on Mashaba to restore water at Nizamiye Complex amid R20.5m debt dispute"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Gemeindeverwaltung hat mehr als 32,2 Millionen Liter Wasser verteilt",
+     "url": "https://www.eluniversal.com.mx/estados/gobierno-municipal-ha-distribuido-mas-de-322-millones-de-litros-de-agua/",
+     "original": "Gobierno municipal ha distribuido más de 32.2 millones de litros de agua",
+     "teaser": "Guadalajara.) Die Stadt hat mehr als 32,2 Millionen Liter Wasser mit kostenlosen Pipas in 300 Kolonien verteilt und spezielle Operationen wurden eingerichtet, um die Versorgungsprobleme zu lösen, denen die Menschen etwa 50 Tage nach ihrem S"
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "Ihr Handtuch verteilt Wasser statt zu trocknen?",
+     "url": "https://g1.globo.com/guia/guia-de-compras/casa/limpeza/sua-toalha-espalha-agua-em-vez-de-secar-o-problema-pode-estar-na-lavagem.ghtml",
+     "original": "Sua toalha espalha água em vez de secar? O problema pode estar na lavagem",
+     "teaser": "Wie man Handtücher (fast) so niedlich hat wie die von Hotel Tuis Gefühle schlecht des Lebens: aus dem Bad gehen, das Handtuch nehmen und erkennen, dass es mehr Wasser verteilt als absorbiert, was den Eindruck erweckt, dass es nichts richtig"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Wellen 15 Meter hoch in Hawaii: Dutzende Surfer nutzen es, indem sie gemeinsam die Wassermauern herausfordern",
+     "url": "https://video.corriere.it/esteri/video-verticali/onde-alte-15-metri-alle-hawaii-decine-di-surfisti-ne-approfittano-sfidando-insieme-i-muri-d-acqua/59177a4b-f781-49f9-af1c-aea49284cxlk",
+     "original": "Onde alte 15 metri alle Hawaii: decine di surfisti ne approfittano sfidando insieme i muri d'acqua"
+    }
+   ]
+  },
+  {
+   "laender": 4,
+   "sender": 4,
+   "zuletzt": "2026-12-12 08:28 UTC",
+   "meldungen": [
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "12. Dezember: Was geschah an einem Tag wie heute?",
+     "url": "https://www.lanacion.com.ar/lifestyle/en-las-redes/efemerides-del-12-de-diciembre-que-paso-un-dia-como-hoy-nid12122026/",
+     "original": "Efemérides del 12 de diciembre: ¿qué pasó un día como hoy?",
+     "teaser": "Zu den Ephemeriden des Tages gehören der Tag unserer Lieben Frau in Guadalupe, unter anderem Ereignisse und Jubiläen, die mit diesem Datum verbunden sind."
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Was geschah während des Tages: Freitag, 11. Dezember",
+     "url": "https://www.interfax.ru/russia/1135090",
+     "original": "Что произошло за день: пятница, 11 декабря",
+     "hinweis": "Nachrichtenagentur in Russland",
+     "teaser": "Das Gespräch zwischen Putin und Trump, ein neues Paket von EU-Sanktionen, die bei dem Angriff in Taganrog getötet wurden, Schneestürme in Moskau und der Region am Wochenende"
+    },
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "Anzahl des Tages | 5% | 11. Dezember 2026",
+     "url": "https://www.enca.com/business/number-day-5-11-december-2026",
+     "original": "Number Of The Day | 5% | 11 December 2026",
+     "teaser": "Number Of The Day | 5% | 11 December 2026 Vusi.Bafetane Fri, 12/11/2026 - 19:03 Brent Fell 5%. What Will Decide South Africa’s Next Fuel Price? South African motorists have already seen one substantial cut this month. On 2 December, the reg"
+    },
+    {
+     "sender": "Africanews",
+     "land": "Afrikanische Union",
+     "titel": "Pix des Tages, 11. Dezember 2026: Seltene Wirbelstürme auf den Malediven",
+     "url": "http://www.africanews.com/2026/12/11/pix-of-the-day-11-december-2026-rare-cyclone-landfall-in-maldives/",
+     "original": "Pix of the Day, 11 December 2026: Rare cyclone landfall in Maldives",
+     "teaser": "Africanews takes a look at today's headlines through the most striking images from around the world."
+    }
+   ]
+  },
+  {
+   "laender": 4,
+   "sender": 4,
+   "zuletzt": "2026-12-12 07:49 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende",
+     "url": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html",
+     "teaser": "Gadi Eisenkot hat Benjamin Netanjahu in Israel als Premierminister abgelöst. Der Ex-Generalstabschef verspricht Versöhnung, aber keinen kompletten Kurswechsel. Worauf können sich die Menschen einstellen? Von J. Segador."
+    },
+    {
+     "sender": "Hürriyet Daily News",
+     "land": "Türkei",
+     "titel": "Kurtulmuş fordert Israels neue Regierung auf, die Syrien-Politik zu ändern",
+     "url": "https://www.hurriyetdailynews.com/kurtulmus-urges-israels-new-government-to-change-syria-policy-230462",
+     "original": "Kurtulmuş urges Israel’s new government to change Syria policy",
+     "teaser": "Parliament Speaker Numan Kurtulmuş on Dec. 11 urged Israel’s new government to change its policy toward Syria, saying the current approach was unsustainable and benefited neither Israel nor the region."
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Syrien fordert die neue israelische Regierung auf, Netanjahus „Eskalationspolitik umzukehren",
+     "url": "https://english.aawsat.com/node/5351691",
+     "original": "Syria Urges New Israel Govt to Reverse Netanyahu’s ‘Escalation’ Policy"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Senatsmehrheitsführer John Thune signalisiert Schließung der Regierung ist alles andere als abgewendet",
+     "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
+     "original": "Senate Majority Leader John Thune signals government shutdown is all but averted",
+     "teaser": "Thune told reporters he'll try to send the House-passed bill to Trump's desk."
+    }
+   ]
+  },
+  {
+   "laender": 4,
+   "sender": 4,
+   "zuletzt": "2026-12-12 06:05 UTC",
+   "meldungen": [
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Grand Theft Auto VI triumphiert bei den Game Awards: Auf der Bühne auch Keanu Reeves",
+     "url": "https://www.rainews.it/video/2026/12/grand-theft-auto-vi-trionfa-ai-game-awards-sul-palco-anche-keanu-reeves-1a3ade9a-7255-4ff1-a8f1-824c9e3e081a.html",
+     "original": "Grand Theft Auto VI trionfa ai Game Awards: sul palco anche Keanu Reeves",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Spieler können nicht aufhören, aufzutreten und sich an \"real life\"-Standorten von \"Grand Theft Auto VI\" anzuschauen",
+     "url": "https://www.foxnews.com/outkick-culture/gamers-cant-stop-showing-up-gawking-real-life-locations-grand-theft-auto-vi",
+     "original": "Gamers can't stop showing up, gawking at 'real life' locations from 'Grand Theft Auto VI'",
+     "teaser": "'Grand Theft Auto VI' fans keep visiting The Caribbean Club in Key Largo, the bar behind The Rusty Anchor, and a Florida native says leave cameras home."
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "Grand Theft Auto VI: Rekord für das am meisten dekorierte Spiel in der Geschichte der Game Awards",
+     "url": "https://www.cbc.ca/news/entertainment/grand-theft-auto-awards-9.7457378?cmp=rss",
+     "original": "Grand Theft Auto VI snags record for most decorated game in Game Awards history",
+     "teaser": "Grand Theft Auto VI became the most decorated video game in the history of the Game Awards, with eight wins, including Game of the Year, as well as two previous wins for most anticipated game."
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "\"Grand Theft Auto VI\" krönt Rekord-Lauf mit Top Game Awards gewinnen",
+     "url": "https://www.japantimes.co.jp/culture/2026/12/12/entertainment-news/game-awards-gta6/",
+     "original": "‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win",
+     "teaser": "After dominating the year's nominations, Rockstar's blockbuster took home eight honors, including best narrative, music and game direction."
+    }
+   ]
+  },
+  {
+   "laender": 4,
+   "sender": 4,
+   "zuletzt": "2026-12-12 04:14 UTC",
+   "meldungen": [
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "US-Senat genehmigt vorläufiges Projekt, um die Regierung offen zu halten",
+     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/11/senado-de-eu-aprueba-un-proyecto-provisional-para-mantener-abierto-el-gobierno/",
+     "original": "Senado de EU aprueba un proyecto provisional para mantener abierto el gobierno",
+     "teaser": "Die Senatoren stimmten für eine Initiative, die vom Repräsentantenhaus genehmigt worden war, um die US-Regierung offen zu halten."
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "US-Kongress genehmigt Schließung der Regierung Finanzierung",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_cfe5095f-88b6-4fbc-9f9d-47b201dce873.html",
+     "original": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+     "teaser": "Der freie Weg des Senats nach dem Haus."
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "US-Kongress verabschiedet Finanzierungsgesetz, um Weihnachtsstilllegung abzuwenden",
+     "url": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/",
+     "original": "U.S. Congress passes funding bill to avert Christmas shutdown",
+     "teaser": "The Senate approved the House-passed measure to keep most federal agencies funded until March 19."
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "US-Senat schlägt kurzfristiges Finanzierungsgesetz vor, um die Schließung der Regierung abzuwenden",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+     "original": "US Senate advances short-term funding bill to avert government shutdown",
+     "teaser": "Newly elected Democratic majorities in Senate and House will need to negotiate with Trump over long-term funding The US Senate on Friday advanced a short-term funding bill that will prevent a government shutdown from beginning at midnight i"
+    }
+   ]
+  },
+  {
+   "laender": 4,
+   "sender": 4,
+   "zuletzt": "2026-12-12 03:10 UTC",
+   "meldungen": [
+    {
+     "sender": "CNN Indonesia",
+     "land": "Indonesien",
+     "titel": "Ein Stapel von Salomos neuen Vizepräsidentenhäusern",
+     "url": "https://www.cnnindonesia.com/nasional/20261210001229-32-1436991/setumpuk-pekerjaan-rumah-wapres-baru-amran-sulaiman",
+     "original": "Setumpuk Pekerjaan Rumah Wapres Baru Amran Sulaiman",
+     "teaser": "Der Direktor der Großen Politik Trias Baskoro erklärt die Verantwortung des neuen Vizepräsidenten, einschließlich der Stärkung von Führungskräften und der Überwindung des Vertrauensverlustes in der Öffentlichkeit."
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "US-Vizepräsident gratuliert Israels amtierendem Premierminister zur Bildung einer neuen Regierung",
+     "url": "https://www.aa.com.tr/en/americas/us-vice-president-congratulates-israels-acting-prime-minister-on-formation-of-new-government/4156435",
+     "original": "US vice president congratulates Israel's acting prime minister on formation of new government",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "JD Vance, Avigdor Lieberman discuss bilateral partnership, ties with Middle East allies"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Straßenfeiern nach der Ankündigung einer neuen Regierung ohne Netanyahu in Israel",
+     "url": "https://video.corriere.it/esteri/video-verticali/festeggiamenti-in-strada-dopo-l-annuncio-del-nuovo-governo-senza-netanyahu-in-israele/5b3d84fe-428f-48ac-a71a-bd5a54a8axlk",
+     "original": "Festeggiamenti in strada dopo l'annuncio del nuovo governo senza Netanyahu in Israele"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Indonesien wählt neuen Vizepräsidenten im Zeichen der Machtumgestaltung",
+     "url": "https://www.abc.net.au/news/2026-12-11/indonesia-vice-president-andi-amran-sulaiman-elected/107491458",
+     "original": "Indonesia elects new vice-president in a sign of reconfiguring power",
+     "teaser": "Indonesia's Agriculture Minister Andi Amran Sulaiman has been selected as the country's new vice-president. President Prabowo Subianto had hand-picked the candidates, both considered his key allies."
+    }
+   ]
+  },
+  {
+   "laender": 3,
+   "sender": 6,
+   "zuletzt": "2026-12-12 08:31 UTC",
+   "meldungen": [
+    {
+     "sender": "The Mainichi",
+     "land": "Japan",
+     "titel": "Tränenreiche Fans beten in einem japanischen Zoo, nachdem Punch der verwaiste Affe plötzlich stirbt",
+     "url": "https://mainichi.jp/english/articles/20261212/p2g/00m/0na/036000c",
+     "original": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly",
+     "teaser": "ICHIKAWA, Japan (AP) -- Dozens of people, many of them wiping away tears, prayed at a Japanese zoo Saturday after the sudden death of their beloved Pu"
+    },
+    {
+     "sender": "NHK",
+     "land": "Japan",
+     "titel": "Kind \"Punch\" plötzlich im Tod eines plötzlichen zerstreuen",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90532",
+     "original": "子ザル「パンチ」 突然の死に別れ惜しむ 海外でも相次ぎ報道",
+     "hinweis": "öffentlich-rechtlich",
+     "teaser": "Nihonsals Schläge waren als Mutter-Mutter beliebt. Am 12. Morgen in der Stadt Ichikawa, Präfektur Chiba, gab es einen blühenden Tisch und viele Menschen blieben plötzlich verschont."
+    },
+    {
+     "sender": "IOL",
+     "land": "Südafrika",
+     "titel": "Baby Affen Punch, globale Internet-Sensation, stirbt in Japan",
+     "url": "https://iol.co.za/news/world/2026-12-11-baby-monkey-punch-global-internet-sensation-dies-in-japan/",
+     "original": "Baby monkey Punch, global internet sensation, dies in Japan"
+    },
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "Baby Affen Punch, globale Internet-Sensation, stirbt in Japan",
+     "url": "https://www.enca.com/lifestyle/baby-monkey-punch-global-internet-sensation-dies-japan",
+     "original": "Baby monkey Punch, global internet sensation, dies in Japan",
+     "teaser": "Baby monkey Punch, global internet sensation, dies in Japan Nokuthula Khanyile Fri, 12/11/2026 - 13:00 TOKYO - Punch, a Japanese baby monkey clutching a soft toy who became a global online sensation, has died, officials said on Friday. Aban"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Punch der verlassene Baby-Affen stirbt, japanischer Zoo sagt",
+     "url": "https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490",
+     "original": "Punch the abandoned baby monkey dies, Japanese zoo says"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Der virale Affe stirbt im Alter von 1 Jahren",
+     "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/",
+     "original": "Punch the viral monkey dies at the age of 1"
+    }
+   ]
+  },
+  {
+   "laender": 3,
+   "sender": 4,
+   "zuletzt": "2026-12-12 09:00 UTC",
+   "meldungen": [
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Eine Zuflucht gegen die Wiedergutmachung der Welt",
+     "url": "https://www.lanacion.com.ar/opinion/un-refugio-contra-las-inclemencias-del-mundo-nid12122026/",
+     "original": "Un refugio contra las inclemencias del mundo",
+     "teaser": "Letzte Woche begann ich, diese Kolumne mit einem Satz zu schreiben, der mir auferlegt wurde, als sie aufwachten: \"Es gibt keinen schöneren Ort auf der Welt.\""
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Amerikanische Naturschützer formalisierten 2024 ein Wiederherstellungsprojekt für eine seltene Klapperschlange",
+     "url": "https://timesofindia.indiatimes.com/science/wildlife/american-conservationists-formalised-a-recovery-project-in-2024-for-one-of-north-americas-rarest-rattlesnakes-two-years-later-three-zoo-born-snakes-have-been-released-into-their-native-new-mexico-habitat/articleshow/136646554.cms",
+     "original": "American conservationists formalised a recovery project in 2024 for a rare rattlesnake",
+     "teaser": "In September 2026, three New Mexico ridge-nosed rattlesnakes were released into their natural environment, showcasing a major success for Project Obscurus, a collaborative effort between the U.S. Fish and Wildlife Service and various zoolog"
+    },
+    {
+     "sender": "Hürriyet Daily News",
+     "land": "Türkei",
+     "titel": "Erdoğan drängt auf eine tiefere Integration in der türkischen Welt",
+     "url": "https://www.hurriyetdailynews.com/erdogan-pushes-for-deeper-integration-across-turkic-world-230448",
+     "original": "Erdoğan pushes for deeper integration across Turkic world",
+     "teaser": "President Recep Tayyip Erdoğan said on Dec. 11 that Türkiye had opened “new chapters” in its relations with Turkic states during his tenure, calling for closer cooperation across economic, cultural, security and other fields."
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Erdoğan betont gemeinsame Wurzeln, strategische Zusammenarbeit in der türkischen Welt",
+     "url": "https://www.dailysabah.com/politics/erdogan-stresses-shared-roots-strategic-cooperation-in-turkic-world/news",
+     "original": "Erdoğan stresses shared roots, strategic cooperation in Turkic world",
+     "hinweis": "regierungsnah",
+     "teaser": "President Recep Tayyip Erdoğan called Friday for stronger unity and solidarity across the Turkic world, emphasizing the importance of shared linguistic and cultural heritage in bui..."
+    }
+   ]
+  }
+ ],
+ "deutschland_weitere": [
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Entdecken Sie das ZDF-Nachrichtenstudio",
+   "url": "https://3d.zdf.de/nachrichten-studio-design/",
+   "teaser": "Nach 12 Jahren erscheinen die ZDF-Nachrichten im neuen Look. Werfen Sie einen Blick hinter die Kulissen – und entdecken das neue Studio in unserer 3D-Story."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Aktuelle Pressemitteilungen des ZDF",
+   "url": "https://presseportal.zdf.de/pressemitteilungen/",
+   "teaser": "Aktuelle Pressemitteilungen des ZDF"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Auch Säugling erkrankt: Zahl der Mpox-Infektionen in Deutschland steigt wieder",
+   "url": "https://www.n-tv.de/wissen/Zahl-der-Mpox-Infektionen-in-Deutschland-steigt-wieder-id31638631.html",
+   "teaser": "Infektionen mit dem Mpox-Virus nehmen in Deutschland wieder zu. Noch ist der Grund unklar. Deutlich wird jedoch, viele Neuerkrankungen trifft Ungeimpfte. Hinzu kommt ein neuer Virustyp."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Pilger in Mexiko, Kreuzfahrschiff in Niedersachsen, Tanzperformance in Rio de Janeiro",
+   "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10622.html",
+   "teaser": "Pilger in Mexiko, Kreuzfahrschiff in Niedersachsen, Tanzperformance in Rio de Janeiro"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Klimaschutz: EU-Umweltminister scheitern mit Reform des Emissionshandels",
+   "url": "https://www.spiegel.de/wirtschaft/service/klimaschutz-eu-umweltminister-scheitern-mit-reform-des-emissionshandels-a-f1607707-76e2-4985-b677-10eaa99114e9#ref=rss",
+   "teaser": "»Das Ergebnis dieses Morgens ist sehr enttäuschend«, sagt der irische Umweltminister. Er und seine Amtskollegen konnten sich nicht auf eine Reform des Handels mit CO₂-Zertifikaten einigen – eine schlechte Nachricht für Unternehmen wie Polit"
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "AfD-Regierung will eigene Verfassungsschutz-Akten sehen und streicht Staatssekretärs-Posten",
+   "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html",
+   "teaser": "Sachsen-Anhalts neue AfD-Regierung hat sich bei einer Pressekonferenz zu ihren Plänen geäußert: Der Verfassungsschutz soll bis Donnerstag alle Akten zum AfD-Beobachtungsverfahren an den Innenminister liefern. Bei der Haushaltssperre sind Au"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Fußball-Bundesliga: Schalke 04 siegt beim Hamburger SV",
+   "url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-siegt-beim-hamburger-sv-a-e316c174-3a09-40fc-98f8-44d32ee8e946#ref=rss",
+   "teaser": "Zu Hause hat Schalke in dieser Bundesligasaison noch kein Tor geschossen, auswärts gelang jetzt zumindest der zweite Saisonsieg. Ein Befreiungsschlag nach neun sieglosen Partien. Bei Gegner HSV kritisiert der Trainer sein Team."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "72 Tote und \"Schweigepflicht\": Der Tag, an dem es zum zweitschlimmsten Flugunfall der DDR kam",
+   "url": "https://www.n-tv.de/panorama/Der-Tag-an-dem-es-zum-zweitschlimmsten-Flugunfall-der-DDR-kam-id31617192.html",
+   "teaser": "Am 12. Dezember 1986 schreckt ein lauter Knall die Menschen im Berliner Umland auf. Ein Flugzeug verunglückt kurz vor der Landung in Schönefeld. Fast alle Insassen sterben. Angehörige beschäftigt die Katastrophe noch heute."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Schach-Weltmeister Javokhir Sindarov im Interview: »Hoffentlich werde ich eine Karriere wie Kasparow haben«",
+   "url": "https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben-a-48fb11c6-2f85-498b-86bd-58b5a44c627d#ref=rss",
+   "teaser": "Javokhir Sindarov ist Schach-Weltmeister – und ziemlich erschöpft. Hier spricht er über die WM-Vorbereitung beim FC Bayern, Vergleiche mit Garri Kasparow und warum er sich jetzt auf »GTA 6« freut."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Prag - Sehnsuchtsort deutschsprachiger Rechtsextremisten",
+   "url": "https://www.tagesschau.de/ausland/europa/treffen-rechtes-netzwerk-prag-100.html",
+   "teaser": "Am Wochenende kommen in Prag erneut zahlreiche deutsche und österreichische Querdenker und Rechtsextremisten zusammen. Hauptredner in diesem Jahr: Björn Höcke. Von André Berthold und Edgar Lopez."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Schreyer über Heimvorteil: \"Der zwölfte Mann? Einer der größten Mythen des Fußballs\"",
+   "url": "https://www.n-tv.de/sport/fussball/Der-zwoelfte-Mann-Einer-der-groessten-Mythen-des-Fussballs-id31637055.html",
+   "teaser": "Der Heimvorteil schrumpft seit Jahrzehnten. Sportökonom Dominik Schreyer entzaubert die Erzählung vom zwölften Mann. Er erklärt, was das fürs Stadion bedeutet und warum er Hoffenheims umstrittene Preise für Gästefans nachvollziehbar findet."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Österreich, Schweiz, Bayern: Hohe Lawinengefahr in den Alpen – »höchste Vorsicht!«",
+   "url": "https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht-a-5fa20b72-7d04-4802-b20d-5102206d2da5#ref=rss",
+   "teaser": "Die Lawinenwarndienste von Bayern, Österreich und der Schweiz rufen für Teile der Alpen eine hohe Lawinengefahr aus. Was es zu beachten gilt und wo die Situation besonders gefährlich ist."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Mit V8 ein Traum-Offroader : Range Rover Sport gehört als SV zur Auto-Oberklasse-Elite",
+   "url": "https://www.n-tv.de/auto/Range-Rover-Sport-gehoert-als-SV-zur-Auto-Oberklasse-Elite-id31635830.html",
+   "teaser": "Range Rover Sport heißt also jener Range, der sportlicher sein soll als der Klassiker. Unsinn, ist er doch in Wirklichkeit maximal gediegen. Und immerhin noch als V8 lieferbar. ntv.de war sogar mit der sportlichen Speerspitze SV unterwegs."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Horrorfans eher neurotisch: Was Filme über die Persönlichkeit ihrer Zuschauer verraten",
+   "url": "https://www.n-tv.de/wissen/Was-Filme-ueber-die-Persoenlichkeit-ihrer-Zuschauer-verraten-id31632348.html",
+   "teaser": "Düster, fröhlich oder sportlich: Bestimmte Filme scheinen auch ein bestimmtes Publikum anzuziehen. Forschern gelingt es, mit einem neuen Modell das durchschnittliche Persönlichkeitsprofil des Publikums vorherzusagen. Die Ergebnisse könnten "
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "tagesschau in 100 Sekunden",
+   "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1700024.html",
+   "teaser": "tagesschau in 100 Sekunden"
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+   "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+   "teaser": "Die Lage in Nahost ist weiter angespannt - es kommt immer wieder zu Angriffen. Im Westjordanland spitzt sich die Situation zu. Alle Entwicklungen im Liveblog."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Test nach 100 Stunden: \"GTA 6\" will alles - und schrammt nur knapp daran vorbei",
+   "url": "https://www.n-tv.de/technik/Test-GTA-6-will-alles-und-schrammt-nur-knapp-daran-vorbei-id31602846.html",
+   "teaser": "\"GTA 6\" hat vermutlich so viele Superlative zugeschrieben bekommen, wie wenige Spiele zuvor - und das nicht ganz zu unrecht. Doch ist wirklich alles perfekt an dem teuersten Entertainment-Produkt aller Zeiten? Im Test von ntv.de kommen auch"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Leere Ränge in Polen: EM und keiner geht hin: Handballerinnen von Kulisse enttäuscht",
+   "url": "https://www.n-tv.de/sport/handball/EM-und-keiner-geht-hin-Handballerinnen-von-Kulisse-enttaeuscht-id31638500.html",
+   "teaser": "Obwohl die DHB-Frauen rein sportlich bei der Handball-EM zu überzeugen wissen, kann man das von der Kulisse in Polen nicht sagen. Das sorgt für Enttäuschung beim deutschen Team."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Israel: Noam Tibon Am 7. Oktober rettete er seinen Sohn vor der Hamas, jetzt ist er Israels Umweltschutz",
+   "url": "https://www.spiegel.de/ausland/israel-noam-tibon-am-7-oktober-rettete-er-seinen-sohn-vor-der-hamas-jetzt-ist-er-israels-umweltschutz-a-cbe6e7fa-d52e-4b71-be37-033d748a2dd9#ref=rss",
+   "teaser": "Benjamin Netanyahu will in der Linkenhochburg Tel Aviv gegen die neue israelische Regierung protestieren. Derweil hinterlässt ein rechtsextremer Ex-Minister seinem Nachfolger eine hasserfüllte Warnung auf dem Schreibtisch."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Armut in Deutschland: Nachfrage bei den Tafeln steigt",
+   "url": "https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt-a-15f5fff4-9149-4d55-a45e-f91efa5f1e25#ref=rss",
+   "teaser": "Die Tafeln in Deutschland seien eine Art Seismograf für gesellschaftliche Entwicklungen, sagt deren Vorsitzender. Man spüre, dass die Armut im Land zunehme."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+   "url": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
+   "teaser": "Am Samstag viele Wolken und vor allem am Nachmittag Regen- und Schneeschauer. Im Nordosten kann sich eine dünne Schneedecke bilden. Im Südwesten länger sonnig im südlichen Baden-Württemberg. -2 bis 8 Grad."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Befreiungsschlag gegen HSV: \"Balsam für die Seele\": Schalke atmet erstmal durch",
+   "url": "https://www.n-tv.de/sport/fussball/Balsam-fuer-die-Seele-Schalke-atmet-erstmal-durch-id31638433.html",
+   "teaser": "Schalke 04 fährt beim 3:1-Sieg beim Hamburger SV erst den zweiten Saisonsieg ein. Anschließend atmet der Revierklub erstmal durch, auch wenn die ganz große Freude naturgemäß ausbleibt."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "DFB in der Kritik: Frankfurts Hellmann bei WM-Bewerbung \"sehr skeptisch\"",
+   "url": "https://www.n-tv.de/sport/fussball/Frankfurts-Hellmann-bei-WM-Bewerbung-sehr-skeptisch-id31638393.html",
+   "teaser": "Eintracht Frankfurts Vorstandssprecher Axel Hellmann schlägt Alarm. Er sieht den DFB nur bedingt handlungsfähig, was große Themen angeht, und sieht damit sogar die nächsten WM-Bewerbungen in Gefahr."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Feuerpause an den Feiertagen zeichnet sich ab",
+   "url": "https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html",
+   "teaser": "Kremlchef Putin hat laut US-Präsident Trump zwei zeitlich begrenzte Feuerpausen zugesagt. Zudem soll es einen Gefangenen-Austausch geben. Die Ukraine unterstützt die Vorschläge."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "tagesschau",
+   "url": "https://www.tagesschau.de/tagesschau/ts-82570.html",
+   "teaser": "tagesschau"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Deutsche Post: Filialen fehlen an 114 Pflichtstandorten",
+   "url": "https://www.spiegel.de/wirtschaft/service/deutsche-post-filialen-fehlen-an-114-pflichtstandorten-a-54d867b1-dc54-416b-8b97-18e47f2eb474#ref=rss",
+   "teaser": "Von Schenkendöbern bis Zewen: An mehr als 100 Orten gibt es bundesweit keine Filiale der Deutschen Post, obwohl sie gesetzlich vorgeschrieben ist. Die Lücken sollen zunehmend Automaten schließen."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Shutdown abgewendet: US-Kongress billigt Haushalt",
+   "url": "https://www.zdfheute.de/politik/ausland/usa-kongress-haushalt-einigung-102.html",
+   "teaser": "Wenige Stunden vor Ablauf der Frist hat der Kongress einen Übergangshaushalt verabschiedet. Damit ist ein Stillstand von Behörden und Ministerien voraussichtlich abgewendet."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Gästeliste im Golfclub: Wen Trump bei G20 dabeihaben will",
+   "url": "https://www.zdfheute.de/briefing/trump-effekt/g20-miami-huang-nvidia-100.html",
+   "teaser": "Ein G20-Gipfel in Trumps Golfresort- ohne Selenskyj, ohne UN-Chef, dafür mit Putins Außenminister. In Miami zeigt sich erneut, wie Trump Weltpolitik nach seinen Regeln gestaltet."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Österreich: Er nennt sich Gott. Wer ist der prügelnde Guru Markus Streinz?",
+   "url": "https://www.spiegel.de/ausland/oesterreich-er-nennt-sich-gott-wer-ist-der-pruegelnde-guru-markus-streinz-a-067e65d2-c3a6-4ec7-bcdc-5ef5bf89ab3c#ref=rss",
+   "teaser": "Für manche ist er der österreichische Andrew Tate. Er selbst bezeichnet sich als »Transformations-Coach«. Doch gegen Markus Streinz werden schwere Vorwürfe der Gewalt erhoben."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Joshua schlägt Fury mit viel Buh: Peinlich scheue Box-Giganten bringen ganzes Stadion gegen sich auf",
+   "url": "https://www.n-tv.de/sport/Peinlich-scheue-Box-Giganten-bringen-ganzes-Stadion-gegen-sich-auf-id31638347.html",
+   "teaser": "Zehn Jahre und eine halbe Nacht wartet die Boxwelt auf das Duell der britischen Schwergewichts-Stars Anthony Joshua und Tyson Fury. Und dann? Passiert im Ring nicht viel. Nach zwölf Runden mit vielen Buhrufen triumphiert der fittere Joshua."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Wieduwilts Woche: Hören Sie nicht auf die Linken - so toll ist die AfD gar nicht",
+   "url": "https://www.n-tv.de/politik/politik_wieduwilts_woche/Hoeren-Sie-nicht-auf-die-Linken-so-toll-ist-die-AfD-gar-nicht-id31636191.html",
+   "teaser": "Die Rechtspopulisten bekommen ihre erste Landesregierung. Politiker von SPD, Grünen und Linken führen sich daraufhin auf wie im Kindergarten - für ein infantiles Publikum in sozialen Medien."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Weihnachten: Wie wir beim Fest mit der Familie Grenzen setzen – Podcast",
+   "url": "https://www.spiegel.de/familie/weihnachten-wie-wir-beim-fest-mit-der-familie-grenzen-setzen-podcast-a-ed720877-cfd8-4327-82d2-331e83509a15#ref=rss",
+   "teaser": "Alle sollen sich verstehen, alles soll schön sein: Im Dezember kippt die Stimmung in vielen Familien. Wie wir unsere Grenzen besser spüren und ein Maß an Nähe finden, das uns guttut."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Prinzessin Kate lädt zum Weihnachtsgottesdienst in der Westminster Abbey",
+   "url": "https://www.spiegel.de/panorama/leute/prinzessin-kate-laedt-zum-weihnachtsgottesdienst-in-der-westminster-abbey-a-d433c5a7-ef05-4ccc-a27c-a0a1e55825ea#ref=rss",
+   "teaser": "Gemeinsam singen für die Nächstenliebe: Beim traditionellen Gottesdienst appelliert Prinzessin Kate an die Macht gegenseitiger Unterstützung. Ihrer Einladung folgen auch einige Prominente."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Deniz Undav – Lothar Matthäus: VfB-Stuttgart-Stürmer kontert Rekordnationalspieler",
+   "url": "https://www.spiegel.de/sport/fussball/deniz-undav-lothar-matthaeus-vfb-stuttgart-stuermer-kontert-rekordnationalspieler-a-b0290785-d7c4-4af4-87e4-92933fb6c1ec#ref=rss",
+   "teaser": "Ein strauchelnder Champions-League-Teilnehmer und ein Nationalstürmer im Formtief: Der VfB Stuttgart bekommt nur schwerlich einen Fuß in die Saison. Immerhin seine Schlagfertigkeit hat sich Deniz Undav bewahrt."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Andere Städte machen es vor: \"Das Privatauto wird eine immer geringere Rolle spielen\"",
+   "url": "https://www.n-tv.de/panorama/Dokumentarfilmer-Ingwar-Perowanowitsch-Das-Auto-verliert-im-Privaten-an-Bedeutung-id31602058.html",
+   "teaser": "Nach dem Zweiten Weltkrieg wird aus der Randerscheinung ein allgegenwärtiges Fortbewegungsmittel: Das Auto setzt sich durch. Doch so kann es nicht weitergehen, sagt Ingwar Perowanowitsch. Die Lebensqualität leide, das Klima ohnehin. Es brau"
+  }
+ ]
+}
