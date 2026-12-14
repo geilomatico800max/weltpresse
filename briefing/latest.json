@@ -1,190 +1,186 @@
 {
- "datum": "2026-12-13",
- "titel": "Explosion in Serbien, Machtkampf in Israel, Feuerpausen in Sicht",
- "einleitung": "Ein verheerendes Explosionsunglück in Serbien, ein tief gespaltenes Israel nach dem Machtwechsel und vorsichtige Hoffnung auf Feiertags-Waffenruhen in der Ukraine prägen den Morgen. Zugleich formiert sich die Welt vor dem G20-Gipfel in Miami neu: Die USA verkünden das Ende des Globalismus, Partner wie Kanada und Indien schmieden eigene Handelsbündnisse. In Deutschland gehen Zehntausende gegen den ersten AfD-Ministerpräsidenten auf die Straße.",
- "lesezeit": 11,
- "basis": "1.642 Meldungen von 64 Sendern aus G20-Staaten, EU und Afrikanischer Union",
- "erstellt": "2026-12-13T05:14:42+00:00",
+ "datum": "2026-12-14",
+ "titel": "G20 in Miami, Trauer in Serbien, Aufarbeitung in Israel",
+ "einleitung": "Heute beginnt in Miami ein G20-Gipfel, der die Risse in der Weltordnung offenlegt: Putin wird per Video zugeschaltet, Selenskyj und Südafrika bleiben außen vor, und Trump erhöht den Druck auf Kiew. In Europa trauert Serbien um 13 Tote nach der Explosionskatastrophe von Barič, während in Belgien die Regierung am Haushalt zerbricht. Israels neue Regierung will den 7. Oktober aufarbeiten – und sieht sich einem kampfbereiten Netanjahu-Lager gegenüber.",
+ "lesezeit": 10,
+ "basis": "1.716 Meldungen von 64 Sendern aus 21 Ländern, EU und Afrikanischer Union",
+ "erstellt": "2026-12-14T05:08:34+00:00",
  "top": [
   {
-   "ueberschrift": "Explosionsserie in Serbiens Sprengstofffabrik: mindestens elf Tote, über 1.700 Verletzte",
+   "ueberschrift": "G20-Gipfel in Miami beginnt: Putin per Video, Xi zum Abendessen, Südafrika bleibt draußen",
    "absaetze": [
-    "In der Kleinstadt Barič bei Belgrad ist am Samstagmorgen eine Rüstungs- und Sprengstofffabrik in einer Serie von Explosionen hochgegangen. Nach Angaben der Behörden kamen mindestens elf Menschen ums Leben, mehr als 1.700 wurden verletzt. Teile des Ortes mit rund 6.000 Einwohnern wurden schwer beschädigt, Wohnhäuser brannten, die Krankenhäuser in Belgrad waren überfüllt. Der gesamte Ort wurde evakuiert. Überlebende berichteten der BBC, sie seien von Schreien und Detonationen geweckt worden, die ihre Häuser erschütterten.",
-    "Die Regierung rief drei Tage Staatstrauer aus. Zur Ursache gibt es bislang nur widersprüchliche Angaben: Der Werksleiter nannte laut ZDF eine Detonation im Bereich der Sprengstofftrocknung als Auslöser, andere Stimmen vermuten Sabotage. Ex-Präsident Aleksandar Vučić, der derzeit eine Übergangsregierung führt, hatte eine mögliche Sabotage ins Spiel gebracht; Staatspräsident Aleksandar Čupić warnte dagegen ausdrücklich vor Spekulationen.",
-    "Das Unglück trifft Serbien in einer politisch fragilen Phase. Wie die Ursachenfrage beantwortet wird, dürfte deshalb nicht nur für die Aufarbeitung, sondern auch für die innenpolitische Stimmung entscheidend sein. Die Fabrik ist Teil der serbischen Rüstungsindustrie, die auch für den Export produziert."
+    "In Doral bei Miami beginnt heute der zweitägige G20-Gipfel, den US-Präsident Donald Trump in seinem eigenen Golfresort ausrichtet. Russlands Präsident Wladimir Putin reist nicht an, soll nach Trumps Worten aber „per Zoom“ zugeschaltet werden; die russische Delegation vor Ort führt Außenminister Sergej Lawrow. Der ukrainische Präsident Wolodymyr Selenskyj ist nicht eingeladen – Trump begründete das damit, dass die Ukraine kein G20-Mitglied sei. Südafrika, ein Gründungsmitglied der Gruppe, hat Trump von dem Treffen ausgeschlossen.",
+    "Für Gesprächsstoff sorgt vor allem ein geplantes Abendessen Trumps mit Chinas Staatschef Xi Jinping, der sich bereits auf den Weg gemacht hat. Auch Südkoreas Präsident Lee Jae Myung, Mexikos Präsidentin Claudia Sheinbaum, der türkische Präsident Recep Tayyip Erdoğan und der Bundeskanzler reisen an. Indiens Premier Narendra Modi hofft am Rande auf Fortschritte bei einem Handelsabkommen mit den USA, Erdoğan will über Verteidigungsfragen sprechen. Kasachstans Präsident Tokajew ist als Gast dabei.",
+    "Die US-Regierung hat Wachstum, Energiesicherheit und Deregulierung zu Schwerpunkten erklärt, kanadische Medien sprechen von einem KI-fokussierten Gipfel. Den Ton setzte am Wochenende Vizepräsident JD Vance, der vor Konzernchefs das „Ende des Globalismus“ ausrief. Der Krieg in der Ukraine steht offiziell nicht auf der Tagesordnung – dürfte die Gespräche aber dennoch prägen."
    ],
-   "perspektiven": "Mit 26 Sendern aus 16 Ländern war Barič das meistbeachtete Thema des Tages. Deutsche Medien rückten die politische Lage und die Sabotage-Debatte in den Vordergrund, britische und australische Sender vor allem Augenzeugenberichte und Bilder der Zerstörung; die staatliche brasilianische Agentur Agência Brasil meldete knapp die Staatstrauer.",
+   "perspektiven": "Deutsche Medien betonen, dass Selenskyj außen vor bleibt, während Putin zugeschaltet wird. Asiatische und lateinamerikanische Sender richten den Blick stärker auf bilaterale Treffen ihrer eigenen Staatschefs mit Trump; die Panafrikanische Plattform Africanews hebt den Ausschluss Südafrikas hervor.",
    "quellen": [
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/g20-gipfel-miami-putin-videokonferenz-100.html"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/politik/Trump-holt-Putin-per-Videoschalte-zum-G20-Gipfel-id31640012.html"
+    },
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html"
+    },
+    {
+     "name": "NDTV",
+     "url": "https://www.ndtv.com/world-news/pm-modi-us-trump-meet-g20-summit-miami-putin-online-xi-dinner-us-india-trade-deal-hope-inside-trumps-g20-meet-12458604#publisher=newsstand"
+    },
+    {
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/12/12/g20-summit-trump-excludes-south-africa-from-florida-gathering/"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Explosionsunglück in Serbien: 13 Tote, Staatstrauer und ein Streit um die Ursache",
+   "absaetze": [
+    "Nach der Explosionsserie in der Sprengstoff- und Rüstungsfabrik „Prva Iskra“ in Barič bei Belgrad ist die Zahl der Toten auf 13 gestiegen. Einsatzkräfte bargen zwei weitere Leichen aus benachbarten Häusern. Mehr als 1.700 Menschen suchten medizinische Hilfe, rund 240 lagen nach Angaben des scheidenden Gesundheitsministers Zlatibor Lončar am Sonntag noch im Krankenhaus. Seit Sonntag gilt eine dreitägige Staatstrauer.",
+    "Die Detonationen hatten in den frühen Morgenstunden des 12. Dezember etliche Wohnhäuser in dem kleinen Ort zerstört, mehrere Brände loderten noch lange danach. Unter den Verletzten sind auch sieben Indonesier. Fachleute erheben schwere Vorwürfe: Nach Berichten von n-tv war ungewöhnlich viel fertiger Sprengstoff, darunter große Mengen TNT, direkt neben der Wohnbebauung gelagert.",
+    "Politisch fällt die Katastrophe in eine instabile Phase. Serbien wird von einer Übergangsregierung geführt; Ex-Präsident Aleksandar Vučić brachte mögliche Sabotage ins Spiel, und auch die Regierung schließt sie nicht aus. Präsident Aleksandar Čupić warnte dagegen ausdrücklich vor Spekulationen über die Ursache. Die Ermittlungen laufen."
+   ],
+   "perspektiven": "Das Thema ist das meistberichtete des Tages, aufgegriffen in 14 Ländern. Westliche Medien stellen Augenzeugenberichte und das Ausmaß der Zerstörung in den Vordergrund; der chinesische Staatssender CGTN und die türkische Staatsagentur Anadolu berichten sachlich-nüchtern über Opferzahlen und Schilderungen von Anwohnern.",
+   "quellen": [
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/explosionsunglück-in-serbien-weitere-leichen-geborgen/a-80212104?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+    },
     {
      "name": "DER SPIEGEL",
      "url": "https://www.spiegel.de/ausland/serbien-praesident-aleksandar-cupic-warnt-vor-spekulationen-ueber-die-ursache-von-explosion-in-munitionsfabrik-a-cd2324f1-99aa-45ea-b211-b2d1c5724b6b#ref=rss"
     },
     {
-     "name": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/heute-journal/bewerunge-sgs-sievers-100.html"
-    },
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "name": "Sydney Morning Herald",
-     "url": "https://www.smh.com.au/world/europe/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations-20261212-p61lyz.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Israel nach dem Machtwechsel: Eisenkot regiert, Netanjahu-Lager geht auf die Straße",
-   "absaetze": [
-    "Wenige Tage nach dem Amtsantritt von Gadi Eisenkot als Ministerpräsident zeigt sich Israel tief gespalten. Anhänger des abgewählten Regierungschefs Benjamin Netanjahu blockierten in Tel Aviv stundenlang die zentrale Ayalon-Autobahn, legten Feuer und skandierten teils rassistische Parolen; auch der frühere rechtsextreme Sicherheitsminister Itamar Ben Gvir schloss sich an. Die Polizei setzte Wasserwerfer ein und nahm rund 30 Menschen fest. Netanjahu selbst kündigte den Beginn eines Kampfes gegen die neue Regierung an und versprach seinen Anhängern ein Comeback.",
-    "Eisenkot, ein früherer Generalstabschef, hat ein Kabinett mit mehreren pensionierten Generälen, ehemaligen Geheimdienstleuten und zehn Ministerinnen gebildet – laut Corriere della Sera ein Rekord. Außenpolitisch setzt er neue Akzente: Israels Botschafter in Washington trat zurück, Nachfolger soll der bisherige Botschafter in Deutschland, Ron Prosor, werden. US-Präsident Trump, der im Wahlkampf noch Netanjahu unterstützt hatte, lobt Eisenkot inzwischen und hat ihn ins Weiße Haus eingeladen. Die Vereinten Nationen erklärten sich bereit, mit der neuen Regierung über Frieden für die Palästinenser zu sprechen.",
-    "Im Gazastreifen gehen die Angriffe unterdessen weiter. In den ersten beiden Tagen der neuen Regierung wurden nach Berichten mindestens 15 Palästinenser getötet. Weltweit Beachtung fand ein Fall, in dem Ärzte ein Baby per Notkaiserschnitt aus dem Leib seiner getöteten Mutter retteten; das Neugeborene ist in kritischem Zustand. Unter den Toten ist auch ein früherer Spieler der palästinensischen Basketball-Nationalmannschaft."
-   ],
-   "perspektiven": "Westliche Medien fragen vor allem, ob Eisenkot Frieden bringen kann, und berichten ausführlich über die Proteste. Türkische Staats- und regierungsnahe Medien (Anadolu, Daily Sabah) sowie Asharq Al-Awsat stellen die Opfer im Gazastreifen in den Mittelpunkt; der chinesische Staatssender CGTN fragt nüchtern, was von Eisenkot zu erwarten ist.",
-   "quellen": [
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html"
-    },
-    {
-     "name": "Corriere della Sera",
-     "url": "https://www.corriere.it/esteri/26_dicembre_12/israele-nuovo-governo-gadi-eisenkot-ministri-donne-2c1c2380-1f78-481b-9c35-35bf12810xlk.shtml"
-    },
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html"
-    },
-    {
      "name": "n-tv",
-     "url": "https://www.n-tv.de/politik/Baby-aus-Bauch-von-getoeteter-Schwangerer-im-Gazastreifen-gerettet-id31639715.html"
+     "url": "https://www.n-tv.de/panorama/Vorwuerfe-nach-Fabrik-Explosion-Hier-hat-man-eine-Bombe-gebaut-id31641142.html"
     },
     {
-     "name": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/en/middle-east/netanyahu-declares-start-of-struggle-against-israels-new-government-amid-street-protests/4157156"
+     "name": "Tempo",
+     "url": "https://en.tempo.co/read/2125582/seven-indonesians-injured-in-serbia-defense-plant-blast"
     }
    ]
   },
   {
-   "ueberschrift": "Ukraine-Krieg: Feuerpausen über die Feiertage rücken näher – Trump drängt Selenskyj",
+   "ueberschrift": "Israels neue Regierung: Untersuchung des 7. Oktober, Netanjahu ruft zum Widerstand",
    "absaetze": [
-    "Nach Telefonaten von US-Präsident Donald Trump mit Wladimir Putin und Wolodymyr Selenskyj zeichnen sich zeitlich begrenzte Waffenruhen über Weihnachten und den Jahreswechsel ab. Laut Trump hat Putin zwei solchen Feuerpausen zugestimmt; Trump sprach von einem wunderbaren Geschenk. Kiew und Moskau signalisierten Offenheit, eine verbindliche Vereinbarung mit genauen Zeiträumen gibt es aber noch nicht. Im Gespräch ist zudem ein Gefangenenaustausch.",
-    "Das Gespräch mit Selenskyj verlief nach einem Bericht der Financial Times angespannt: Trump soll laut geworden sein und den ukrainischen Präsidenten gedrängt haben, nach Moskau zu reisen und mit Putin einen Deal abzuschließen. Trump selbst beschrieb das Telefonat als positiv, zeigte sich aber frustriert, dass beide Seiten noch keine Einigung erzielt haben. Selenskyj erneuerte seine Einladung an Trump, die Ukraine zu besuchen und sich selbst ein Bild zu machen.",
-    "Wie fragil die Lage ist, zeigen Reportagen von der Front: In Saporischschja beschreiben Bewohner der Zeitung Le Monde eine stetig wachsende Bedrohung durch russische Drohnen. Ob kurze Feiertags-Waffenruhen den Weg zu ernsthaften Verhandlungen öffnen, ist offen."
+    "Der neue israelische Ministerpräsident Gadi Eisenkot will eine staatliche Untersuchungskommission zum Hamas-Überfall vom 7. Oktober 2023 einsetzen. Das Kabinett soll den Schritt nach Angaben der Nachrichtenagentur ANSA bereits heute beschließen. Hinterbliebene der Opfer hatten eine solche unabhängige Aufarbeitung lange vergeblich gefordert; Eisenkot erklärte, die Öffentlichkeit habe ein Recht zu erfahren, was vor, während und nach den Angriffen geschah.",
+    "Zugleich zeigt sich, wie gespalten das Land nach dem Machtwechsel ist. Tausende Anhänger des abgewählten Benjamin Netanjahu blockierten in Tel Aviv stundenlang die Ayalon-Autobahn; die Polizei setzte Wasserwerfer ein, auch gegen den rechtsextremen Ex-Minister Itamar Ben-Gvir. Rund 30 Menschen wurden festgenommen. Teilnehmer riefen rassistische Parolen, Journalisten wurden angegriffen. Netanjahu lobte die Demonstranten und erklärte, man stehe „erst am Anfang“. Gleichzeitig feierten Tausende Anhänger der neuen Regierung auf einer eigenen Kundgebung.",
+    "Außenpolitisch schlägt die Minderheitsregierung neue Töne an, ohne die Grundlinie aufzugeben. Außenminister Jair Lapid nannte die Lage der Menschen in Gaza eine „menschliche Tragödie“ und warf der Vorgängerregierung vor, Trumps Gaza-Plan untergraben zu haben. Einen Palästinenserstaat werde es in den kommenden Jahren aber nicht geben. Im Gazastreifen wurden laut n-tv in den ersten beiden Tagen der neuen Regierung mindestens 15 Palästinenser bei Angriffen getötet."
    ],
-   "perspektiven": "Die FT-Enthüllung über den rauen Ton griffen vor allem Guardian, Corriere und die South China Morning Post auf. Der chinesische Staatssender CGTN betont dagegen, dass Selenskyj die Feuerpausen unterstütze; Le Monde verweist auf die unklaren Umrisse der Vereinbarung.",
+   "perspektiven": "Der britische Guardian spricht offen von einem gewalttätigen, rassistischen Protest, während der US-Sender Fox News vor allem Netanjahus angekündigtes Comeback betont. Die türkische Staatsagentur Anadolu und der russische Agenturdienst Interfax heben Lapids Absage an einen Palästinenserstaat hervor.",
    "quellen": [
     {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html"
     },
     {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html"
-    },
-    {
-     "name": "CGTN",
-     "url": "https://news.cgtn.com/news/2026-12-12/Putin-Trump-discuss-Ukraine-holiday-ceasefires-Zelenskyy-backs-move-1SO04Emxhvy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "G20-Gipfel in Miami: Vance erklärt das „Ende des Globalismus“",
-   "absaetze": [
-    "Am Wochenende treffen in Florida die Staats- und Regierungschefs zum G20-Gipfel ein, den die USA ausrichten. Vertreten sind rund 35 Länder; auf der Agenda stehen die Kriege im Iran und in der Ukraine, Handel und Zölle sowie der Umgang mit Künstlicher Intelligenz. Für Montag sind Sitzungen zu makroökonomischen Ungleichgewichten und Energie-Lieferketten geplant, am Dienstag folgt eine Runde zu KI und technologischer Innovation. Erwartet werden unter anderem Chinas Präsident Xi Jinping – es wäre sein viertes Treffen mit Trump in diesem Jahr –, der türkische Präsident Erdoğan, Indonesiens Präsident Prabowo, Südkoreas Präsident Lee Jae Myung und Kanadas Premier Mark Carney. Trump kündigte zudem ein bilaterales Treffen mit Italiens Regierungschefin Meloni an.",
-    "Den Ton setzte vorab Vizepräsident JD Vance. Vor Spitzenmanagern, darunter von IBM, Anthropic und JPMorgan Chase, erklärte er in Trumps Golfclub in Doral, die Ära des Globalismus sei vorbei. Er forderte, Produktion in den USA zu halten und Beschäftigte am Gewinn aus dem KI-Boom zu beteiligen; sollte das nicht gelingen, drohe eine Hinwendung zum Sozialismus, warnte er.",
-    "Für Gesprächsstoff sorgt auch Trumps Wunsch, Polen in die G20 aufzunehmen – nach Darstellung von Politico steht Russland dem im Weg. Der Gipfel fällt in eine Phase, in der viele Partner der USA wegen der amerikanischen Zollpolitik eigene Handelsbündnisse schmieden."
-   ],
-   "perspektiven": "Der Guardian beschreibt Trump als angeschlagenen Gastgeber, die South China Morning Post diskutiert, was Xi nach Miami mitbringen sollte. Türkische, indonesische und koreanische Medien – darunter die Staatsagentur ANTARA – konzentrieren sich auf die Reisen ihrer eigenen Staatschefs.",
-   "quellen": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks"
     },
     {
      "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/us-vizepraesident-vance-ruft-in-rede-ende-des-globalismus-aus-und-warnt-vor-einer-revolution-a-a904b05b-6d95-41b7-84a3-1064e79f4fce#ref=rss"
+     "url": "https://www.spiegel.de/ausland/israel-proteste-gegen-gadi-eisenkots-minderheitsregierung-in-tel-aviv-a-2d0a17ed-30d8-435c-bf1d-1d165846ad91#ref=rss"
     },
     {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/12190310/carney-in-miami-g20-ai-summit/"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
     },
     {
-     "name": "Politico Europe",
-     "url": "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20"
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/politik/Lapid-erteilt-Gruendung-von-Palaestinenser-Staat-eine-Absage-id31641255.html"
     }
    ]
   },
   {
-   "ueberschrift": "Erster AfD-Ministerpräsident: Zehntausende protestieren bundesweit",
+   "ueberschrift": "Ukraine: Trump setzt Selenskyj unter Druck – Feiertags-Waffenruhen vereinbart",
    "absaetze": [
-    "Wenige Tage nach der Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt haben am Samstag in rund 40 deutschen Städten Zehntausende Menschen gegen die AfD demonstriert. Trotz Regen und Kälte kamen vielerorts deutlich mehr Teilnehmer als erwartet. Viele forderten, ein Verbotsverfahren gegen die Partei zu prüfen. Die Kundgebungen blieben nach Angaben der tagesschau weitgehend friedlich.",
-    "Siegmund war am Dienstag im zweiten Wahlgang im Magdeburger Landtag gewählt worden und ist damit der erste Regierungschef der AfD in einem Bundesland; nach Medienberichten erhielt er dabei auch Stimmen aus einer anderen Fraktion. Im Wahlkampf hatte er unter anderem mehr Abschiebungen und „Bürgerstreifen“ als Ergänzung zur Polizei angekündigt.",
-    "Die Entwicklung wird auch im Ausland aufmerksam verfolgt. In Polen, so der SPIEGEL, wecke der Aufstieg der AfD tief sitzendes Misstrauen. Zugleich trafen sich in Prag deutsche und österreichische Rechtsextremisten und Querdenker, Hauptredner war Thüringens AfD-Chef Björn Höcke."
+    "Kurz vor dem G20-Gipfel erhöht Donald Trump den Druck auf Kiew. Selenskyj müsse „einen Deal machen“, sagte der US-Präsident; Putin zeige sich mittlerweile verhandlungsbereiter als sein ukrainischer Amtskollege. Laut einem von italienischen Medien zitierten Bericht der Financial Times legte Trump Selenskyj sogar nahe, für Gespräche nach Moskau zu reisen. Er sei zuversichtlich, dass Putin den Krieg nicht weiter eskalieren werde.",
+    "Selenskyj berichtete von einem 50-minütigen Telefonat mit Trump, in dem er die von den USA vorgeschlagenen Waffenruhen über die Feiertage akzeptiert habe. Zugleich lud er Trump erneut in die Ukraine ein. Frühere kurzfristige Feuerpausen hatten sich als brüchig erwiesen – beide Seiten warfen sich immer wieder Verstöße vor, und Russland setzt seine Angriffe fort.",
+    "Als Zeichen der Entspannung zwischen Washington und Moskau wertet der italienische Sender Rai die Freilassung eines Reporters nach dem jüngsten Telefonat zwischen Trump und Putin. Dass Putin nun virtuell beim G20-Gipfel mitreden darf, Selenskyj aber nicht, sorgt in Kiew für Frust."
    ],
-   "perspektiven": "Le Monde, Euronews und Africanews berichteten ausführlich über die Proteste; Euronews und Africanews stellten sie in eine Reihe mit Massenprotesten gegen die Regierung in Rom.",
+   "perspektiven": "Die russische Agentur Interfax stellt Trumps Aussage, Putin sei verhandlungsbereiter, in den Mittelpunkt. Kanadische und indische Medien betonen dagegen, dass Russland die Ukraine weiter angreift und frühere Feuerpausen nicht hielten.",
+   "quellen": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12190754/ukraine-zelenskyy-warning-putin-trump-urges-deal/"
+    },
+    {
+     "name": "NDTV",
+     "url": "https://www.ndtv.com/world-news/russia-ukraine-war-you-gotta-get-deal-done-us-president-trump-urges-ukrainian-president-volodymyr-zelensky-to-visit-moscow-for-talks-12456583#publisher=newsstand"
+    },
+    {
+     "name": "Interfax",
+     "url": "https://www.interfax.ru/world/1135259"
+    },
+    {
+     "name": "Corriere della Sera",
+     "url": "https://www.corriere.it/esteri/diretta-live/26_dicembre_13/guerra-ucraina-russia-le-notizie-in-diretta-ft-trump-duro-con-zelensky-vai-a-mosca-a-trattare-con-putin-il-presidente-usa-vedro.shtml"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Belgiens Regierung zerbricht am Haushalt – Europas Budgetsorgen wachsen",
+   "absaetze": [
+    "Belgiens Ministerpräsident Bart De Wever hat nach monatelangem Ringen um einen Sparhaushalt aufgegeben und seinen Rücktritt eingereicht. Die Fünf-Parteien-Koalition konnte sich nicht auf einen Etat einigen. Anders als bei einem früheren Rücktrittsangebot nahm König Philippe das Gesuch diesmal an.",
+    "Damit steht neben Frankreich ein weiteres Euro-Land ohne verabschiedeten Haushalt da; die französische Zeitung Le Figaro spricht vom zweiten Sorgenkind der Eurozone. Die politische Krise dürfte die Etatblockade in Brüssel weiter verlängern.",
+    "Auch auf EU-Ebene wird das Geld zum Streitthema: Die rechtsextreme französische Präsidentschaftskandidatin Marine Le Pen forderte am Sonntag, die Verhandlungen über den nächsten EU-Haushalt weiter zu verschieben. Präsident Emmanuel Macron solle die Zustimmung seinem Nachfolger überlassen."
+   ],
+   "perspektiven": "",
+   "quellen": [
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/belgiens-regierung-bricht-wegen-haushaltsstreit-auseinander/a-80211531?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/l-autre-cancre-de-la-zone-euro-avec-la-france-chute-du-gouvernement-belge-faute-d-accord-sur-le-budget-20261213"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+    },
+    {
+     "name": "Politico Europe",
+     "url": "https://www.politico.eu/article/marine-le-pen-delay-eu-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Nach der Wahl von AfD-Ministerpräsident Siegmund: Streit um die Ost-Ministerpräsidentenkonferenz",
+   "absaetze": [
+    "Die Wahl von Siegmund zum ersten AfD-Ministerpräsidenten in Sachsen-Anhalt wirkt bis in die Zusammenarbeit der Länder hinein. Seit Jahren beraten die Regierungschefs der fünf ostdeutschen Länder und Berlins regelmäßig gemeinsam. Die SPD sieht dafür nach der Wahl in Magdeburg kaum noch eine Grundlage, auch die Linke sagte ab – damit ist die Zukunft des Formats offen.",
+    "Siegmund reagierte verärgert und schlug eine alternative Ost-Konferenz vor. Die Debatte zeigt, wie schwierig der Umgang mit einer AfD-geführten Landesregierung im föderalen Alltag ist, in dem Länder in vielen Fragen auf Abstimmung angewiesen sind.",
+    "Auch im Ausland wird die Entwicklung aufmerksam verfolgt. In Berlin hatten am Wochenende Tausende gegen den ersten rechtsextremen Regierungschef eines Bundeslandes seit dem Zweiten Weltkrieg demonstriert, berichten internationale Sender. Der SPIEGEL schildert, dass in Polen der Aufstieg der AfD tief sitzendes Misstrauen gegenüber Deutschland weckt."
+   ],
+   "perspektiven": "Während deutsche Medien den Fokus auf die praktischen Folgen für die Länderzusammenarbeit legen, ordnen internationale Sender wie Euronews und Africanews die Proteste in Berlin gemeinsam mit Demonstrationen gegen die Regierung Meloni in Rom als Teil einer europaweiten Debatte über die Rechte ein.",
    "quellen": [
     {
      "name": "tagesschau",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html"
     },
     {
-     "name": "ZDFheute",
-     "url": "https://zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html"
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/politik/Siegmund-schlaegt-alternative-Ost-MPK-vor-id31641131.html"
     },
     {
      "name": "DER SPIEGEL",
      "url": "https://www.spiegel.de/ausland/afd-und-rechtsextremismus-wie-polen-auf-deutschland-und-sachsen-anhalt-blickt-a-619aa40f-ed7d-4d6b-bb37-ebf407ae84a7#ref=rss"
     },
     {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechtes-netzwerk-prag-100.html"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Kanada und Indien schließen Freihandelsabkommen – Antwort auf US-Zölle",
-   "absaetze": [
-    "Kanada und Indien haben ihre Verhandlungen über ein Freihandelsabkommen abgeschlossen. Premierminister Mark Carney verkündete den Durchbruch beim Besuch von Indiens Regierungschef Narendra Modi in Ottawa. Das Abkommen soll Zölle auf mehr als 95 Prozent des bilateralen Handels senken; Indiens Handelsminister Piyush Goyal sprach von einem abgeschlossenen Geschäft und hofft auf ein Inkrafttreten innerhalb von vier bis fünf Monaten, nach juristischer Prüfung und den nötigen Genehmigungen.",
-    "Bemerkenswert ist der Vertrag, weil beide Länder noch vor kurzem in einer schweren diplomatischen Krise steckten. Nun suchen sie engere Wirtschaftsbeziehungen, während ihre Handelsgespräche mit den USA unter Präsident Trump angespannt und ungelöst sind. Kanada hatte sich zuvor bereits um China bemüht.",
-    "Das Abkommen reiht sich in eine Serie ein: Modi wirbt auf einer Auslandsreise um große Handelsverträge, während sich die Gespräche mit Washington hinziehen. Auch die USA verhandeln mit Indien weiter über einen eigenen Deal."
-   ],
-   "perspektiven": "Indische Medien wie Times of India und NDTV erklären vor allem, welche Waren billiger werden; deutsche und chinesische Medien deuten das Abkommen als Reaktion auf die US-Zollpolitik. Le Monde nennt es „historisch“.",
-   "quellen": [
-    {
-     "name": "n-tv",
-     "url": "https://www.n-tv.de/wirtschaft/Kanada-und-Indien-stemmen-sich-mit-Freihandelsabkommen-gegen-US-Zollpolitik-id31639925.html"
-    },
-    {
-     "name": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/en/americas/canada-india-conclude-free-trade-talks-to-cut-tariffs-on-over-95-of-trade/4157155"
-    },
-    {
-     "name": "NDTV",
-     "url": "https://www.ndtv.com/world-news/india-canada-trade-pact-done-deal-indian-goods-to-be-duty-free-commerce-and-industry-minister-piyush-goyal-pm-modi-mark-carney-12456304#publisher=newsstand"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/article/3377858/canada-seals-india-trade-deal-after-china-outreach-trump-tariff-threat-looms"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right"
     }
    ]
   }
@@ -194,36 +190,32 @@
    "rubrik": "Deutschland",
    "meldungen": [
     {
-     "ueberschrift": "SPD sucht Co-Chef an Schwesigs Seite",
-     "text": "Manuela Schwesig ist für den SPD-Vorsitz nominiert und hat die Rückendeckung der engeren Parteiführung. Offen ist, wer mit ihr die Doppelspitze bildet: Im Gespräch sind Hubertus Heil, Karl Lauterbach und neuerdings Leipzigs Oberbürgermeister Burkhard Jung, für den Kommunalpolitiker werben.",
+     "ueberschrift": "SPD: Leipzigs OB Jung als Co-Chef im Gespräch",
+     "text": "Bei der Suche nach einem zweiten SPD-Vorsitzenden an der Seite von Manuela Schwesig fällt ein neuer Name: Vor allem Kommunalpolitiker werben für Leipzigs Oberbürgermeister Burkhard Jung.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html"
-      },
-      {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/politik/spd-politiker-werben-fuer-burkhard-jung-als-co-parteichef-a-a6d49d88-3791-494a-8dff-16e307f5ee50#ref=rss"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-burkhard-jung-leipzig-oberbuergermeister-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Gasspeicher nur zu 45 Prozent gefüllt",
-     "text": "Die deutschen Gasspeicher sind leerer als in den Vorjahren. Grünen-Chefin Franziska Brantner wirft der Bundesregierung Sorglosigkeit vor und warnt bei einem kalten Winter vor Engpässen.",
+     "ueberschrift": "Fast fünf Milliarden Euro für Klimaprojekte",
+     "text": "Der Bund fördert klimafreundliche Projekte mit knapp fünf Milliarden Euro, rund ein Drittel davon fließt nach Ostdeutschland. Das Wirtschaftsministerium plant bereits die nächste, noch größere Förderrunde.",
      "quellen": [
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/wirtschaft/Gruenen-Chefin-Brantner-attackiert-Merz-Regierung-wegen-geringem-Fuellstand-der-Gasspeicher-id31639858.html"
+       "url": "https://www.n-tv.de/wirtschaft/Bund-foerdert-klimafreundliche-Projekte-mit-Milliardenbetrag-id31641112.html"
       }
      ]
     },
     {
-     "ueberschrift": "Rekord bei „Ein Herz für Kinder“",
-     "text": "Bei der Spendengala am Samstagabend kamen rund 30 Millionen Euro zusammen – eine Rekordsumme für die Organisation, die seit fast 50 Jahren Kindern in Deutschland und weltweit hilft.",
+     "ueberschrift": "Altersvorsorgedepot startet – Kritik von Fachleuten",
+     "text": "Ab Januar soll das neue Altersvorsorgedepot leisten, woran die Riester-Rente scheiterte: günstige private Vorsorge über Kapitalmarktprodukte. Einige Experten bemängeln, dass Menschen mit geringem Einkommen davon kaum profitieren.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/panorama/stars-sammeln-30-millionen-euro-bei-ein-herz-fuer-kinder-a-e637d22c-4907-4421-af11-b3f2150431b6#ref=rss"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/wirtschaft/Wo-das-Altersvorsorgedepot-nicht-aus-Riester-lernt-id31626786.html"
       }
      ]
     }
@@ -233,44 +225,36 @@
    "rubrik": "Politik international",
    "meldungen": [
     {
-     "ueberschrift": "USA: Shutdown kurz vor Weihnachten abgewendet",
-     "text": "Der US-Senat billigte mit 82 zu 14 Stimmen einen Übergangshaushalt, der die meisten Bundesbehörden bis zum 19. März 2027 finanziert; Trump hat das Gesetz unterzeichnet. Damit bleibt den Flughäfen in der Reisezeit ein Chaos erspart – der Streit um eine längerfristige Finanzierung steht aber noch aus.",
+     "ueberschrift": "Papst Leo XIV. ernennt seine ersten Kardinäle",
+     "text": "Sieben neue Kardinäle will Papst Leo XIV. bei einem Konsistorium am 22. Februar kreieren, darunter die Erzbischöfe von Paris und New York. Zwei Purpurträger kommen aus Afrika, einer aus Italien, kein Deutscher.",
      "quellen": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
+       "url": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html"
       },
       {
-       "name": "Anadolu Ajansı",
-       "url": "https://www.aa.com.tr/en/americas/us-senate-passes-government-funding-bill-sends-it-to-trump-for-signature/4156442"
-      },
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/usa-schlittern-an-haushaltssperre-vorbei/a-80208474?maca=de-rss-de-all-1119-xml-mrss"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html"
       }
      ]
     },
     {
-     "ueberschrift": "Puigdemont nach neun Jahren Exil zurück in Spanien",
-     "text": "Der katalanische Separatistenführer Carles Puigdemont ist nach einem Amnestie-Urteil aus Belgien zurückgekehrt. Im katalanischen Parlament wurde er mit stehendem Applaus empfangen und rief zu einer Wiederbelebung der Unabhängigkeitsbewegung auf.",
+     "ueberschrift": "ECOWAS-Gipfel ringt um Verhältnis zu Sahel-Staaten",
+     "text": "In Abuja sind die Staatschefs Westafrikas zum 70. ECOWAS-Gipfel zusammengekommen. Im Mittelpunkt steht der Umgang mit Mali, Burkina Faso und Niger, die den Staatenbund im vergangenen Jahr verlassen haben.",
      "quellen": [
       {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament"
-      },
-      {
-       "name": "Asharq Al-Awsat",
-       "url": "https://english.aawsat.com/node/5351835"
+       "name": "Africanews",
+       "url": "http://www.africanews.com/2026/12/13/relations-with-sahel-states-top-agenda-at-70th-ecowas-summit/"
       }
      ]
     },
     {
-     "ueberschrift": "Kuba: Regimemitglieder sollen um „sichere Passage“ bitten",
-     "text": "Nach Angaben eines US-Beamten, die Fox News wiedergibt, haben sich Mitglieder der kubanischen Führung angesichts einer drohenden US-Intervention an Trump gewandt. Eine unabhängige Bestätigung liegt nicht vor.",
+     "ueberschrift": "USA: Neue Regeln für Ermittlungen gegen ICE-Beamte",
+     "text": "Das US-Heimatschutzministerium hat neue Richtlinien für die Untersuchung von Vorfällen erlassen, bei denen Menschen durch Einsätze der Einwanderungsbehörde schwer verletzt oder getötet werden. Kritiker sorgen sich um die Transparenz.",
      "quellen": [
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat"
+       "name": "Clarín",
+       "url": "https://www.clarin.com/estados-unidos/gobierno-trump-da-ice-prioridad-investigar-tiroteos-protagonizados-propios-agentes_0_uxVbuzO43m.html"
       }
      ]
     }
@@ -280,26 +264,26 @@
    "rubrik": "Konflikte & Krieg",
    "meldungen": [
     {
-     "ueberschrift": "Huthis greifen erneut Saudi-Arabien an",
-     "text": "Die jemenitischen Huthis haben nach eigenen Angaben eine Reihe von Angriffen auf Energieanlagen in Saudi-Arabien ausgeführt. Die saudische Luftabwehr fing nach offiziellen Angaben zwei ballistische Raketen in Richtung Riad sowie Drohnen ab. Zuvor waren bei einem Huthi-Angriff auf die Küstenwache in Aden vier Menschen getötet worden.",
+     "ueberschrift": "Gaza: Baby aus Leib der getöteten Mutter gerettet",
+     "text": "Ärzte in Gaza haben ein Baby per Notkaiserschnitt entbunden, nachdem seine Eltern bei einem israelischen Luftangriff getötet worden waren. Das Neugeborene ist in kritischem Zustand.",
      "quellen": [
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men"
+       "name": "Sky News",
+       "url": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246"
       },
       {
-       "name": "Saudi Gazette",
-       "url": "https://saudigazette.com.sa/article/666914/saudi-arabia/saudi-air-defenses-intercept-houthi-missiles-drones-launched-toward-riyadh-western-region"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/ausland/gazastreifen-foetus-aus-bauch-von-getoeteter-mutter-gerettet-a-8bdd5b0a-c859-4aab-afdd-05d7a0c2a52c#ref=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Türkei soll Trump von Iran-Einmarsch abgeraten haben",
-     "text": "Laut Financial Times, zitiert von Hürriyet Daily News, drängte Ankara die US-Regierung, Pläne für einen Bodenvorstoß in den Iran fallen zu lassen.",
+     "ueberschrift": "Indonesien: Militärhubschrauber abgestürzt",
+     "text": "In einem hügeligen Gebiet bei Bandung auf Java ist ein Militärhubschrauber mit sieben Soldaten an Bord abgestürzt. Sechs Insassen kamen ums Leben, einer wurde verletzt.",
      "quellen": [
       {
-       "name": "Hürriyet Daily News",
-       "url": "https://www.hurriyetdailynews.com/ankara-pressed-trump-to-drop-plans-for-iran-incursion-ft-reports-230459"
+       "name": "NDTV",
+       "url": "https://www.ndtv.com/world-news/6-killed-1-injured-after-military-helicopter-crashes-in-indonesia-12458356#publisher=newsstand"
       }
      ]
     }
@@ -309,61 +293,70 @@
    "rubrik": "Wirtschaft & Finanzen",
    "meldungen": [
     {
-     "ueberschrift": "Netflix kauft US-Rechte an zwei Fußball-WMs",
-     "text": "Der Streamingdienst hat sich die US-Medienrechte an den Männer-Weltmeisterschaften 2030 und 2034 gesichert und dabei Fox Sports überboten. Kritiker befürchten, dass Live-Sport hinter Bezahlschranken für viele Fans zu teuer wird.",
+     "ueberschrift": "Kanada und Indien: Handelspakt plus Verteidigungskooperation",
+     "text": "Neben dem Freihandelsabkommen, das Zölle auf über 95 Prozent des Handels senkt, vereinbarten Mark Carney und Narendra Modi auch Zusammenarbeit bei Verteidigung und Terrorismusbekämpfung. Indien unterstützt zudem eine stärkere Rolle Kanadas im Indopazifik.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms-a-d958325d-e552-463d-a405-1c01f78c5222#ref=rss"
+       "name": "The Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/"
       },
       {
-       "name": "Tempo",
-       "url": "https://en.tempo.co/read/2125526/netflix-secures-us-media-rights-for-2030-2034-fifa-world-cups"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Einkaufen ohne Personal: Smart Stores im Kommen",
-     "text": "Automatisierte Läden, die rund um die Uhr ohne Verkaufspersonal öffnen, gewinnen an Bedeutung – besonders für die Nahversorgung auf dem Land, wie ZDFheute beleuchtet.",
-     "quellen": [
-      {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/wirtschaft/einkaufen-supermarkt-alternative-smart-store-automatenladen-nahversorgung-100.html"
+       "name": "The Hindu",
+       "url": "https://www.thehindu.com/news/national/modi-says-india-canada-to-work-together-against-terrorism-backs-ottawas-indo-pacific-role/article71809019.ece"
       }
      ]
     }
    ]
   },
   {
-   "rubrik": "Wissenschaft & Technik",
+   "rubrik": "KI",
    "meldungen": [
     {
-     "ueberschrift": "Hackerangriff auf britische Atomenergiebehörde",
-     "text": "In einer britischen Kernforschungseinrichtung hält ein IT-Vorfall weiter an. Die Betriebsstätten selbst seien sicher, heißt es.",
+     "ueberschrift": "Vance: Arbeiter sollen vom KI-Boom profitieren",
+     "text": "Vor Chefs von Konzernen wie IBM, Anthropic und JPMorgan forderte US-Vizepräsident JD Vance, Beschäftigte über gute Löhne am Wohlstand durch künstliche Intelligenz zu beteiligen. Andernfalls drohe in den USA ein Umschwung zum Sozialismus, bis hin zu einer Revolution.",
      "quellen": [
       {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits"
+      },
+      {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/netzwelt/netzpolitik/grossbritannien-atomenergiebehoerde-meldet-hackerangriff-a-4fe06459-5a4a-4b0a-bbdd-4f13a6ce8c37#ref=rss"
+       "url": "https://www.spiegel.de/ausland/us-vizepraesident-vance-ruft-in-rede-ende-des-globalismus-aus-und-warnt-vor-einer-revolution-a-a904b05b-6d95-41b7-84a3-1064e79f4fce#ref=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Cybervorfälle bei mehreren Fluggesellschaften",
-     "text": "Mehrere Airlines sind Ziel von Cyberangriffen geworden, berichtete die tagesschau.",
+     "ueberschrift": "G20 mit KI-Schwerpunkt – Handelsstreit überschattet",
+     "text": "Kanadische Medien beschreiben den Gipfel in Miami als stark auf künstliche Intelligenz ausgerichtet. Für Premier Carney drohen die Handelsspannungen mit den USA das Thema jedoch zu überlagern.",
+     "quellen": [
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12190310/carney-in-miami-g20-ai-summit/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Unwetter & Klima",
+   "meldungen": [
+    {
+     "ueberschrift": "Schnee und Glätte: Tote bei Busunfall auf der A24",
+     "text": "Winterwetter hat vor allem im Norden Deutschlands zu schweren Unfällen geführt. Bei einem Busunglück auf der A24 starben zwei Menschen, viele wurden verletzt. Für den Nordosten warnen Meteorologen vor weiterem Schneefall.",
      "quellen": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700288.html"
+       "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Trump will Cyberabwehr gegen KI-Bedrohungen stärken",
-     "text": "Der US-Präsident hat ein Memorandum unterzeichnet, das die Cybersicherheit der USA gegen Bedrohungen durch Künstliche Intelligenz verbessern soll.",
+     "ueberschrift": "Europa bereitet Bevölkerung auf Notlagen vor",
+     "text": "Klimawandel und der Krieg in der Ukraine veranlassen mehrere europäische Regierungen, ihre Bürger gezielt auf Krisensituationen vorzubereiten, berichtet der brasilianische Sender Globo.",
      "quellen": [
       {
-       "name": "Anadolu Ajansı",
-       "url": "https://www.aa.com.tr/en/americas/trump-signs-memorandum-to-strengthen-us-cybersecurity-against-ai-threats/4156502"
+       "name": "G1 (Globo)",
+       "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/mudancas-climaticas-e-guerra-na-ucrania-levam-governos-de-paises-europeus-a-preparar-populacao-para-situacoes-de-emergencia.ghtml"
       }
      ]
     }
@@ -373,16 +366,26 @@
    "rubrik": "Justiz & Kriminalität",
    "meldungen": [
     {
-     "ueberschrift": "Milwaukee: tödlicher Angriff auf Moschee",
-     "text": "Ein 19-Jähriger mit Schutzweste, auf der ein Hakenkreuz prangte, hat vor einem islamischen Zentrum in Milwaukee einen Menschen erschossen und einen weiteren verletzt; die Tat streamte er offenbar live. Der Angreifer starb durch Gegenfeuer. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
+     "ueberschrift": "Wien: Polizei erschießt Angreifer",
+     "text": "Ein 22-Jähriger soll in Wien Passanten und einen Polizeihund attackiert haben; sieben Menschen wurden verletzt. Bei der Festnahme erschoss ein Polizist den Mann.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/panorama/wien-sieben-personen-verletzt-polizei-erschiesst-mutmasslichen-angreifer-a-28c2ab6d-93ce-4f6f-b38b-559925fbbbc8#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "USA: Kundgebungen für getöteten chinesischen Koch",
+     "text": "In rund 100 US-Städten erinnerten Tausende an Jie Cai „Jacky“ Liang, einen chinesischen Einwanderer, der nach einem Angriff von Jugendlichen in der New Yorker U-Bahn starb. Seine Familie ist inzwischen in den USA eingetroffen.",
+     "quellen": [
+      {
+       "name": "Times of India",
+       "url": "https://timesofindia.indiatimes.com/world/us/we-are-jacky-rallies-across-100-us-cities-honour-chinese-chef-killed-in-subway-attack/articleshow/136692821.cms"
       },
       {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+       "name": "Sky News",
+       "url": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244"
       }
      ]
     }
@@ -392,44 +395,42 @@
    "rubrik": "Sport",
    "meldungen": [
     {
-     "ueberschrift": "Joshua schlägt Fury in zähem Duell",
-     "text": "Im mit Spannung erwarteten britischen Schwergewichtsduell in Cardiff besiegte Anthony Joshua Tyson Fury nach zwölf Runden durch Mehrheitsentscheidung und wurde zum dritten Mal Weltmeister (WBA-„Super“). Das Publikum quittierte den ereignisarmen Kampf mit Buhrufen.",
+     "ueberschrift": "Victoria Carl gewinnt nach Dopingsperre in Davos",
+     "text": "Nach 18 Monaten Sperre feierte die Langlauf-Olympiasiegerin im neuen Heat-Massenstart den zweiten Weltcupsieg ihrer Karriere, vor der Schwedin Linn Svahn. Im Ziel flossen Tränen.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/sport/Peinlich-scheue-Box-Giganten-bringen-ganzes-Stadion-gegen-sich-auf-id31638347.html"
-      },
-      {
-       "name": "Africanews",
-       "url": "http://www.africanews.com/2026/12/12/anthony-joshua-beats-tyson-fury-to-claim-wba-super-heavyweight-title/"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/sport/wintersport/langlauf-victoria-carl-weltcupsieg-dopingsperre-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Darts-WM: Beau Greaves schreibt Geschichte",
-     "text": "Die 22-jährige Engländerin besiegte im Alexandra Palace James Wade glatt mit 3:0 und ist erst die zweite Frau, die ein Spiel bei der PDC-Weltmeisterschaft gewinnt. Auch Gabriel Clemens erreichte Runde zwei.",
+     "ueberschrift": "Bob: Friedrich mit Sieg-Hattrick in Innsbruck",
+     "text": "Bobpilot Friedrich hat in Innsbruck seinen dritten Sieg in Folge perfekt gemacht.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/sport/Nach-sieben-Jahren-gewinnt-wieder-eine-Frau-bei-der-Darts-WM-id31639874.html"
-      },
-      {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/sport/darts-wm-gabriel-clemens-mal-cuming-100.html"
+       "name": "tagesschau",
+       "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Gladbach bleibt Letzter",
-     "text": "Trotz zweimaliger Führung und eines spektakulären Tores von Wael Mohya kam Borussia Mönchengladbach gegen Eintracht Frankfurt nur zu einem 2:2. In England traten Liverpool und Manchester City als Arsenal-Verfolger auf der Stelle.",
+     "ueberschrift": "Rom-Derby von Mussolini-Chören überschattet",
+     "text": "Tabellenführer Lazio gewann das brisante Stadtderby gegen AS Rom, obwohl Papst Leo zuvor zu Fairness gemahnt hatte. Als der Name des Mussolini-Urenkels im Lazio-Kader ertönte, kam es zu faschistischen und antisemitischen Gesängen.",
      "quellen": [
       {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-borussia-moenchengladbach-eintracht-frankfurt-tore-ergebnis-100.html"
-      },
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/sport/fussball/serie-a-derby-zwischen-lazio-und-as-rom-wird-von-mussolini-choeren-und-antisemitismus-ueberschattet-a-a75a1b82-ee8d-4ff7-95c7-d4a404a51665#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "BVB trauert um Theo Redder",
+     "text": "Der frühere Dortmunder Spieler, mit dem BVB Meister, Pokalsieger und Europapokalsieger, ist im Alter von 85 Jahren gestorben.",
+     "quellen": [
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/sport/fussball/Wirtz-und-Liverpool-kassieren-naechsten-Nackenschlag-id31639785.html"
+       "url": "https://www.n-tv.de/sport/fussball/Borussia-Dortmund-trauert-um-Theo-Redder-id31641230.html"
       }
      ]
     }
@@ -439,22 +440,36 @@
    "rubrik": "Kultur",
    "meldungen": [
     {
-     "ueberschrift": "Beethoven gegen die Dunkelheit in Kiew",
-     "text": "Trotz Angriffen, Stromausfällen und Kälte spielt der deutsch-usbekische Pianist Nuron Mukumi in Kiew Beethoven – er will den Menschen Freude und Kraft schenken.",
+     "ueberschrift": "„Colt für alle Fälle“-Star Lee Majors gestorben",
+     "text": "Der US-Schauspieler, bekannt als Stuntman Colt Seavers und als „Sechs-Millionen-Dollar-Mann“, ist mit 87 Jahren gestorben. In den 1970er- und 80er-Jahren gehörte er zu den größten Fernsehstars der USA.",
      "quellen": [
       {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/video/heute-journal/thurau-pianist-kiew-100.html"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/panorama/lee-majors-ein-colt-fuer-alle-faelle-star-ist-tot-a-db96c0b0-6dc2-4a24-a105-667e801e0edb#ref=rss"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/entertainment/article/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87/"
       }
      ]
     },
     {
-     "ueberschrift": "ZDF-Nachrichten im neuen Studio",
-     "text": "Nach zwölf Jahren präsentiert das ZDF seine Nachrichten in neuem Design und aus einem neuen Studio.",
+     "ueberschrift": "Kinos wollen lockerere Altersfreigaben",
+     "text": "Deutsche Kinobetreiber fordern, Eltern mehr Verantwortung bei der Frage zu geben, welche Filme ihre Kinder sehen dürfen.",
      "quellen": [
       {
-       "name": "ZDFheute",
-       "url": "https://3d.zdf.de/nachrichten-studio-design/"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/kultur/kino/kinos-fordern-lockerung-der-altersfreigaben-a-e899bcb6-d2fe-4039-814a-77ea27fce17d#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Ärger um „Beast Games“-Dreh im Kolosseum",
+     "text": "Dass ein Internetstar seine Show im römischen Kolosseum drehen will, stößt bei italienischen Politikern auf Empörung – sie sehen das Denkmal beschmutzt.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/netzwelt/web/beast-games-aerger-um-den-dreh-im-kolosseum-in-rom-a-35ce6cb2-1695-4e0f-8620-0503a0220b79#ref=rss"
       }
      ]
     }
@@ -464,44 +479,36 @@
    "rubrik": "Panorama",
    "meldungen": [
     {
-     "ueberschrift": "Ältester Mensch der Welt mit 117 Jahren gestorben",
-     "text": "Die Britin Ethel Caterham ist im Alter von 117 Jahren und 111 Tagen in ihrem Pflegeheim gestorben. Sie fuhr bis zu ihrem 100. Geburtstag Auto und war die letzte lebende Untertanin König Edwards VII. Der Titel geht nun an eine Person in den USA.",
+     "ueberschrift": "Entlaufener Tiger in Indien lebend gefangen",
+     "text": "Acht Tage lang suchten rund 300 Menschen mit Drohnen, Spürhunden und Elefanten nach Tiger „T-37“, Schulen blieben geschlossen. Ein Gericht hatte den Abschuss untersagt – nun ist das Tier lebend eingefangen.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/panorama/ethel-caterham-aeltester-lebender-mensch-der-welt-gestorben-a-6f5cf4c6-caaa-4268-9c49-d133a2429984#ref=rss"
-      },
-      {
-       "name": "The Mainichi",
-       "url": "https://mainichi.jp/english/articles/20261213/p2g/00m/0in/005000c"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/panorama/Entlaufener-Tiger-in-Indien-mit-Drohnen-und-Elefanten-aufgespuert-id31641151.html"
       }
      ]
     },
     {
-     "ueberschrift": "Japan trauert um Affenbaby Punch",
-     "text": "Hunderte Fans versammelten sich in einem japanischen Zoo, um sich von dem jungen Makaken Punch zu verabschieden, der mit seinem unzertrennlichen Orang-Utan-Plüschtier weltweit berühmt geworden war.",
+     "ueberschrift": "McAdenville: Eine Stadt als Lichtermeer",
+     "text": "Der kleine Ort in North Carolina verwandelt sich jedes Jahr zur Adventszeit in ein Weihnachtslichtermeer und lockt Hunderttausende Besucher an.",
      "quellen": [
       {
-       "name": "Sydney Morning Herald",
-       "url": "https://www.smh.com.au/world/asia/tearful-fans-of-punch-the-monkey-pay-tribute-20261212-p61lz1.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      },
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Reutlingen: Teddybären vom Weihnachtsmarkt gestohlen",
+     "text": "Unbekannte haben erneut Kuscheltiere von einem Torbogen des Reutlinger Weihnachtsmarkts entwendet – bereits der zweite Fall binnen weniger Wochen.",
+     "quellen": [
       {
-       "name": "eNCA",
-       "url": "https://www.enca.com/lifestyle/tearful-fans-mourn-death-japans-beloved-monkey-punch"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/panorama/justiz/reutlingen-teddybaeren-vom-weihnachtsmarkt-gestohlen-schon-wieder-a-7c2535bc-7d24-4ec6-b3bc-91f017f0605b#ref=rss"
       }
      ]
     }
    ]
   }
- ],
- "geschichte": {
-  "jahr": 1916,
-  "titel": "Der Tag, an dem die Berge Tausende Soldaten begruben",
-  "text": "Mitten im Ersten Weltkrieg verlief eine der unwirtlichsten Fronten der Geschichte durch die Südalpen: Im heutigen Trentino-Südtirol standen sich Österreich-Ungarn und Italien im Hochgebirge gegenüber. Soldaten hausten in Stellungen und Baracken auf Graten und Gipfeln, wo nicht nur der Feind, sondern auch Kälte und Schnee tödlich waren.\n\nAm 13. Dezember 1916 schlug die Natur zu. Nach heftigen Schneefällen lösten sich an diesem einen Tag Dutzende Lawinen und rissen mehrere Tausend Soldaten in den Tod. Besonders schwer traf es österreichische Truppen an der Marmolata, dem höchsten Berg der Dolomiten.\n\nLange blieb die Katastrophe im Schatten der großen Schlachten. Erst 2016, hundert Jahre später, rekonstruierten Klimaforscher und Historiker der Universität Bern die Ereignisse. Ihr Fazit: Die Lawinen vom 13. Dezember 1916 zählen zu den schlimmsten wetterbedingten Katastrophen, die Europa je erlebt hat. Die Geschichte erinnert daran, dass Krieg im Gebirge auch ein Kampf gegen die Elemente war – und dass Lawinengefahr bis heute über Leben und Tod in den Alpen entscheiden kann.",
-  "bild": "https://upload.wikimedia.org/wikipedia/commons/2/27/Italian_Front_1915-1917.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "quelle": {
-   "name": "Wikipedia: Lawinenkatastrophe vom 13. Dezember 1916",
-   "url": "https://de.wikipedia.org/wiki/Lawinenkatastrophe_vom_13._Dezember_1916"
-  }
- }
+ ]
 }
