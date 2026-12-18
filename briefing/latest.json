@@ -1,191 +1,190 @@
 {
- "datum": "2026-12-17",
- "titel": "Nach dem G20-Gipfel: Streit um die Ukraine, Annäherung zwischen Washington und Peking",
- "einleitung": "Der G20-Gipfel in Miami ist vorbei, doch sein Nachhall bestimmt die Nachrichtenlage weltweit: US-Präsident Trump spricht der Ukraine den Friedenswillen ab, während Russland und Kyjiw zugleich den größten Gefangenenaustausch des Krieges vollziehen. Mit China sucht Trump demonstrativ die Nähe, Europa dagegen geht auf Distanz. Dazu kommen tote UN-Blauhelme in Syrien, ein wachsender Skandal um Nvidia-Chef Jensen Huang und eine Führungskrise bei den Vereinten Nationen.",
+ "datum": "2026-12-18",
+ "titel": "Trumps Niederlage im Kongress, Europas Machtworte",
+ "einleitung": "Washington dominiert den Morgen: Der Kongress stellt sich im Epstein-Streit mit großer Mehrheit gegen Präsident Trump, und die Nvidia-Affäre entzweit dessen Kabinett. Europa setzt eigene Akzente – mit einer Rekordstrafe gegen TikTok, neuer Rückendeckung für Kiew und einer britischen Verfassungsreform, die ein 700 Jahre altes Oberhaus abschaffen soll.",
  "lesezeit": 11,
- "basis": "2.555 Meldungen von 67 Sendern aus 19 Ländern, der EU und der Afrikanischen Union",
- "erstellt": "2026-12-17T06:07:15+01:00",
+ "basis": "3.365 Meldungen von 67 Sendern aus 20 Ländern, EU und Afrikanischer Union",
+ "erstellt": "2026-12-18T06:14:51+01:00",
  "top": [
   {
-   "ueberschrift": "G20-Gipfel endet ohne Wort zur Ukraine – Trump legt sich mit Selenskyj an",
+   "ueberschrift": "Epstein-Akten: Kongress überstimmt Trumps Veto mit breiter Mehrheit",
    "absaetze": [
-    "Der Gipfel der führenden Industrie- und Schwellenländer in Miami ist mit einer Abschlusserklärung zu Ende gegangen, die weder den Ukraine-Krieg noch den Klimaschutz erwähnt. Dabei hat der Krieg nach Darstellung der Deutschen Welle die Beratungen hinter den Kulissen beherrscht. Gastgeber Donald Trump zeigte sich zum Abschluss sehr zufrieden mit dem Treffen.",
-    "Für Aufsehen sorgten Trumps Aussagen zum Ukraine-Krieg: Kremlchef Putin wolle eine Einigung, der ukrainische Präsident Selenskyj dagegen nicht. Nach Berichten des Corriere della Sera begründete Trump das unter anderem mit den hohen Geldsummen, die Kyjiw aus Europa erhalte. Zudem legte er Selenskyj nahe, sich einer Wahl zu stellen. Selenskyj wies das als Unsinn zurück und warf Trump beim EU-Gipfel in Brüssel vor, sich auf die Seite Moskaus zu stellen – das sei keine Vermittlung mehr. In einem Interview zeigte er sich nach n-tv-Angaben unter einer Bedingung zum Rücktritt bereit.",
-    "Auch Frankreichs Präsident Macron widersprach Trump deutlich und sagte der Ukraine weitere Abfangraketen für die Luftabwehr zu. Zum Ende des Gipfels attackierte Trump außerdem eine CNN-Reporterin, die ihn auf Korruptionsvorwürfe angesprochen hatte, und äußerte sich laut Spiegel abfällig über Deutschland. Brasiliens Präsident Lula mahnte nach dem Treffen, kein Land solle nach Vorherrschaft über andere streben. Der nächste große Termin steht schon fest: 2030 richtet Saudi-Arabien den G20-Gipfel aus.",
-    "Der Gipfel zeigt, wie tief der Graben zwischen Washington und seinen europäischen Partnern in der Ukraine-Frage inzwischen ist. Der Europäische Rat erklärte nach seinem Brüsseler Treffen, über die Sicherheit des Kontinents könne nicht ohne die EU-Staaten verhandelt werden."
+    "Der US-Kongress hat Präsident Donald Trump im Streit um die Epstein-Akten eine schwere Niederlage zugefügt. Trump hatte am Mittwoch wenige Minuten vor Ablauf der Frist sein Veto gegen ein Gesetz eingelegt, das das Justizministerium zur Freigabe weiterer Unterlagen über den verstorbenen Sexualstraftäter Jeffrey Epstein verpflichtet. Nur gut einen Tag später überstimmten erst das Repräsentantenhaus und dann auch der Senat das Veto. Damit tritt das Gesetz in Kraft, die Regierung muss weitere Akten herausgeben.",
+    "Trump hatte das Gesetz als offenkundig verfassungswidrig bezeichnet und erklärt, es bringe keine zusätzliche Transparenz; die Akten seien Schnee von gestern. Nach der Abstimmung betonte er, er habe nichts zu verbergen. Unmittelbar nachdem das Gesetz rechtskräftig wurde, reichten Überlebende von Epsteins Missbrauch Klage gegen das Justizministerium und Justizminister Todd Blanche ein.",
+    "Bemerkenswert ist das Ausmaß der Abweichung in Trumps eigener Partei: Laut Spiegel stimmten 204 republikanische Abgeordnete gegen den Präsidenten, im Senat folgte ihm nur noch ein einziger Senator. Ein Veto zu überstimmen braucht in beiden Kammern eine Zweidrittelmehrheit – das gelingt selten. Der Corriere della Sera spricht von der schwersten Niederlage eines republikanischen Präsidenten seit 95 Jahren."
    ],
-   "perspektiven": "Deutsche Sender betonen das Zerwürfnis zwischen Trump und Selenskyj, Le Figaro sieht Trump so isoliert wie nie gegenüber Europäern und China. Die australische SMH kontrastiert eine Feier mit Russlands Außenminister Lawrow in Mar-a-Lago mit ukrainischen Demonstranten am Straßenrand; die staatliche türkische Agentur Anadolu stellt Selenskyjs Dank an die Unterstützer in den Vordergrund.",
+   "perspektiven": "Deutsche Sender sprechen von einer „Schlappe“ oder „Klatsche“ für Trump, der Spiegel sieht einen beschleunigten Machtverfall. Fox News stellte Trumps Argument der Verfassungswidrigkeit in den Vordergrund, während die staatliche türkische Agentur Anadolu und die russische Agentur Interfax vor allem die Klagen der Opfer hervorhoben.",
    "quellen": [
-    {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-xml-mrss"
-    },
     {
      "name": "tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1702442.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html"
     },
     {
      "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-trump-attackiert-selenskyj-und-cnn-reporterin-a-6347f348-a35e-4c10-8255-d65184d3246f#ref=rss"
+     "url": "https://www.spiegel.de/ausland/donald-trump-hat-sich-selbst-blamiert-und-nun-hat-er-gleich-drei-probleme-a-16b7907f-0369-408f-afba-108e5facf049#ref=rss"
     },
     {
-     "name": "Corriere della Sera",
-     "url": "https://www.corriere.it/esteri/26_dicembre_16/g20-trump-putin-vuole-l-accordo-zelensky-no-perche-ha-tanti-soldi-dall-europa-033e9660-24e1-4a51-a5f3-51aa3c81cxlk.shtml"
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/node/5353443"
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/en/americas/epstein-survivors-sue-doj-after-congress-overrides-trumps-veto-of-files-bill/4163300"
     }
    ]
   },
   {
-   "ueberschrift": "Größter Gefangenenaustausch des Krieges: Russland und Ukraine lassen Tausende frei",
+   "ueberschrift": "Nvidia-Affäre: Handelsminister Lutnick weist im Senat jede Schuld von sich",
    "absaetze": [
-    "Russland und die Ukraine haben in Belarus mit dem umfangreichsten Gefangenenaustausch seit Beginn des Krieges begonnen. Am ersten Tag kamen auf beiden Seiten jeweils 500 Kriegsgefangene frei, inzwischen läuft die zweite Etappe. Nach Angaben von Euronews sind insgesamt 3.404 Freilassungen geplant. Das erste Flugzeug mit ukrainischen Gefangenen landete laut der belarussischen Staatsagentur BelTA am Flughafen Gomel.",
-    "Überwacht wurde der Austausch von den US-Gesandten Jared Kushner und Steve Witkoff, die eigens nach Belarus gereist waren. Sie werteten ihn als Durchbruch für die von den USA geführten Friedensbemühungen. Präsident Trump sprach von einem schönen Tag für beide Länder und dankte Putin wie Selenskyj. Auch EU-Ratspräsident António Costa begrüßte den Austausch, kündigte aber zugleich an, den wirtschaftlichen Druck auf Russland weiter zu erhöhen.",
-    "Der Austausch ist die bislang greifbarste Folge der amerikanischen Vermittlung im fast fünf Jahre dauernden Krieg. Für viele ukrainische Familien, die seit Langem auf Nachricht von Angehörigen warten, ist er ein Hoffnungszeichen – ein Waffenstillstand ist damit allerdings nicht verbunden."
+    "Wie konnten Hochleistungschips von Nvidia trotz Exportverbots nach China gelangen? Diese Frage musste US-Handelsminister Howard Lutnick am Donnerstag unter Eid vor einem Senatsausschuss beantworten. In der hitzigen Anhörung wies er den Vorwurf zurück, bei der nationalen Sicherheit zu nachgiebig gewesen zu sein, und lehnte Rücktrittsforderungen ab. Die chinesische Geschäftsfrau Alice Huang werde „sehr bald“ angeklagt, kündigte er an.",
+    "Die Affäre hat sich zu einem offenen Streit innerhalb der Regierung entwickelt: Finanzminister Scott Bessent hatte Lutnick Vorwürfe gemacht, auch mit Justizminister Blanche geriet der Handelsminister öffentlich aneinander. Senatoren beider Parteien befragten ihn scharf, unter anderem zu familiären Verbindungen.",
+    "An der Börse wirkte die Anhörung als Entlastung: Weil Lutnick es für unwahrscheinlich hielt, dass Nvidia-Chips direkt nach China gingen, legten Tech-Aktien nach NBC-Angaben rund 1,5 Billionen Dollar an Wert zu; die Nvidia-Aktie stieg um etwa acht Prozent. Parallel stellte die Polizei in Kalifornien nach einer Verfolgungsjagd gestohlene Nvidia-Chips im Wert von rund 200 Millionen Dollar in einem Sattelzug sicher – ein Hinweis darauf, wie begehrt die Prozessoren inzwischen sind."
    ],
-   "perspektiven": "Die russische Agentur Interfax hebt Costas Lob hervor, erwähnt aber auch seine Ankündigung weiterer Sanktionen. Der südafrikanische Sender eNCA rückt die wartenden ukrainischen Familien in den Mittelpunkt, US-Sender vor allem die Rolle von Kushner und Witkoff.",
+   "perspektiven": "US- und britische Medien betonen die parteiübergreifende Wut der Senatoren, die South China Morning Post erklärt ihren Lesern die Anhörung in „fünf Erkenntnissen“. Die brasilianische Globo spricht von einem Spionageskandal, Interfax berichtet nüchtern über Lutnicks Zurückweisung der Vorwürfe.",
    "quellen": [
     {
-     "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/ukraine-krieg-russland-und-ukraine-tauschen-tausende-gefangene-in-belarus-aus-a-159bd86d-4820-43ff-8b4a-cf82eaa0ef4c#ref=rss"
-    },
-    {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/12/16/russia-and-ukraine-exchange-1000-prisoners-in-largest-swap-of-nearly-five-year-war/"
-    },
-    {
-     "name": "The Moscow Times",
-     "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned"
-    },
-    {
-     "name": "Interfax",
-     "url": "https://www.interfax.ru/world/1136124"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Trump und Xi: Mehr Chips für China, Signale zu Taiwan",
-   "absaetze": [
-    "Am Rande des G20-Gipfels haben Donald Trump und Chinas Staatschef Xi Jinping zu Abend gegessen. Nach der Darstellung chinesischer Staatsmedien sagte Trump dabei zu, mehr Halbleiter nach China zu exportieren und bei Chips zusammenzuarbeiten. Außerdem unterstützten die USA laut Peking keine Aktionen der taiwanischen Führung. Das Weiße Haus veröffentlichte nach ABC-Angaben zunächst keine eigene Zusammenfassung des Treffens.",
-    "Xi sprach von einem historischen Jahr für die Beziehungen beider Länder – nie zuvor haben sich ein chinesischer Machthaber und ein US-Präsident in einem Jahr so oft getroffen. Bei der Regulierung künstlicher Intelligenz machte Trump die Haltung der USA ausdrücklich von China abhängig; Le Monde zufolge will er Regeln allein oder mit den aus seiner Sicht wahren Führungsmächten wie China setzen.",
-    "Die Zusagen stehen im Gegensatz zum US-Kongress, der die Exportbeschränkungen für Chips eigentlich verschärfen will. An der Wall Street sorgten die Berichte für Kauflaune bei Technologiewerten. Für Europa und Taiwan bedeutet die Annäherung neue Unsicherheit über den Kurs Washingtons."
-   ],
-   "perspektiven": "Fast alle Sender stützen sich auf die chinesische Darstellung, da Washington schwieg; der Spiegel analysiert, Xi beherrsche das Spiel besser als Trump. Die mexikanische Zeitung El Financiero fragt, ob beide Seiten nun Frieden schließen.",
-   "quellen": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
-    },
-    {
-     "name": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/"
-    },
-    {
-     "name": "ABC News (Australien)",
-     "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html"
     },
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
     },
     {
-     "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht-a-9835352d-c36a-4e7a-bad5-2c25050d5404#ref=rss"
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/california-police-chase-uncovers-200-million-of-stolen-nvidia-chips"
     }
    ]
   },
   {
-   "ueberschrift": "Israelischer Beschuss tötet UN-Blauhelme in Syrien",
+   "ueberschrift": "Rekordstrafe: EU verhängt 1,9 Milliarden Euro gegen TikTok wegen Suchtdesign",
    "absaetze": [
-    "Im Südwesten Syriens hat ein israelisches Artilleriegeschoss eine Einrichtung der Vereinten Nationen getroffen. Dabei wurden nepalesische Blauhelmsoldaten getötet und weitere verletzt. Die Angaben zur Zahl der Toten gehen auseinander: Deutsche Sender und die BBC berichten von vier Toten, andere Medien von zwei oder drei.",
-    "Die israelische Armee spricht von einem unbeabsichtigten Treffer und kündigte eine Untersuchung an, ebenso der neue Regierungschef Gadi Eisenkot, der erst wenige Tage zuvor Benjamin Netanjahu als Ministerpräsident abgelöst hatte. Syrien verurteilte den Vorfall als offenen Angriff und Bruch des Völkerrechts. Indien, das selbst Soldaten in der Mission stellt, forderte eine Untersuchung und dass die Verantwortlichen zur Rechenschaft gezogen werden; die indischen Soldaten blieben unversehrt.",
-    "Der Vorfall ereignete sich in einem von israelischen Truppen besetzten Gebiet im Süden Syriens. Nach einem von Anadolu zitierten Bericht hatten die USA Israel zuvor mehrfach aufgefordert, seine Einsätze dort zurückzufahren."
+    "Die EU-Kommission hat gegen die chinesische Videoplattform TikTok eine Geldbuße von rund 1,9 Milliarden Euro verhängt – eine Rekordsumme. Brüssel wirft dem Netzwerk ein süchtig machendes Design vor, das Wohlbefinden und Gesundheit der Nutzer gefährde. Im Visier steht unter anderem das endlose Scrollen; mehrere Medien zitieren den Vergleich mit einem Spielautomaten.",
+    "TikTok muss die suchtfördernden Elemente nun entfernen. Legt das Unternehmen bis Mai keinen Aktionsplan vor, drohen laut Deutscher Welle zusätzliche Zwangsgelder in Millionenhöhe – pro Tag. Das Verfahren läuft nach dem Gesetz über digitale Dienste (DSA), mit dem die EU große Plattformen zu mehr Verantwortung für ihre Nutzer verpflichtet; besonders der Schutz Minderjähriger spielt dabei eine Rolle.",
+    "Die Entscheidung ist ein Signal an die gesamte Branche, denn Funktionen wie Endlos-Feeds gehören bei vielen sozialen Netzwerken zum Geschäftsmodell. Kritiker bezweifeln allerdings, dass selbst eine Strafe in dieser Höhe genug Druck für echte Änderungen erzeugt."
    ],
-   "perspektiven": "Westliche Sender übernehmen meist Israels Wort vom Versehen in Anführungszeichen; die regierungsnahe türkische Daily Sabah stellt die syrische Verurteilung in den Vordergrund, indische Medien die Sicherheit der eigenen Soldaten.",
+   "perspektiven": "Weltweit wurde die Strafe in Landeswährung umgerechnet – von 38 Milliarden Rand in Südafrika bis zu rund 3 Milliarden australischen Dollar. Die italienische Rai betonte den Jugendschutz, Africanews hob hervor, dass es sich um einen chinesischen Konzern handelt.",
+   "quellen": [
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/tiktok-milliardenstrafe-suchtgefahr-100.html"
+    },
+    {
+     "name": "Sydney Morning Herald",
+     "url": "https://www.smh.com.au/business/companies/like-a-slot-machine-tiktok-fined-3-billion-by-eu-over-addictive-design-20261218-p61nfd.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+    },
+    {
+     "name": "Rai News",
+     "url": "https://www.rainews.it/articoli/2026/12/social-tiktok-maxi-multa-da-1-91-miliardi-ue-nel-mirino-lo-scroll-infinito-minori-restrizioni-piattaforme-social-43795f51-6679-4072-b7fe-2ee577a11712.html"
+    },
+    {
+     "name": "EU-Kommission (Hintergrund)",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "EU rückt näher an Kiew: Beitrittstempo, Verteidigungspakt und 22. Sanktionspaket",
+   "absaetze": [
+    "Beim Besuch von Präsident Wolodymyr Selenskyj in Brüssel hat die EU ihre Unterstützung für die Ukraine demonstrativ bekräftigt. Die Staats- und Regierungschefs einigten sich darauf, die Beitrittsverhandlungen zu beschleunigen: Gespräche über die verbleibenden Themenblöcke, darunter Umwelt und Landwirtschaft, sollen noch bis Jahresende beginnen. Ein Beitritt vor Kriegsende gilt allerdings als politisch kaum vorstellbar.",
+    "Zugleich unterzeichnete Selenskyj einen Verteidigungspakt mit der EU – kurz nachdem er von einem G20-Treffen in Miami ferngehalten worden war. Die EU beschloss außerdem ihr 22. Sanktionspaket gegen Russland: Es trifft 115 weitere Firmen und Personen aus dem Umfeld der Rüstungsindustrie, darunter den Entwickler des Satellitensystems Rasswet. Russische Sportler werden von Wettkämpfen auf EU-Boden ausgeschlossen, und Russen, die an der Invasion teilgenommen haben, erhalten keine Touristenvisa mehr.",
+    "Auch außerhalb Europas gab es Zusagen: Japan versprach bei einem Online-Treffen der G7 weitere 3,5 Milliarden Dollar Hilfe. Indiens Premier Narendra Modi traf Selenskyj in Brüssel und erörterte nach indischen Medienberichten einen dreiteiligen Friedensvorschlag. Kiew wies derweil Forderungen Trumps nach Wahlen in der Ukraine zurück und forderte, Putin solle zuerst wählen lassen."
+   ],
+   "perspektiven": "Die Rai zitiert Selenskyj mit dem Satz, Trump stehe jetzt auf der Seite Russlands; europäische Medien rahmen das Treffen als Gegengewicht zu Washington. In Italien verlangt Lega-Chef Salvini dagegen einen Stopp der Waffenlieferungen bis zu den Wahlen.",
    "quellen": [
     {
      "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+    },
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/gipfel-eu-beitrittsverhandlung-ukraine-krieg-russland-100.html"
+    },
+    {
+     "name": "Politico Europe",
+     "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-signs-defense-pact-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+    },
+    {
+     "name": "The Mainichi",
+     "url": "https://mainichi.jp/english/articles/20261218/p2g/00m/0bu/004000c"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Großbritannien: Premier Burnham will das Oberhaus abschaffen",
+   "absaetze": [
+    "Der britische Premierminister Andy Burnham hat einen Zehnjahresplan für das Land vorgestellt – und darin eine Verfassungsreform von historischem Ausmaß angekündigt. Das House of Lords, eine rund 700 Jahre alte Kammer aus überwiegend auf Lebenszeit ernannten Mitgliedern, soll noch vor 2030 durch einen gewählten Senat ersetzt werden. Die neue Kammer soll die Regionen und die vier Landesteile des Vereinigten Königreichs vertreten.",
+    "Der übrige Plan setzt auf spürbare Verbesserungen im Alltag: günstigere Bahntickets, mehr Sozialwohnungen und massive öffentliche Investitionen. Laut Spiegel sollen manche Vorhaben zulasten des Klimaschutzes gehen.",
+    "Die Reform hätte weitreichende Folgen für das politische Gefüge, bis hin zu Zeremonien der Monarchie wie der Krönung. NBC berichtet, der Plan habe eine seltene Intervention von König Charles ausgelöst."
+   ],
+   "perspektiven": "Le Monde sieht den Plan zwischen „Verfassungsschock“ und besserem Alltag, der Spiegel nennt das Programm zunächst kleinteilig. Indische, kanadische und mexikanische Medien griffen vor allem die Abschaffung der 700 Jahre alten Kammer auf.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html"
+    },
+    {
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/grossbritannien-andy-burnham-plant-abschaffung-des-oberhauses-a-527cc2ec-e9a4-431e-9287-22e1fb53fff0#ref=rss"
+    },
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/royaume-uni-le-plan-a-dix-ans-d-andy-burnham-entre-choc-constitutionnel-et-amelioration-de-la-vie-quotidienne_6822616_3210.html"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Israelischer Beschuss tötet vier UN-Blauhelme in Syrien",
+   "absaetze": [
+    "Bei einem israelischen Artillerieangriff im Süden Syriens sind vier nepalesische UN-Friedenssoldaten getötet worden. Nach Angaben der israelischen Armee wurden elf weitere in ihrer Basis im Gebiet des Bergs Hermon verletzt. Israel sprach sein Beileid aus und nannte den Vorfall ein Versehen.",
+    "UN-Generalsekretär António Guterres verurteilte die Tötung scharf. Die Vereinten Nationen leiteten eine eigene Untersuchung ein und forderten Israel auf, die Ergebnisse seiner Ermittlungen offenzulegen. Nach UN-Darstellung kannte das Militär die Position des Stützpunkts.",
+    "Der Vorfall lenkt den Blick auf die israelische Militärpräsenz im Süden Syriens, die Le Monde als wachsende Besatzung beschreibt. Angriffe auf Blauhelme gelten völkerrechtlich als besonders schwerwiegend."
+   ],
+   "perspektiven": "Die staatliche türkische Agentur Anadolu und die regierungsnahe Daily Sabah betonen die Forderungen nach einer unabhängigen Untersuchung, australische und koreanische Medien stellen Israels Bedauern in den Vordergrund.",
+   "quellen": [
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/en/middle-east/un-opens-investigation-into-israeli-attack-that-killed-4-peacekeepers-in-syria/4163126"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/la-mort-de-casques-bleus-en-syrie-met-en-lumiere-l-expansion-de-l-occupation-israelienne-dans-le-sud-du-pays_6822606_3210.html"
     },
     {
      "name": "BBC News",
      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/india/two-killed-as-israeli-artillery-shell-hits-un-facility-in-syria/articleshow/136797561.cms"
-    },
-    {
-     "name": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/en/middle-east/us-repeatedly-urged-israel-to-scale-back-operations-in-southern-syria-before-deadly-shelling-of-un-facility-report/4161887"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Nvidia-Chef Huang unter Druck: weitere Affären, neue Ermittlungen",
-   "absaetze": [
-    "Der Skandal um Nvidia-Chef Jensen Huang weitet sich aus. Laut Berichten der New York Times und von Reuters hat Huang in einer vertraulichen Anhörung vor dem Geheimdienstausschuss des US-Kongresses weitere Affären mit Ausländerinnen eingeräumt, darunter mit einer Frau in Taiwan. Der Fall steht im Zusammenhang mit einer Spionageaffäre, in der auch Kontakte zu einer chinesischen Spionin eine Rolle spielen.",
-    "Huang war erst vor wenigen Wochen als Chef des KI-Konzerns wieder eingesetzt worden. Nun hat die New Yorker Generalstaatsanwältin Letitia James nach Medienberichten Ermittlungen gegen Nvidia aufgenommen – nach ABC-Angaben zivilrechtlich, nicht strafrechtlich. In Kalifornien laufen bereits Nachforschungen. Im Kern geht es darum, was das Management über die Affären wusste.",
-    "Die Nvidia-Aktie ist weiter gefallen. Präsident Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet – ein Hinweis darauf, wie zentral der Chipkonzern für den KI-Boom und die US-Börsen ist."
-   ],
-   "perspektiven": "",
-   "quellen": [
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html"
-    },
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/business/business-news/new-york-attorney-general-letitia-james-investigating-nvidia-source-sa-rcna614967"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119"
-    },
-    {
-     "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/nvidia-new-yorker-staatsanwaltschaft-ermittelt-im-spionageskandal-a-45aa9eab-1d45-4600-b6a8-b2fbdd0c1c7b#ref=rss"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "UN ohne Nachfolger: Guterres geht mit scharfer Kritik",
-   "absaetze": [
-    "Zum elften Mal seit Juli hat sich der UN-Sicherheitsrat nicht auf einen neuen Generalsekretär einigen können. Die Amtszeit von António Guterres endet am 31. Dezember – Le Monde spricht von einer beispiellosen Krise der Vereinten Nationen.",
-    "Guterres verabschiedete sich nach zehn Jahren an der Spitze der UN mit deutlicher Kritik an den USA und Russland. Er sei über den Zustand der Welt zutiefst besorgt, sagte er und verteidigte sich zugleich gegen Kritiker seiner Amtsführung.",
-    "Die Blockade bei der Nachfolge spiegelt die Lähmung des Sicherheitsrats in den großen Konflikten. Immerhin: Die UN-Vollversammlung verabschiedete erstmals seit elf Jahren per Abstimmung eine Resolution gegen die Menschenrechtsverletzungen in Nordkorea – die USA enthielten sich."
-   ],
-   "perspektiven": "",
-   "quellen": [
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/international/article/2026/12/16/l-onu-face-a-une-crise-inedite-faute-de-successeur-designe-a-antonio-guterres_6822281_3210.html"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607"
-    },
-    {
-     "name": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10972146"
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/four-un-peacekeepers-killed-syria-israel-says-accidental/rmjsr0r89"
     }
    ]
   }
@@ -195,46 +194,50 @@
    "rubrik": "Deutschland",
    "meldungen": [
     {
-     "ueberschrift": "Schwesig und Heil sollen die SPD führen",
-     "text": "SPD-Präsidium und Bundesvorstand haben neben Manuela Schwesig auch Ex-Arbeitsminister Hubertus Heil einstimmig für die künftige Doppelspitze nominiert. Viele in der Partei hoffen, dass Schwesig ein Rezept gegen die AfD findet.",
+     "ueberschrift": "Bundesrat berät über AfD-Prüfverfahren",
+     "text": "Zehn Bundesländer wollen heute im Bundesrat eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens durchsetzen. Innenminister Dobrindt schlägt stattdessen ein Expertengremium vor, Sachsens Ministerpräsident Kretschmer kündigte an, nicht zuzustimmen.",
      "quellen": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
+       "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
       },
       {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Kretschmer-haelt-nichts-vom-AfD-Pruefverfahren-id31658582.html"
       }
      ]
     },
     {
-     "ueberschrift": "Haushaltsausschuss stoppt zwei Rüstungsaufträge",
-     "text": "Der Haushaltsausschuss des Bundestages hat zwei Großaufträge für Militärfahrzeuge von Verteidigungsminister Pistorius gestoppt. Die Abgeordneten bemängeln Qualitätsprobleme und überhöhte Preise.",
+     "ueberschrift": "Wehrübungen für Reservisten werden Pflicht",
+     "text": "Der Bundestag hat ein Gesetz zur Stärkung der Reserve beschlossen: Reservisten können künftig zu Wehrübungen verpflichtet werden. Die Reserve soll bis 2033 deutlich wachsen, genannt wird eine Marke von mindestens 200.000 Menschen.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/politik/Haushaltsausschuss-streicht-Pistorius-zwei-Ruestungsauftraege-id31654080.html"
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Sachsen-Anhalt: Landtag will Medienstaatsverträge kündigen",
-     "text": "Auf Betreiben von AfD und BSW fordert der Landtag in Sachsen-Anhalt die Kündigung der Rundfunkstaatsverträge. Der Leipziger Medienrechtler Hubertus Gersdorf verweist auf enge rechtliche Grenzen für einen solchen Ausstieg.",
+     "ueberschrift": "Milliarden-Rüstungsdeal mit Israel",
+     "text": "Deutschland und Israel haben einen Rüstungsvertrag in Milliardenhöhe geschlossen. Die Bundeswehr soll Boden-Boden-Raketen und Übungsraketen erhalten.",
      "quellen": [
       {
        "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/politik/deutschland/medienstaatsvertraege-afd-sachsen-anhalt-gersdorf-100.html"
+       "url": "https://www.zdfheute.de/politik/israel-deutschland-ruestungsdeal-milliarden-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Mietrechtsreform kommt in den Bundestag",
-     "text": "Die Reform von Justizministerin Hubig soll verhindern, dass Vermieter die Mietpreisbremse über Kurzzeitverträge oder möblierte Zimmer umgehen. Der Entwurf geht mit kleinen Änderungen ins Parlament.",
+     "ueberschrift": "Pistorius kritisiert Weidel scharf",
+     "text": "Verteidigungsminister Boris Pistorius hat die Aussage von AfD-Chefin Alice Weidel zurückgewiesen, ihre Partei sei eine Schutzmacht für Juden. Weidel wiederum behauptet, der Verfassungsschutz höre sie ab.",
      "quellen": [
       {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/afd-pistorius-kritisiert-weidels-aussagen-zu-juedischem-leben-scharf-a-db2cb51c-1790-4d51-802c-1bcec2015b43#ref=rss"
+      },
+      {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/politik/Mietrechtsreform-kommt-mit-Aenderungen-in-den-Bundestag-id31653978.html"
+       "url": "https://www.n-tv.de/politik/AfD-Chefin-Weidel-Der-Verfassungsschutz-hoert-mich-ab-id31658597.html"
       }
      ]
     }
@@ -244,44 +247,46 @@
    "rubrik": "Politik international",
    "meldungen": [
     {
-     "ueberschrift": "Israel billigt neue Siedlungen im Westjordanland",
-     "text": "Wenige Tage nach dem Amtsantritt von Premier Eisenkot hat ein israelischer Planungsrat Tausende neue Siedlerwohnungen gebilligt und drei Außenposten offiziell anerkannt. Eisenkot hatte zuvor ein hartes Vorgehen gegen gewalttätige Siedler angekündigt.",
+     "ueberschrift": "Philippinen: Vizepräsidentin Duterte abgesetzt",
+     "text": "Der philippinische Senat hat Vizepräsidentin Sara Duterte nach einem fast halbjährigen Amtsenthebungsverfahren wegen ungeklärten Vermögens des Amtes enthoben und lebenslang von öffentlichen Ämtern ausgeschlossen. Die Tochter von Ex-Präsident Rodrigo Duterte galt als Favoritin für die Präsidentenwahl 2028.",
+     "quellen": [
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-all-1119-xml-mrss"
+      },
+      {
+       "name": "ABC News (Australien)",
+       "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Trump wirbt für Duo Vance–Rubio 2028",
+     "text": "Präsident Trump fände es nach eigenen Worten großartig, wenn JD Vance und Marco Rubio 2028 gemeinsam für das Weiße Haus antreten.",
+     "quellen": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-etats-unis-donald-trump-presidentielle-2028-ticket-vance-rubio"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Kosovo: Festnahme Haradinajs löst Tumulte aus",
+     "text": "Im Parlament des Kosovo wurde Oppositionsführer Ramush Haradinaj handgreiflich und anschließend festgenommen. Auch vor der Polizeiwache kam es zu Ausschreitungen.",
      "quellen": [
       {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/israel-neuer-premier-eisenkot-laesst-siedlungsbau-im-westjordanland-zu-a-50ac1a9a-c75f-4018-a126-5f7152e942cd#ref=rss"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government"
+       "url": "https://www.spiegel.de/ausland/kosovo-festnahme-von-oppositionsfuehrer-haradinaj-loest-ausschreitungen-aus-a-6b1136c0-85be-4a21-96b9-58e87c1da46f#ref=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Kuba begnadigt mehr als 700 Gefangene",
-     "text": "Zu Weihnachten will Kuba 709 Häftlinge vorzeitig freilassen, nach Berichten in Abstimmung mit dem Vatikan. Ob politische Gefangene darunter sind, ist offen; Oppositionsmedien melden bislang nur wenige Freilassungen.",
+     "ueberschrift": "UN-Spitze: Guterres-Nachfolge völlig offen",
+     "text": "Keine zwei Wochen vor dem Ausscheiden von António Guterres ist weiter unklar, wer die Vereinten Nationen künftig führt. Die Suche nach einem Nachfolger gilt als verstolpert.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html"
-      },
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Japan und Südkorea suchen Trumps Nähe",
-     "text": "Japans Premierministerin Takaichi stellte Trump am Rande des G20-Gipfels die geplante Neuausrichtung der japanischen Sicherheitspolitik vor. Südkoreas neuer Außenminister Lim Woong-soon reist unmittelbar nach seiner Ernennung in die USA, um Präsident Lee zu einem Gipfel mit Trump zu begleiten.",
-     "quellen": [
-      {
-       "name": "The Japan Times",
-       "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/"
-      },
-      {
-       "name": "Yonhap",
-       "url": "https://en.yna.co.kr/view/AEN20261217002600315"
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/guterres-nachfolge-wie-aus-einem-geordneten-prozess-ein-krimi-wurde/a-80254828?maca=de-rss-de-all-1119-xml-mrss"
       }
      ]
     }
@@ -291,40 +296,50 @@
    "rubrik": "Konflikte & Krieg",
    "meldungen": [
     {
-     "ueberschrift": "Nordkorea feuert erneut Raketen ab",
-     "text": "Nordkorea hat laut Südkoreas Militär mehrere Geschosse ins Meer gefeuert, darunter mindestens eine ballistische Kurzstreckenrakete – den dritten Start binnen einer Woche. Machthaber Kim Jong-un besuchte am selben Tag eine Munitionsfabrik.",
+     "ueberschrift": "Putin kündigt Ausbau der Militärinfrastruktur an",
+     "text": "Bei einem Treffen im Verteidigungsministerium ordnete Wladimir Putin den Ausbau militärischer Infrastruktur nahe den Nato-Grenzen an und sprach von einer Reaktion auf die Nato-Erweiterung. Verteidigungsminister Beloussow behauptete, die Nato bereite sich beschleunigt auf einen großen Krieg vor.",
      "quellen": [
+      {
+       "name": "The Moscow Times",
+       "url": "https://www.themoscowtimes.com/2026/12/17/putin-orders-military-infrastructure-expansion-near-nato-borders-a812558"
+      },
+      {
+       "name": "Meduza",
+       "url": "https://meduza.io/en/news/2026/12/17/russian-defense-minister-belousov-says-nato-aims-to-inflict-strategic-defeat-on-moscow-around-2030"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Angriff auf Saporischschja, Gefangenenaustausch",
+     "text": "Ein russischer Angriff auf Saporischschja tötete einen Menschen, 23 wurden verletzt. Zugleich kamen im zweiten Teil eines großen Gefangenenaustauschs Hunderte Soldaten frei.",
+     "quellen": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured"
+      },
       {
        "name": "The Japan Times",
-       "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/"
-      },
-      {
-       "name": "Yonhap",
-       "url": "https://en.yna.co.kr/view/AEN20261217001500315"
+       "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/"
       }
      ]
     },
     {
-     "ueberschrift": "Tote bei Angriffen in Pakistans Belutschistan",
-     "text": "Bei einem Angriff auf eine Autobahn in der Provinz Belutschistan und einem anschließenden Anti-Terror-Einsatz wurden mindestens 17 Menschen getötet, darunter zehn Zivilisten. Saudi-Arabien verurteilte die Anschläge.",
-     "quellen": [
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/pakistan-dix-civils-et-un-soldat-tues-dans-une-attaque-sur-une-autoroute-de-la-region-separatiste-du-baloutchistan-20261216"
-      },
-      {
-       "name": "Infobae",
-       "url": "https://www.infobae.com/america/agencias/2026/12/16/al-menos-17-muertos-en-operacion-antiterrorista-en-pakistan-cerca-de-proyectos-extranjeros/"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Ukraine wirft Russland Uran in Raketen vor",
-     "text": "Vor der OSZE berichtete Kyjiw, der Geheimdienst SBU habe Spuren von Uran in konventionellen russischen Drohnen und Raketen gefunden. Eine unabhängige Bestätigung liegt nicht vor.",
+     "ueberschrift": "Ukraine meldet Treffer gegen Iskander-Fabrik",
+     "text": "Kiew will eine Produktionsstätte für russische Iskander-M-Raketen lahmgelegt haben. Die ballistischen Raketen gehören zu den gefährlichsten Waffen gegen ukrainische Städte.",
      "quellen": [
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/politik/Ukraine-berichtet-von-Uran-Fund-in-russischer-Rakete-id31654017.html"
+       "url": "https://www.n-tv.de/politik/Ukraine-will-eine-von-Russlands-gefaehrlichsten-Fabriken-zerstoert-haben-id31658365.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Kuba beklagt mehr US-Aufklärungsflüge",
+     "text": "Havanna meldet zunehmende US-Spionageflüge über der Insel; Kubas Militär bereitet sich nach eigenen Angaben auf einen möglichen Angriff vor.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/ausland/kuba-beklagt-zunahme-von-us-aufklaerungsfluegen-a-d722daca-ed46-4878-b4b0-1df0bbd443a8#ref=rss"
       }
      ]
     }
@@ -334,50 +349,42 @@
    "rubrik": "Wirtschaft & Finanzen",
    "meldungen": [
     {
-     "ueberschrift": "Hernández de Cos wird EZB-Präsident",
-     "text": "Der EU-Gipfel hat den 55-jährigen Spanier Pablo Hernández de Cos endgültig zum nächsten Präsidenten der Europäischen Zentralbank ernannt.",
+     "ueberschrift": "Kassenbons zeigen anderes Bild der Lebensmittelpreise",
+     "text": "Eine Auswertung von Millionen Kassenbons aus Deutschland, die ZDFheute vorliegt, widerspricht dem Eindruck, an der Supermarktkasse werde alles immer teurer.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/wirtschaft/lebensmittel-preise-einkaufen-essen-inflation-preisentwicklung-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Handelsdeals im Wochentakt",
-     "text": "Indien hat binnen vier Tagen Handelsabkommen mit der EU, Kanada und den USA verkündet; Details des US-Abkommens sind noch offen. Die USA und Kolumbien schlossen Verhandlungen ab, die Zölle von 12,5 Prozent etwa auf Blumen, Kleidung und Smaragde beseitigen sollen.",
+     "ueberschrift": "Handelswaffenruhe USA–China vor Verlängerung",
+     "text": "Trump deutete an, dass die am 10. Januar auslaufende Handelswaffenruhe mit China verlängert wird.",
      "quellen": [
       {
-       "name": "Times of India",
-       "url": "https://timesofindia.indiatimes.com/business/india-business/its-a-hat-trick-how-india-sealed-trade-pacts-with-eu-canada-and-us-in-four-days/articleshow/136798777.cms"
-      },
-      {
-       "name": "Anadolu Ajansı",
-       "url": "https://www.aa.com.tr/en/americas/us-colombia-substantially-conclude-negotiations-on-reciprocal-trade-agreement/4162066"
+       "name": "The Mainichi",
+       "url": "https://mainichi.jp/english/articles/20261218/p2g/00m/0in/010000c"
       }
      ]
     },
     {
-     "ueberschrift": "Cyberangriff legt Woolworths in Australien lahm",
-     "text": "Nach Cyberangriffen bleibt der Onlinehandel der australischen Supermarktkette Woolworths bis 2027 geschlossen, in Filialen fehlt Frischware. Analysten schätzen die Umsatzausfälle bis Jahresende auf rund 700 Millionen Dollar.",
+     "ueberschrift": "Air-Transat-Mutter zweifelt am Überleben",
+     "text": "Der kanadische Reisekonzern Transat stellt nach einem Jahresverlust von 358 Millionen Dollar sein eigenes Fortbestehen infrage, auch wegen hoher Treibstoffkosten.",
      "quellen": [
       {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Sydney Morning Herald",
-       "url": "https://www.smh.com.au/business/companies/woolworths-boss-says-online-services-may-be-down-for-weeks-20261217-p61n5q.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       "name": "CBC News",
+       "url": "https://www.cbc.ca/news/canada/montreal/transat-fuel-costs-9.7465717?cmp=rss"
       }
      ]
     },
     {
-     "ueberschrift": "VW gibt grünes Licht für Audi-Werk in den USA",
-     "text": "Der VW-Aufsichtsrat hat dem Bau eines Audi-Werks in den USA zugestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen sowie staatliche Zuschüsse.",
+     "ueberschrift": "Südkorea investiert weiter in Texas",
+     "text": "Seoul genehmigte eine zweite Zahlung über 7,6 Milliarden Dollar für ein Energieprojekt in Texas.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html"
+       "name": "Yonhap",
+       "url": "https://en.yna.co.kr/view/AEN20261218006100320"
       }
      ]
     }
@@ -387,26 +394,51 @@
    "rubrik": "KI",
    "meldungen": [
     {
-     "ueberschrift": "Google zahlt eine Milliarde Dollar wegen KI in Schulsuche",
-     "text": "Weil KI-Funktionen in seine Suchmaschine für Schulen eingebaut waren, muss Google in den USA eine Rekordstrafe zahlen. Die KI-Technik selbst war nach Angaben der US-Regierung nicht das Problem.",
+     "ueberschrift": "Google zahlt eine Milliarde Dollar wegen KI an Schulen",
+     "text": "Google muss eine Milliarde Dollar Strafe zahlen, weil der Konzern KI-Funktionen in seine Suchmaschinen für US-Schulen integriert hat.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b#ref=rss"
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Gestohlene Nvidia-Chips für 200 Millionen Dollar sichergestellt",
-     "text": "Nahe Los Angeles hat die Polizei nach der Verfolgung eines gestohlenen Sattelzugs KI-Chips von Nvidia im geschätzten Wert von 200 Millionen Dollar gefunden. Zwei Männer wurden festgenommen.",
+     "ueberschrift": "Trump offen für KI-Leitplanken mit China",
+     "text": "Der US-Präsident zeigt sich bereit zu Sicherheitsvorkehrungen für Künstliche Intelligenz – vorausgesetzt, China stimmt zu.",
+     "quellen": [
+      {
+       "name": "The Korea Herald",
+       "url": "https://www.koreaherald.com/article/10972695"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Wissenschaft & Technik",
+   "meldungen": [
+    {
+     "ueberschrift": "Cyberangriffe führen zu Engpässen in Australien",
+     "text": "Nach Cyberangriffen auf Handelsketten wie Woolworths rief die australische Regierung die Bevölkerung auf, keine Hamsterkäufe zu tätigen. Kritiker fragen, warum Australien nicht wie Großbritannien und Neuseeland zum Anlegen von Vorräten rät.",
      "quellen": [
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california"
+       "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
       },
       {
-       "name": "ABC News",
-       "url": "https://abcnews.com/US/200-million-nvidia-chips-recovered-california-police/story?id=138968436"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Rekordjahr für Krypto-Diebe",
+     "text": "Hacker haben 2026 Kryptowährungen im Rekordwert von mehr als zehn Milliarden Dollar erbeutet.",
+     "quellen": [
+      {
+       "name": "Interfax",
+       "url": "https://www.interfax.ru/business/1136360"
       }
      ]
     }
@@ -416,22 +448,47 @@
    "rubrik": "Gesundheit",
    "meldungen": [
     {
-     "ueberschrift": "100.000 Kriegsversehrte in der Ukraine",
-     "text": "Rund 100.000 Menschen haben durch den Krieg in der Ukraine Gliedmaßen verloren. Moderne Prothesen helfen vielen von ihnen zurück in den Alltag.",
+     "ueberschrift": "Kohlenmonoxid-Vergiftung bei Weihnachtsfeier",
+     "text": "Auf der Schwäbischen Alb haben 21 Menschen bei einer Weihnachtsfeier eine Kohlenmonoxid-Vergiftung erlitten. Ursache war offenbar ein Holzbackofen bei zu wenig Lüftung.",
      "quellen": [
       {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/video/politik-ukraine-prothese-kriegsverwundete-video-100.html"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/panorama/schwaebische-alb-21-menschen-erleiden-kohlenmonoxid-vergiftung-bei-weihnachtsfeier-a-53ac68cb-2f3c-4c4d-b9b1-1c40c8464370#ref=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Kanada setzt 2027 auf Gesundheit",
-     "text": "Premier Mark Carney kündigte an, die Verbesserung der Gesundheitsversorgung werde 2027 ein Schwerpunkt seiner Regierung; mit den Provinzen laufen Gespräche über Finanzhilfen.",
+     "ueberschrift": "Südafrika warnt vor gefälschtem Alkohol",
+     "text": "Die Gesundheitsbehörde der Provinz Gauteng warnt vor gefälschten alkoholischen Getränken.",
      "quellen": [
       {
-       "name": "CBC News",
-       "url": "https://www.cbc.ca/news/politics/carney-year-end-news-conference-9.7464001?cmp=rss"
+       "name": "AllAfrica",
+       "url": "https://allafrica.com/stories/202612170137.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Unwetter & Klima",
+   "meldungen": [
+    {
+     "ueberschrift": "Erste Gelder aus UN-Klimafonds",
+     "text": "Ein auf der COP27 gegründeter UN-Klimafonds genehmigte 83,6 Millionen Dollar für Armenien, die Elfenbeinküste, Jamaika, Somalia und Vanuatu – die ersten Empfänger überhaupt.",
+     "quellen": [
+      {
+       "name": "Anadolu Ajansı",
+       "url": "https://www.aa.com.tr/en/world/un-climate-fund-approves-836m-to-help-5-developing-countries/4163302"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Unwetterwarnungen in Argentinien",
+     "text": "Für mehrere argentinische Provinzen galten orange und gelbe Warnungen vor Gewittern, Regen und Schnee.",
+     "quellen": [
+      {
+       "name": "La Nación",
+       "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-lluvias-y-nevadas-para-este-jueves-17-de-diciembre-las-nid17122026/"
       }
      ]
     }
@@ -441,36 +498,30 @@
    "rubrik": "Justiz & Kriminalität",
    "meldungen": [
     {
-     "ueberschrift": "Mordanklage im Fall Alex Pretti",
-     "text": "In Minnesota ist ein US-Grenzschutzbeamter wegen der tödlichen Schüsse auf den Krankenpfleger Alex Pretti angeklagt worden, ein Haftbefehl ist erlassen. Der Tod des 37-Jährigen im Januar in Minneapolis hatte landesweite Proteste gegen Einsätze der Einwanderungsbehörden ausgelöst; ob es zum Prozess kommt, gilt als offen.",
+     "ueberschrift": "Maduro beruft sich auf Immunität",
+     "text": "Der im Januar von der US-Armee gefasste frühere venezolanische Präsident Nicolás Maduro verlangt vor einer New Yorker Richterin die Einstellung des Verfahrens wegen Drogenhandels und Folter. Die Anklage bestreitet, dass ihm Immunität zusteht.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/flash-actu/nicolas-maduro-reclame-l-immunite-devant-une-nouvelle-juge-a-new-york-20261217"
       },
       {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/ice-beamter-wegen-tötung-von-alex-pretti-angeklagt/a-80241200?maca=de-rss-de-all-1119-xml-mrss"
+       "name": "ABC News",
+       "url": "https://abcnews.com/US/judge-considers-maduros-throw-case-sovereign-immunity/story?id=139015340"
       }
      ]
     },
     {
-     "ueberschrift": "Nordstream-Prozess: Erster Ukrainer sagt aus",
-     "text": "Im Prozess gegen einen früheren ukrainischen Offizier wegen der Pipeline-Sprengungen von 2022 sagte erstmals ein Ukrainer als Zeuge aus. Er habe auf Rügen Tauchergepäck abgeholt.",
+     "ueberschrift": "U-Bahn-Tod in New York: 15-Jährige frei",
+     "text": "Im Fall des in der New Yorker U-Bahn zu Tode geprügelten chinesischen Kochs Jacky Liang wurde eine 15-Jährige in die Obhut ihrer Mutter entlassen. Ihr wird nicht vorgeworfen, direkt an der tödlichen Attacke beteiligt gewesen zu sein.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/politik/Zeuge-im-Nordstream-Prozess-Habe-Tauchergepaeck-auf-Ruegen-abgeholt-id31653975.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Paris ermittelt gegen frühere RT-France-Chefin",
-     "text": "Die Pariser Staatsanwaltschaft prüft, ob Xenia Fedorova, ehemalige Chefredakteurin des kremlfinanzierten Senders RT France, sich als ausländische Agentin hätte registrieren müssen.",
-     "quellen": [
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
+      },
       {
-       "name": "Meduza",
-       "url": "https://meduza.io/en/news/2026/12/16/paris-prosecutors-open-investigation-into-xenia-fedorova-former-editor-in-chief-of-kremlin-funded-rt-france-on-suspicion-of-failing-to-register-as-a-foreign-agent-le-monde-reports"
+       "name": "South China Morning Post",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating"
       }
      ]
     }
@@ -480,42 +531,26 @@
    "rubrik": "Sport",
    "meldungen": [
     {
-     "ueberschrift": "Bayern-Frauen schlagen Barcelona",
-     "text": "Mit einem 4:2 gegen Titelverteidiger FC Barcelona sind die Fußballerinnen des FC Bayern direkt ins Viertelfinale der Champions League eingezogen. Klara Bühl traf doppelt.",
-     "quellen": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.sportschau.de/regional/br/br-buehl-doppelpack-fc-bayern-frauen-feiern-gala-gegen-barcelona-102.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Darts-WM: Springer gewinnt endlich",
-     "text": "Im dritten Anlauf hat Niko Springer erstmals ein Spiel bei der Darts-WM gewonnen – dramatisch in der Verlängerung gegen einen englischen Debütanten.",
+     "ueberschrift": "Darts-WM: Price und Krohne raus",
+     "text": "Der Australier Raymond Smith warf Mitfavorit Gerwyn Price in Runde eins aus dem Turnier. Der Deutsche Paul Krohne schied bei seinem WM-Debüt trotz 2:0-Führung aus.",
      "quellen": [
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/sport/Naechster-Darts-Krimi-endet-mit-einem-deutschen-Sieg-id31653970.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Füchse Berlin entgehen Pokal-Blamage",
-     "text": "Handball-Titelverteidiger Füchse Berlin lag gegen den HC Erlangen kurz vor Ende der Verlängerung mit drei Toren zurück und gewann doch noch nach zweifacher Verlängerung.",
-     "quellen": [
+       "url": "https://www.n-tv.de/sport/Der-Guru-wirft-Titelkandidat-Gerwyn-Price-aus-der-Darts-WM-id31658554.html"
+      },
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/sport/handball/Titelverteidiger-Fuechse-Berlin-gewinnt-irren-Pokal-Krimi-id31653974.html"
+       "url": "https://www.n-tv.de/sport/darts/Zum-ersten-Mal-nimmt-das-Darts-Drama-kein-gutes-Ende-id31658368.html"
       }
      ]
     },
     {
-     "ueberschrift": "FIFA baut Friedenspreis um",
-     "text": "Ein Jahr nach der umstrittenen ersten Vergabe an Donald Trump will die FIFA ihren Friedenspreis stärker auf die Wirkung des Fußballs ausrichten.",
+     "ueberschrift": "Freiburg direkt im Achtelfinale",
+     "text": "Der SC Freiburg gewann 3:0 bei Kauno Žalgiris und zieht direkt ins Achtelfinale der Conference League ein. Überschattet wurde das Spiel von einem schweren Zusammenprall mit dem Torwart.",
      "quellen": [
       {
-       "name": "Sky News",
-       "url": "https://news.sky.com/story/fifa-to-revamp-peace-prize-after-trump-controversy-13624644"
+       "name": "sportschau",
+       "url": "https://www.sportschau.de/regional/swr/swr-sc-freiburg-qualifiziert-sich-direkt-fuers-achtelfinale-der-conference-league-100.html"
       }
      ]
     }
@@ -525,32 +560,32 @@
    "rubrik": "Kultur",
    "meldungen": [
     {
-     "ueberschrift": "„Avengers: Doomsday“ startet weltweit",
-     "text": "Der neue Marvel-Film feiert in vielen Ländern Premiere. Die Abspannszene ist laut Disney nur in Vorführungen im Format „Infinity Vision“ zu sehen.",
-     "quellen": [
-      {
-       "name": "Tempo",
-       "url": "https://en.tempo.co/read/2125774/why-is-the-avengers-doomsday-post-credits-scene-only-available-in-infinity-vision-screenings"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Sebastian Stan spielt Selenskyj",
-     "text": "Der Schauspieler, der Trump in „The Apprentice“ verkörperte, übernimmt die Hauptrolle in einem Film über den ukrainischen Präsidenten nach dem Buch des Time-Journalisten Simon Shuster.",
-     "quellen": [
-      {
-       "name": "Meduza",
-       "url": "https://meduza.io/en/news/2026/12/17/sebastian-stan-who-portrayed-trump-in-the-apprentice-will-play-volodymyr-zelensky-in-a-film-based-on-time-journalist-simon-shuster-s-book-about-ukraine-s-president"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Kimmel bleibt bis 2028 auf Sendung",
-     "text": "Trotz wiederholter Forderungen Trumps nach seiner Entlassung wurde der Vertrag von Late-Night-Moderator Jimmy Kimmel bis mindestens Mai 2028 verlängert – offenbar mit kleinerem Budget.",
+     "ueberschrift": "Neue „Harry Potter“-Serie feiert Premiere",
+     "text": "Neun Tage vor dem Start zu Weihnachten wurde die Serie in London vorgestellt – ohne die alten Filmstars und ohne Autorin J.K. Rowling. Vor dem Kino protestierten Trans-Aktivisten.",
      "quellen": [
       {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/jimmy-kimmel-late-night-vertrag-trotz-trumps-kritik-bis-2028-verlaengert-a-542c5592-3625-4976-a6d2-dceddb8b1dfe#ref=rss"
+       "url": "https://www.spiegel.de/kultur/tv/harry-potter-und-der-stein-der-weisen-harry-hermine-und-co-auf-dem-roten-teppich-proteste-gegen-j-k-rowling-a-b88eeef0-fb89-4be3-9f32-eb4cb016b5fa#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Haftbefehl überrascht mit zwei Alben",
+     "text": "Nach monatelanger Auszeit hat der Rapper ohne Ankündigung 28 neue Songs und einen siebenminütigen Animationsfilm veröffentlicht.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/kultur/musik/haftbefehl-rapper-veroeffentlicht-ueberraschend-zwei-neue-alben-a-f8145b71-8443-4e04-b3a6-a8516844b71b#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "„Dune“-Trilogie endet düster",
+     "text": "Denis Villeneuve schließt seine Science-Fiction-Reihe mit dem dritten Teil ab – bildgewaltig und mit einem gefallenen Helden.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/panorama/dune-part-three-kino-film-100.html"
       }
      ]
     }
@@ -560,26 +595,22 @@
    "rubrik": "Panorama",
    "meldungen": [
     {
-     "ueberschrift": "Harry und Meghan zeigen Weihnachtsfoto",
-     "text": "Prinz Harry und Herzogin Meghan haben ihre Weihnachtskarte mit Archie und Lilibet veröffentlicht, aufgenommen in ihrer neuen Heimat Großbritannien. Einem Bericht zufolge wurde ihnen eine Unterkunft in einer königlichen Residenz in London verwehrt.",
+     "ueberschrift": "Nationalparkpass bald wieder ohne Trump",
+     "text": "Ab 2027 tragen die Jahrespässe für US-Nationalparks kein Porträt von Donald Trump mehr; dessen Abbildung galt als rechtlich fragwürdig.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/leute/Harry-und-Meghan-gruessen-zu-Weihnachten-mit-ihren-Kindern-id31651098.html"
-      },
-      {
-       "name": "Anadolu Ajansı",
-       "url": "https://www.aa.com.tr/en/europe/uks-prince-harry-meghan-denied-request-to-stay-at-royal-residence-in-london-report/4161924"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/ausland/jahrespass-fuer-us-nationalparks-ab-2027-wieder-ohne-donald-trump-portraet-a-851590ce-8826-4793-9558-ac8b48eca921#ref=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Zwei Sullivans, keine Verstöße",
-     "text": "Bei der Senatswahl in Alaska traten mit Dan S. Sullivan und Dan J. Sullivan zwei Kandidaten mit fast gleichem Namen an. Die Wahlbehörde sieht keine Unregelmäßigkeiten.",
+     "ueberschrift": "Harry und Meghan am Grab der Queen",
+     "text": "Prinz Harry und Herzogin Meghan besuchten mit ihren Kindern das Grab von Elizabeth II. Zu einem Treffen mit König Charles, der zeitgleich auf Schloss Windsor war, kam es nicht.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/dan-s-sullivan-und-dan-j-sullivan-behoerde-sieht-keine-verstoesse-bei-senatswahl-in-alaska-a-90300006-3f74-4223-9753-c822a1d67eee#ref=rss"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/leute/Harry-und-Meghan-besuchen-heimlich-Grab-der-Queen-mit-ihren-Kindern-id31658514.html"
       }
      ]
     }
@@ -587,13 +618,13 @@
   }
  ],
  "geschichte": {
-  "jahr": 1846,
-  "titel": "Zwei Marken für einen Ball: Die Geburt der Mauritius-Legende",
-  "text": "Am 17. Dezember 1846 ordnete William Maynard Gomm, britischer Gouverneur der Insel Mauritius im Indischen Ozean, die Ausgabe zweier eigener Briefmarken an: einer roten zu einem Penny und einer blauen zu zwei Pence. Damit sollte die kleine Kolonie eigene Postwertzeichen bekommen.\n\nGraviert wurden die Marken von Joseph Osmond Barnard, der 1838 als blinder Passagier auf die Insel gekommen war, gedruckt wurden je 500 Stück. Im September 1847 kamen sie in Umlauf – und landeten zu einem guten Teil auf den Einladungen zu einem Ball, den die Frau des Gouverneurs gab. Auffällig ist die Aufschrift „Post Office“, die schon im Folgejahr durch „Post Paid“ ersetzt wurde. Lange galt das als Gravurfehler; Philatelisten halten die Inschrift heute eher für beabsichtigt.\n\nWeil nur wenige Exemplare überdauerten, wurden die Rote und die Blaue Mauritius zu den berühmtesten Briefmarken der Welt. 1904 zahlte der spätere König George V. einen Rekordpreis, 2021 erzielte ein Ballbrief bei einer Auktion einen Millionenbetrag. Ein Paar lässt sich heute im Museum für Kommunikation in Berlin bestaunen.",
-  "bild": "https://upload.wikimedia.org/wikipedia/commons/8/81/William_Maynard_Gomm.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "jahr": 1994,
+  "titel": "„Sie waren hier!“ – drei Höhlenforscher stoßen auf die Bilder der Eiszeit",
+  "text": "Am Sonntag, dem 18. Dezember 1994, folgten Jean-Marie Chauvet, Éliette Brunel und Christian Hillaire in der Ardèche nahe Vallon-Pont-d’Arc einem leichten Luftzug, der aus einem kleinen Loch im Fels drang. Sie räumten Steine beiseite und gruben sich einen Durchgang frei. Erst nach Einbruch der Dunkelheit kehrten sie mit Ausrüstung zurück – und standen in einer großen Kammer voller Tropfsteine und Tierknochen.\n\nDann fiel der Lichtkegel einer Stirnlampe auf ein kleines Mammut aus rotem Ocker. „Sie waren hier!“, rief Brunel. Die Forscher entdeckten Malereien und Gravuren, die rund 30.000 Jahre alt sind. Als Brunels Tochter die Geschichte nicht glauben wollte, stiegen die drei noch am selben Abend erneut hinab und fanden weitere Bilder. Am Heiligabend legten sie Plastikstreifen über ihre Fußspuren, um den Boden zu schützen.\n\nDiese Vorsicht prägt die Höhle bis heute: Spätere Stege folgen exakt dem damaligen Pfad. Experten des Kulturministeriums bestätigten die Echtheit, am 29. Dezember begann die offizielle Expedition. Die Chauvet-Höhle zählt seither zu den ältesten bekannten Kunstwerken der Menschheit und hat unser Bild von der Kunst der Steinzeit grundlegend verändert.",
+  "bild": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Vallon-Pont-D-Arc03.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "quelle": {
-   "name": "Wikipedia: William Maynard Gomm",
-   "url": "https://de.wikipedia.org/wiki/William_Maynard_Gomm"
+   "name": "Wikipedia: Vallon-Pont-d’Arc",
+   "url": "https://de.wikipedia.org/wiki/Vallon-Pont-d%E2%80%99Arc"
   }
  }
 }
