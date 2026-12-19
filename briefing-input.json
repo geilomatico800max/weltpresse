@@ -1,0 +1,2053 @@
+{
+ "erstellt": "2026-12-19 15:36 UTC",
+ "zeitraum_stunden": 26,
+ "meldungen_gesamt": 2971,
+ "quellen": 65,
+ "themen": [
+  {
+   "laender": 15,
+   "sender": 28,
+   "zuletzt": "2026-12-19 14:18 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Nach Mord an Chef eines US-Krankenversicherers muss Luigi Mangione mehr als 35 Jahre ins Gefängnis",
+     "url": "https://www.tagesschau.de/video/video-1703976.html",
+     "teaser": "Nach Mord an Chef eines US-Krankenversicherers muss Luigi Mangione mehr als 35 Jahre ins Gefängnis"
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+     "url": "https://www.zdfheute.de/politik/ausland/luigi-mangione-haft-35-jahre-versicherungschef-erschossen-100.html",
+     "teaser": "Wegen tödlicher Schüsse auf einen US-Versicherungschef ist Luigi Mangione zu mehr als 35 Jahren Haft verurteilt worden. Der 28-Jährige hatte sich zuvor schuldig bekannt."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "US-Versicherungschef erschossen: Luigi Mangione zu 35 Jahren Haft verurteilt",
+     "url": "https://www.n-tv.de/politik/Luigi-Mangione-zu-35-Jahren-Haft-verurteilt-id31662713.html",
+     "teaser": "Die tödlichen Schüsse auf einen US-Versicherungschef erschütterten 2024 die USA. Die blutige Tat sorgte für Empörung, andere stilisierten Luigi Mangione zu einem Helden. Nun verurteilt ein New Yorker Gericht den 28-Jährigen zu 35 Jahren Haf"
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
+     "url": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss",
+     "teaser": "Luigi Mangione erschoss 2024 UnitedHealthcare-Chef Brian Thompson. Nun hat ein Gericht in New York den 28-Jährigen zu einer Gesamtgefängnisstrafe von 425 Monaten verurteilt. Ein Urteil in einem zweiten Prozess steht noch aus."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Luigi Mangione, der \"nette und verdammte\" zu 35 Jahren für Brian Thompsons Mörder verurteilt",
+     "url": "https://www.rainews.it/video/2026/12/luigi-mangione-il-bello-e-dannato-condannato-a-35-anni-per-lassassino-di-brian-thompson-db99b78d-eb90-4acf-a41c-b74cd15d4de5.html",
+     "original": "Luigi Mangione, il \"bello e dannato\" condannato a 35 anni per l'assassino di Brian Thompson",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Luigi Mangione zu 35 Jahren Haft wegen Mordes an CEO von UnitedHealthcare verurteilt",
+     "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+     "original": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Mangione zu 35 Jahren verurteilt, weil er den CEO von UnitedHealthcare getötet hat",
+     "url": "https://www.dailysabah.com/world/americas/mangione-sentenced-to-35-years-for-killing-unitedhealthcare-ceo",
+     "original": "Mangione sentenced to 35 years for killing UnitedHealthcare CEO",
+     "hinweis": "regierungsnah"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Mord am Chef von UnitedHealthcare: Luigi Mangione zu 35 Jahren Gefängnis verurteilt",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-du-patron-d-unitedhealthcare-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison",
+     "original": "Meurtre du patron d’UnitedHealthcare : Luigi Mangione condamné à 35 ans de prison"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Anhänger von Luigi Mangione treffen sich vor dem New Yorker Gericht, nachdem sie zu 35 Jahren Gefängnis verurteilt wurden",
+     "url": "https://video.corriere.it/esteri/il-raduno-dei-sostenitori-di-luigi-mangione-all-esterno-del-tribunale-di-new-york-dopo-la-condanna-a-35-anni-di-carcere/f04e3533-94ea-47af-8cf2-9f6c74199xlk",
+     "original": "Il raduno dei sostenitori di Luigi Mangione all'esterno del tribunale di New York dopo la condanna a 35 anni di carcere"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Luigi Mangione wegen Mordes an US-Gesundheitsexperten zu 35 Jahren Gefängnis verurteilt",
+     "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
+     "original": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Luigi Mangione zu 35 Jahren Gefängnis verurteilt, weil er den CEO der Krankenversicherung getötet hatte",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/",
+     "original": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "\"Feig\": Die Mutter des Gesundheits-CEO konfrontiert Killer Luigi Mangione vor Gericht",
+     "url": "https://www.ndtv.com/world-news/healthcare-ceo-brian-thompsons-mother-confronts-killer-luigi-mangione-in-court-coward-12485429#publisher=newsstand",
+     "original": "'Coward': Healthcare CEO's Mother Confronts Killer Luigi Mangione In Court"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Luigi Mangione zu 35 Jahren Mord an CEO von UnitedHealthcare verurteilt",
+     "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863",
+     "original": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Luigi Mangione wird 35 Jahre im Gefängnis über Healthcare CEO Tötung",
+     "url": "https://en.tempo.co/read/2125966/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing",
+     "original": "Luigi Mangione Gets 35 Years in Prison over Healthcare CEO Killing"
+    }
+   ]
+  },
+  {
+   "laender": 14,
+   "sender": 17,
+   "zuletzt": "2026-12-19 11:11 UTC",
+   "meldungen": [
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "Präsident Trump droht Südkorea mit US-Truppenabzug",
+     "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "US-Präsident will Kim treffen: Trump droht Südkorea mit Abzug Tausender US-Soldaten",
+     "url": "https://www.n-tv.de/politik/Trump-droht-Suedkorea-mit-Abzug-Tausender-US-Soldaten-id31663136.html",
+     "teaser": "Angesichts der anhaltenden Bedrohung durch Nordkorea zählt Südkorea auf den militärischen Schutz der USA. Doch für Trump rechnet sich das Bündnis nicht wirtschaftlich - nun knüpft er den Verbleib von US-Truppen an Bedingungen. Zugleich will"
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Wie stark die Macht von US-Präsident Trump bröckelt",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-akten-gesetz-veto-ueberstimmt-kongress-100.html",
+     "teaser": "US-Präsident Trump muss eine herbe Schlappe hinnehmen: Der Kongress hat sein Veto gegen das Epstein-Gesetz überstimmt. Was das für Trump bedeutet, erklärt der Politologe Rathke."
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Trump droht US-Truppen aus Südkorea wegen Handels- und Verteidigungskosten abzuziehen",
+     "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+     "original": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
+     "teaser": "South Korean officials played down the possibility of an imminent withdrawal after the US and South Korean presidents agreed to continue talks on trade and security, including nuclear-powered submarines."
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Trump signalisiert mögliches Treffen mit Kim Jong Un im Jahr 2027",
+     "url": "https://en.tempo.co/read/2125982/trump-signals-possible-meeting-with-kim-jong-un-in-2027",
+     "original": "Trump Signals Possible Meeting With Kim Jong Un in 2027"
+    },
+    {
+     "sender": "The Korea Herald",
+     "land": "Südkorea",
+     "titel": "\"Wir müssen gehen\": Trump bindet die Zukunft der US-Truppen in Korea an das Handelsdefizit",
+     "url": "https://www.koreaherald.com/article/10974551",
+     "original": "‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Trump droht, US-Truppen aus Südkorea wegen Handels- und Militärkosten abzuziehen",
+     "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+     "original": "Trump threatens to pull US troops from South Korea over trade and military costs"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Trump droht, US-Truppen aus Südkorea wegen Handelsdefizits abzuziehen",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+     "original": "Trump threatens to pull U.S. troops from South Korea over trade deficit"
+    },
+    {
+     "sender": "Clarín",
+     "land": "Argentinien",
+     "titel": "Trump sagt, dass sie sich 2027 mit Kim trifft und den Abzug der US-Truppen aus Südkorea herausfordert",
+     "url": "https://www.clarin.com/estados-unidos/trump-dice-que-se-reunira-con-kim-en-2027-y-amenaza-con-retirar-soldados-de-eeuu-de-corea-del-sur_0_SrUtYvYfTT.html",
+     "original": "Trump dice que se reunirá con Kim en 2027 y amenaza con retirar soldados de EEUU de Corea del Sur"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Trump sagt dem südkoreanischen Präsidenten, dass die US-Truppen abgezogen werden, wenn das Handelsdefizit nicht reduziert wird",
+     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+     "original": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Südkorea erhöht Verteidigungsausgaben auf 3,5 Prozent des BIP",
+     "url": "https://www.interfax.ru/world/1137638",
+     "original": "Южная Корея поднимет расходы на оборону до 3,5% ВВП",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Südkoreas Lee sagt, dass Länder Verantwortung für ihre eigene Verteidigung übernehmen sollten",
+     "url": "https://www.aa.com.tr/en/asia-pacific/south-koreas-lee-says-countries-should-take-responsibility-for-their-own-defense/4164319",
+     "original": "South Korea's Lee says countries should take responsibility for their own defense",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Donald Trump kündigt an, dass er Kim Jong-un „nächstes Jahr treffen wird",
+     "url": "https://www.lefigaro.fr/international/donald-trump-annonce-qu-il-rencontrera-kim-jong-un-l-annee-prochaine-20261218",
+     "original": "Donald Trump annonce qu’il rencontrera Kim Jong-un «l’année prochaine»"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Nachbarn des Zentrums werden sich mit den CDMX-Behörden bei einer möglichen Installation für die Weihnachtstribüne in Arcos de Belén treffen.",
+     "url": "https://www.eluniversal.com.mx/metropoli/vecinos-del-centro-tienen-reunion-con-gobierno-por-posible-instalacion-de-feria-en-arcos-de-belen-amenazan-con-bloquear-vialidades/",
+     "original": "Vecinos del Centro se reunirán con autoridades de la CDMX ante posible instalación de la romería navideña en Arcos de Belén; si llega, amagan con bloquear vialidades"
+    }
+   ]
+  },
+  {
+   "laender": 11,
+   "sender": 13,
+   "zuletzt": "2026-12-19 11:57 UTC",
+   "meldungen": [
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Fast sieben Milliarden US-Dollar: USA genehmigen Waffenverkäufe an Israel",
+     "url": "https://www.n-tv.de/politik/USA-genehmigen-Waffenverkaeufe-an-Israel-id31663197.html",
+     "teaser": "Trotz brüchiger Waffenruhe im Gazastreifen gibt das Weiße Haus grünes Licht für Rüstungslieferungen von fast sieben Milliarden Dollar an Israel. Der Kongress wird umgangen, eine Senatorin schlägt Alarm, und der Zeitpunkt sorgt für Empörung."
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Trump-Administration fördert fast 7 Milliarden Dollar an Waffenverkäufen nach Israel",
+     "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
+     "original": "Trump administration advances nearly $7 billion in arms sales to Israel",
+     "teaser": "US Senator Jeanne Shaheen, a Democrat from New Hampshire, has condemned the sales, saying that despite being optimistic for Israel's new leadership, she was concerned the delivery of \"tens of thousands of pounds of offensive bombs is premat"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Team Trump genehmigt Waffenverkäufe in Höhe von 6 Milliarden Dollar an Israel trotz Opposition des US-Kongresses",
+     "url": "https://www.ndtv.com/world-news/team-trump-okays-6-billion-arms-sales-to-israel-despite-us-congress-opposition-12485925#publisher=newsstand",
+     "original": "Team Trump Okays $6 Billion Arms Sales To Israel Despite US Congress' Opposition",
+     "teaser": "The timing of the deal comes days before Israeli Prime Minister Gadi Eisenkot is poised to visit President Donald Trump at Mar-a-Lago."
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Trump-Administration soll Israel 7 Milliarden Dollar Waffen schicken",
+     "url": "https://english.aawsat.com/node/5354460",
+     "original": "Trump Administration Reportedly Moves to Send Israel $7 Billion in Arms"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Trump-Administration drängt Iter für 7 Milliarden Waffen an Israel",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/nyt-amministrazione-trump-spinge-iter-per-7-miliardi-in-armi-a-israele_0069cef4-f768-421c-918f-b26857a092ea.html",
+     "original": "Nyt, 'amministrazione Trump spinge iter per 7 miliardi in armi a Israele'"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Vereinigte Staaten genehmigen Waffenverkäufe in Höhe von 6 Milliarden US-Dollar an Israel",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
+     "original": "United States approves US$6 billion in arms sales to Israel"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "US-Kongressabgeordneter sagt, dass die Trump-Administration Feiertage nutzt, um Waffenverkäufe nach Israel zu treiben",
+     "url": "https://www.aa.com.tr/en/americas/us-congressman-says-trump-administration-using-holidays-to-push-weapons-sales-to-israel/4164357",
+     "original": "US congressman says Trump administration using holidays to push weapons sales to Israel",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "USA räumen fast 7 Milliarden US-Dollar Waffenverkäufe an Israel ein",
+     "url": "https://www.lefigaro.fr/conjoncture/les-etats-unis-autorisent-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel-20261219",
+     "original": "Les États-Unis autorisent près de 7 milliards de dollars de vente d'armes à Israël"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Zehntausende Bomben, Luftangriffsausrüstung: Trump räumt 7 Milliarden Dollar Waffenverkauf an Israel ein",
+     "url": "https://timesofindia.indiatimes.com/defence/international/tens-of-thousands-of-bombs-airstrike-equipment-trump-clears-7bn-arms-sale-to-israel-despite-dems-oppn/articleshow/136867557.cms",
+     "original": "Tens of thousands of bombs, airstrike equipment: Trump clears $7bn arms sale to Israel"
+    },
+    {
+     "sender": "AllAfrica",
+     "land": "Afrikanische Union",
+     "titel": "Afrika: USA kündigen 5,9 Milliarden US-Dollar an kommerziellen Deals und Verpflichtungen auf dem U.S.-Africa Business Summit an",
+     "url": "https://allafrica.com/stories/202612180442.html",
+     "original": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Das Unternehmen hinter Cash App begleicht sich mit dem DOJ für fast 1 Milliarde US-Dollar über Geldwäschegebühren",
+     "url": "https://www.nbcnews.com/business/business-news/company-cash-app-settles-doj-almost-1b-money-laundering-charges-rcna615339",
+     "original": "The company behind Cash App settles with DOJ for almost $1B over money laundering charges"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Floyd Mayweather Net Worth: Von 1,1 Milliarden US-Dollar zum Konkurskampf",
+     "url": "https://en.tempo.co/read/2125950/floyd-mayweather-net-worth-from-1-1bn-earnings-to-bankruptcy-battle",
+     "original": "Floyd Mayweather Net Worth: From $1.1bn Earnings to Bankruptcy Battle"
+    }
+   ]
+  },
+  {
+   "laender": 10,
+   "sender": 14,
+   "zuletzt": "2026-12-19 13:31 UTC",
+   "meldungen": [
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "US-Soldat wegen Insiderwette vor Maduro-Sturz verurteilt",
+     "url": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Der Angehörige einer US-Spezialeinheit war selbst an dem Einsatz beteiligt, der zur Gefangennahme des venezolanischen Präsidenten führte. Er hatte zuvor vertrauliche Informationen erhalten."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Mit Insiderwissen auf Maduro-Sturz gewettet: US-Elitesoldat wegen Betrugs verurteilt",
+     "url": "https://www.spiegel.de/ausland/mit-insiderwissen-auf-maduro-sturz-gewettet-us-elitesoldat-wegen-betrugs-verurteilt-a-d73a2c20-6300-4428-a0e2-31fa3694006d#ref=rss",
+     "teaser": "Er wusste vorab, dass Maduros Tage als Präsident Venezuelas gezählt sind und wollte mit Wetten darauf viel Geld verdienen. Dafür wurde ein US-Soldat nun in New York verurteilt. Den Vorwurf des Insiderhandels ließ das Gericht fallen."
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "US-Soldat wegen Drahtbetrugs mit Wetten auf Maduros Absetzung verurteilt",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
+     "original": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
+     "teaser": "An Army soldier on the team that captured ex-Venezuelan President Nicolas Maduro has been convicted of wire fraud after he was accused of using military secrets to win over US$400,000 in Polymarket bets involving Maduro’s downfall. A Manhat"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "US-Soldat verurteilt über $400K Maduro Wettskandal",
+     "url": "https://www.dailysabah.com/world/americas/us-soldier-convicted-over-400k-maduro-betting-scandal",
+     "original": "US soldier convicted over $400K Maduro betting scandal",
+     "hinweis": "regierungsnah",
+     "teaser": "A U.S. Army Special Forces soldier accused of using classified information about the operation to capture Venezuelan President Nicolas Maduro to win more than $400,000 on a predict..."
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "US-Soldat wegen Betrugs über Polymarket-Wetten auf Maduros Festnahme verurteilt",
+     "url": "https://en.tempo.co/read/2125976/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduros-capture",
+     "original": "US Soldier Convicted of Fraud over Polymarket Bets on Maduro's Capture"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "US-Soldat wegen Drahtbetrugs verurteilt, nachdem er $ 400.000 auf Polymarket-Wetten auf Maduros Sturz gewonnen hatte",
+     "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+     "original": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster"
+    },
+    {
+     "sender": "Sky News",
+     "land": "Großbritannien",
+     "titel": "US-Soldat, der über $ 400k auf Maduros Gefangennahme gewettet hat, wurde des Drahtbetrugs für schuldig befunden",
+     "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+     "original": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Ein amerikanischer Soldat wurde des Betrugs für schuldig befunden, weil er auf den Sturz von Nicolas Maduro gewettet hatte, während er an seiner Gefangennahme beteiligt war",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+     "original": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "US-Soldat, der Wette auf Nicolás Maduro Entfernung gefunden schuldig Draht Betrug",
+     "url": "https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678",
+     "original": "US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "US-Soldat beteiligt Maduro Gefangennahme verurteilt wegen Drahtbetrug über Polymarket Wetten: Berichte",
+     "url": "https://www.aa.com.tr/en/americas/us-soldier-involved-in-maduro-capture-convicted-of-wire-fraud-over-polymarket-bets-reports/4164328",
+     "original": "US soldier involved in Maduro capture convicted of wire fraud over Polymarket bets: Reports",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "US-Soldat wegen Drahtbetrugs im Falle von Polymarket-Wetten und Nicolás Maduro-Raid verurteilt",
+     "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
+     "original": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "US-Soldat, der an der Gefangennahme von Maduro teilgenommen hat, wird wegen Wetten auf die Operation verurteilt",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/soldado-dos-eua-que-participou-da-captura-de-maduro-e-condenado-por-apostar-na-operacao.shtml",
+     "original": "Soldado dos EUA que participou da captura de Maduro é condenado por apostar na operação"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Soldat, der auf Maduro-Raid wettet, schuldig des Drahtbetrugs, freigesprochen von anderen Anklagen",
+     "url": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
+     "original": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Soldat, der Polymarket-Wetten auf Maduro Raid platziert hat, verurteilt wegen Drahtbetrugs",
+     "url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
+     "original": "Soldier who placed Polymarket bets on Maduro raid convicted of wire fraud"
+    }
+   ]
+  },
+  {
+   "laender": 9,
+   "sender": 14,
+   "zuletzt": "2026-12-19 15:30 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+     "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+     "teaser": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Drei Schiffe im Visier : Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor",
+     "url": "https://www.n-tv.de/politik/Rumaenien-wirft-Russland-Drohnenangriffe-auf-Handelsschiffe-vor-id31663101.html",
+     "teaser": "Drohnen treffen drei Handelsschiffe vor Rumäniens Küste. Flammen schlagen aus einem Tanker, ein Kapitän wird vermisst, F-16-Jets starten. Bukarest macht Moskau verantwortlich und spricht von \"unverantwortlicher Eskalation\"."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Drei Handelsschiffe vor Rumäniens Küste angegriffen – Vorwürfe gegen Russland",
+     "url": "https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss",
+     "teaser": "Rumänien meldet neue Drohnenangriffe auf Handelsschiffe im Schwarzen Meer. Der Kapitän eines Tankers werde vermisst. Das Außenministerium macht Russland für die Attacken verantwortlich."
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Rumänien stürzt eine Drohne in seinen Luftraum nach dem Angriff von drei Handelsschiffen in Schwarzmeergewässern",
+     "url": "https://www.infobae.com/america/agencias/2026/12/19/rumania-derriba-un-dron-en-su-espacio-aereo-tras-el-ataque-a-tres-buques-mercantes-en-aguas-del-mar-negro/",
+     "original": "Rumanía derriba un dron en su espacio aéreo tras el ataque a tres buques mercantes en aguas del mar Negro",
+     "teaser": "Die Piloten der rumänischen Luftwaffe haben diesen Samstag abgeschossen oder eine Drohne, die in den nationalen Luftraum eingedrungen war, bei einer Operation am Schwarzen Meer, bei der sie zuvor Angriffe mit russischen Drohnen auf drei Han"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Rumänien wirft Russland Angriffe auf drei Handelsschiffe am Schwarzen Meer vor",
+     "url": "https://www.eluniversal.com.mx/mundo/rumania-acusa-a-rusia-de-ataques-a-tres-buques-mercantes-en-el-mar-negro-union-europea-condena-incidente/",
+     "original": "Rumania acusa a Rusia de ataques a tres buques mercantes en el mar Negro; Unión Europea condena incidente"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Rumänien wirft Russland vor, drei Frachtschiffe in den Gewässern des Nato-Landes angegriffen zu haben",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "original": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Rumänien beschuldigt Russland des Angriffs auf Handelsschiffe im Schwarzen Meer, EU verurteilt",
+     "url": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
+     "original": "La Roumanie accuse la Russie d'avoir attaqué des navires marchands en mer Noire, l'UE condamne"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Rumänien, \"um die Handelsschiffe anzugreifen, waren russische Drohnen\"",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi_14ed2e94-86cf-45a4-bac3-566c3184680d.html",
+     "original": "Romania, 'ad attaccare le navi mercantili sono stati droni russi'"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Krieg in der Ukraine: Europäische Union verurteilt russische Drohnenangriffe auf Handelsschiffe nahe rumänischen Küsten",
+     "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-les-dernieres-informations_6821338_3210.html",
+     "original": "EN DIRECT, guerre en Ukraine : l’Union européenne condamne des attaques de drones russes contre des navires marchands près des côtes roumaines"
+    },
+    {
+     "sender": "Politico Europe",
+     "land": "Europäische Union",
+     "titel": "Drei Schiffe, die vor der rumänischen Schwarzmeerküste von Drohnen getroffen wurden",
+     "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "original": "Three ships hit by drones off Romania’s Black Sea coast"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Eskalation im Schwarzen Meer, Drohnen treffen Handelsschiffe vor Rumänien",
+     "url": "https://www.rainews.it/video/2026/12/escalation-nel-mar-nero-droni-colpiscono-navi-mercantili-al-largo-della-romania-3e240279-2703-4ba5-9e48-8682677825dd.html",
+     "original": "Escalation nel Mar Nero, droni colpiscono navi mercantili al largo della Romania",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Schwarzes Meer: Handelsschiffe von Drohnen getroffen, ein vermisster Kapitän",
+     "url": "https://www.lefigaro.fr/international/mer-noire-des-navires-marchands-touches-par-des-drones-un-capitaine-porte-disparu-20261218",
+     "original": "Mer Noire : des navires marchands touchés par des drones, un capitaine porté disparu"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Rumänien an Russland ausgeliefert, beschuldigt von Sammlerangriffen",
+     "url": "https://www.interfax.ru/russia/1137621",
+     "original": "Румыния экстрадировала в Россию обвиняемого в нападениях коллектора",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "EU fordert Iran auf, Angriffe auf Handelsschiffe zu stoppen, nachdem mindestens acht angeblich an einem einzigen Tag getroffen wurden",
+     "url": "https://www.aa.com.tr/en/europe/eu-urges-iran-to-halt-attacks-on-commercial-vessels-after-at-least-8-reportedly-struck-in-single-day/4164202",
+     "original": "EU urges Iran to halt attacks on commercial vessels after at least 8 reportedly struck in single day",
+     "hinweis": "staatliche Nachrichtenagentur"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 11,
+   "zuletzt": "2026-12-19 15:21 UTC",
+   "meldungen": [
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "China storniert einige Dune: Teil Drei Vorführungen nach den Kommentaren des Kostümbildners zum Dalai Lama",
+     "url": "https://www.cbc.ca/news/entertainment/china-dalai-lama-dune-part-three-9.7468756?cmp=rss",
+     "original": "China cancels some Dune: Part Three screenings following costume designer's comments about the Dalai Lama",
+     "teaser": "China has cancelled some screenings of Dune: Part Three, apparently following comments by the film’s costume designer on the Dalai Lama that stirred up controversy."
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "China storniert \"Duna: Part Three\"-Vorschau nach dem Kundenzitat des Dalai Lama",
+     "url": "https://g1.globo.com/pop-arte/noticia/2026/12/19/china-cancela-pre-estreia-de-duna-parte-tres-apos-figurinista-citar-dalai-lama.ghtml",
+     "original": "China cancela pré-estreia de 'Duna: Parte Três' após figurinista citar Dalai Lama",
+     "teaser": "Anya Taylor-Joy und Timothée Chalamet auf der Szene von 'Duna: Part 3' Niko Tavernise/Warner Bros. Pictures Die Vorschau des amerikanischen Films \"Dune: Part Three\" wurde in China abgesagt."
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "\"Dune 3\": das erste in China nach einer Kontroverse über ein Kostüm abgesagt",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-dune-3-la-premi%C3%A8re-en-chine-annul%C3%A9e-apr%C3%A8s-une-controverse-autour-d-un-costume",
+     "original": "\"Dune 3\" : la première en Chine annulée après une controverse autour d’un costume",
+     "teaser": "Der erste Chinese von \"Dune 3\" wurde vor dem Hintergrund einer Kontroverse um ein Kostüm abgesagt, das als vom Dalai Lama inspiriert gilt, eine Figur, die von der chinesischen Macht entehrt wird."
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "China storniert \"Dune: Part Three\"-Vorführungen nach Kommentaren des Kostümbildners zum Dalai Lama",
+     "url": "https://www.ctvnews.ca/entertainment/article/china-cancels-dune-part-three-screenings-after-comments-by-costume-designer-on-the-dalai-lama/",
+     "original": "China cancels ‘Dune: Part Three’ screenings after comments by costume designer on the Dalai Lama",
+     "teaser": "China has cancelled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer on the Dalai Lama that stirred up controversy."
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "China Cancels Dune: Teil Drei Premiere mit dem Kostüm-Furore des Dalai Lama",
+     "url": "https://en.tempo.co/read/2125989/china-cancels-dune-part-three-premiere-amid-dalai-lama-costume-furore",
+     "original": "China Cancels Dune: Part Three Premiere Amid Dalai Lama Costume Furore"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Dune-Distributor entschuldigt sich für die Kommentare des Kostümdesigners nach der Absage der China-Premiere",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "original": "Dune distributor apologises for costume designer's comments after China premiere cancelled"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "China bricht Dune-Vorführungen ab, nachdem Dalai Lama als Kostüminspiration zitiert wurde",
+     "url": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502",
+     "original": "China cancels Dune screenings after Dalai Lama cited as costume inspiration"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "China storniert \"Dune: Part Three\"-Screenings über den Dalai Lama",
+     "url": "https://www.dailysabah.com/arts/cinema/china-cancels-dune-part-three-screenings-over-dalai-lama-row",
+     "original": "China cancels ‘Dune: Part Three’ screenings over Dalai Lama row",
+     "hinweis": "regierungsnah"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "\"Dune. Part Three\": die offizielle Vorschau in China nach einer Polemik auf einem vom Dalai Lama inspirierten Kostüm abgesagt",
+     "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+     "original": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Der US-Präsident ist bereit, mit dem Kongress und China an der Kontrolle von KI zu arbeiten",
+     "url": "https://www.interfax.ru/world/1137630",
+     "original": "Президент США готов работать с конгрессом и КНР над контролем за ИИ",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Erste Vorführungen von Dune: Part Three in China angeblich nach Dalai Lama Kommentar abgesagt",
+     "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+     "original": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 11,
+   "zuletzt": "2026-12-19 14:30 UTC",
+   "meldungen": [
+    {
+     "sender": "Africanews",
+     "land": "Afrikanische Union",
+     "titel": "USA wollen mehr als 4.400 somalische Flüchtlinge abschieben",
+     "url": "http://www.africanews.com/2026/12/19/us-moves-to-deport-more-than-4400-somali-refugees/",
+     "original": "US moves to deport more than 4,400 Somali refugees",
+     "teaser": "The move allows the Department of Homeland Security to begin removal proceedings. It does not mean all those affected have already received deportation orders."
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Trump-Administration will 4.400 somalische Flüchtlinge abschieben",
+     "url": "https://en.tempo.co/read/2125980/trump-administration-moves-to-deport-4400-somali-refugees",
+     "original": "Trump Administration Moves to Deport 4,400 Somali Refugees",
+     "teaser": "The US is moving to deport Somali refugees awaiting green cards, some of whom have waited months for federal authorities to process their applications"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "USA: Tausende somalische Flüchtlinge könnten abgeschoben werden",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "original": "US says thousands of Somali refugees could be deported",
+     "teaser": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "USA deportieren 4.400 somalische Flüchtlinge; Rubio nennt Terror, Betrug und mangelnde Integration",
+     "url": "https://timesofindia.indiatimes.com/world/us/us-to-deport-4400-somali-refugees-rubio-cites-terror-fraud-and-failure-to-integrate/articleshow/136868062.cms",
+     "original": "US to deport 4,400 Somali refugees; Rubio cites terror, fraud and failure to integrate"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Die Vereinigten Staaten ebnen den Weg für die Ausweisung von Tausenden somalischen Flüchtlingen, die keinen ständigen Aufenthaltsstatus haben",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html",
+     "original": "Les Etats-Unis ouvrent la voie à l’expulsion de milliers de réfugiés somaliens n’ayant pas le statut de résident permanent"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Rubio: \"Somali ohne Green Card kann aus den USA ausgeschlossen werden\"",
+     "url": "https://www.rainews.it/articoli/2026/12/rubio-somali-senza-la-green-card-possono-essere-espulsi-dagli-usa-5cdf8c6e-9948-4438-ad1d-35ce03acc1ff.html",
+     "original": "Rubio: \"Somali senza la Green Card possono essere espulsi dagli Usa\"",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Trump-Administration erhöht den Druck auf das kubanische Regime mit neuen Sanktionen",
+     "url": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
+     "original": "Trump administration ramps up pressure on Cuban regime with new round of sanctions"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Richter befiehlt Trump-Administration, Zuschüsse im blauen Staat wieder einzuführen",
+     "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+     "original": "Judge orders Trump administration to reinstate grants in blue state"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Rubio bestimmt, dass somalische Flüchtlinge ohne ständigen Wohnsitz abgeschoben werden können",
+     "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
+     "original": "Rubio determines Somali refugees without permanent residence can be deported"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Elf ehemalige Beamte verklagen Trump-Administration wegen Widerrufs von Sicherheitsüberprüfungen",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
+     "original": "Eleven former officials sue Trump administration for revoking security clearances"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Inmitten des Nvidia-Skandals schwarze Listen der Trump-Administration Megaspeed Unit",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+     "original": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 9,
+   "zuletzt": "2026-12-19 08:57 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Donald Trump hofft auf Treffen mit Nordkoreas Diktator und droht Südkorea",
+     "url": "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss",
+     "teaser": "Der US-Präsident möchte Nordkoreas Machthaber Kim Jong Un im nächsten Jahr unbedingt treffen. Südkorea drohte er wegen der aufwendigen US-Militärpräsenz und des hohen Handelsdefizits mit einem Truppenabzug."
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Trump: \"Ich will Nordkorea wirklich zustimmen\"",
+     "url": "https://video.corriere.it/esteri/trump-vado-molto-d-accordo-con-la-corea-del-nord/858c572c-3767-4bf4-b05a-0dd102a13xlk",
+     "original": "Trump: «Vado molto d’accordo con la Corea del Nord»",
+     "teaser": "Seine Worte vor Südkoreas Präsident Lee Jae Myung"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Trump trifft Nordkoreas Führer Kim Jong-un \"irgendwann im nächsten Jahr\"",
+     "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year",
+     "original": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
+     "teaser": "Trump had predicted a meeting with Kim several times in 2026, but none have occurred. Their last face-to-face encounter came in 2019, during Trump's first term in the White House."
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Trump sagt, Nordkoreas Kim \"irgendwann im nächsten Jahr\" zu treffen",
+     "url": "https://english.aawsat.com/node/5354450",
+     "original": "Trump Says to Meet North Korea's Kim 'Sometime Next Year'"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Trump sagt, Nordkoreas Kim \"irgendwann im nächsten Jahr\" zu treffen",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
+     "original": "Trump says to meet North Korea’s Kim ‘sometime next year’"
+    },
+    {
+     "sender": "Yonhap",
+     "land": "Südkorea",
+     "titel": "(URGENT) Trump bekräftigt Engagement für den Dialog mit Nordkorea während des Gipfels mit Lee: Cheong Wa Dae",
+     "url": "https://en.yna.co.kr/view/AEN20261219003400315",
+     "original": "(URGENT) Trump reaffirms commitment to dialogue with N. Korea during summit with Lee: Cheong Wa Dae"
+    },
+    {
+     "sender": "NHK",
+     "land": "Japan",
+     "titel": "Präsident Trump: \"Wir werden planen, uns im nächsten Jahr mit Kims Sekretärin zu treffen.\"",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94165",
+     "original": "トランプ大統領“来年キム総書記との会談予定されるだろう”",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Trump sagt, Treffen mit Nordkoreas Kim Jong-un wird im nächsten Jahr geplant",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+     "original": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Trump sagt, ein Treffen mit Nordkoreas Kim Jong Un könnte nächstes Jahr stattfinden",
+     "url": "https://www.aa.com.tr/en/americas/trump-says-meeting-with-north-koreas-kim-jong-un-may-take-place-next-year/4164304",
+     "original": "Trump says meeting with North Korea's Kim Jong Un may take place next year",
+     "hinweis": "staatliche Nachrichtenagentur"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 9,
+   "zuletzt": "2026-12-19 12:02 UTC",
+   "meldungen": [
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Italiens Zahl der Todesopfer bei Schiffbruch von Migranten steigt auf 17, alle Frauen und Kinder",
+     "url": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children",
+     "original": "Italy death toll in migrant shipwreck rises to 17, all women and children",
+     "teaser": "Italian firefighters recovered two more bodies on Saturday after a rubber dinghy hit rocks and sank the previous day off Italy’s Lampedusa island, raising the death toll to 17 migrants, all women and children. Nine women and eight children "
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Kinder unter 16 Migranten getötet in Lampedusa Schiffbruch",
+     "url": "https://www.dailysabah.com/world/europe/children-among-16-migrants-killed-in-deadly-lampedusa-shipwreck",
+     "original": "Children among 16 migrants killed in deadly Lampedusa shipwreck",
+     "hinweis": "regierungsnah",
+     "teaser": "At least 16 migrants, including seven children and eight women, have died after a rubber dinghy carrying people from Libya crashed into rocks off the Italian island of Lampedusa, w..."
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Lampedusa, fand andere Leichen, darunter zwei Kinder: Salz bis 19 tot das Gleichgewicht des Schiffbruchs",
+     "url": "https://palermo.repubblica.it/cronaca/2026/12/19/news/lampedusa_trovati_i_corpi_di_una_donna_e_un_bambino_sale_a_17_morti_il_bilancio_del_naufragio-425809639/",
+     "original": "Lampedusa, trovati altri corpi fra cui due bambini: sale a 19 morti il bilancio del naufragio",
+     "teaser": "Heute Morgen im Morgengrauen wurde die Suche nach vermissten Personen nach dem Schiffbruch in den Gewässern von Cala Maluk wieder aufgenommen. Bürgermeister Mannino: \"Um Kontroversen zu vermeiden, während wir die Toten bergen.\""
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Nacht der Landung in Lampedusa, angekommen auf der Insel 133 Migranten",
+     "url": "https://www.rainews.it/articoli/2026/12/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti-d5b6a1b0-522e-43d2-b8cd-a953ddbcf1ed.html",
+     "original": "Notte di sbarchi a Lampedusa, arrivati sull'isola 133 migranti",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Zwei Jugendliche im Alter von 19 und 18 Jahren werden getötet, 3 Kinder bei einem Verkehrsunfall auf Mallorca verletzt",
+     "url": "https://www.infobae.com/america/agencias/2026/12/18/mueren-dos-jovenes-de-19-y-18-anos-y-tres-menores-resultan-heridas-en-un-accidente-de-trafico-en-mallorca/",
+     "original": "Mueren dos jóvenes de 19 y 18 años y tres menores resultan heridas en un accidente de tráfico en Mallorca"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "Schiffbruch in Lampedusa tötet 15 Migranten, darunter ein Kind mit einem T-Shirt mit dem Wort \"Hoffnung\"",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/naufragio-em-lampedusa-mata-15-migrantes-incluindo-crianca-que-vestia-camiseta-com-palavra-esperanca.shtml",
+     "original": "Naufrágio em Lampedusa mata 15 migrantes, incluindo criança que vestia camiseta com palavra 'esperança'"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Drei Mediziner unter 4 Toten, 12 Verletzte bei zwei Verkehrsunfällen in Jammu",
+     "url": "https://timesofindia.indiatimes.com/india/three-medicos-among-4-dead-12-hurt-in-two-road-accidents-in-jammu/articleshow/136861125.cms",
+     "original": "Three medicos among 4 dead, 12 hurt in two road accidents in Jammu"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Florida Eltern von Baby, das durch Waschbär in einer nicht lizenzierten Kindertagesstätte getötet wurde, sagen, dass sie \"untröstlich\" sind",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/florida-daycare-infant-racoon-death-parents",
+     "original": "Florida parents of baby killed by raccoon at unlicensed daycare say they are ‘heartbroken’"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Meloni trauert um die Opfer des tragischen Schiffbruchs auf Lampedusa",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/meloni-cordoglio-per-le-vittime-del-tragico-naufragio-a-lampedusa_23f7aca3-2828-4918-b7b0-a61afba22a6c.html",
+     "original": "Meloni, cordoglio per le vittime del tragico naufragio a Lampedusa"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 8,
+   "zuletzt": "2026-12-19 13:42 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Kuba: US-Militärs beraten offenbar über mögliche Intervention auf der Insel",
+     "url": "https://www.spiegel.de/ausland/kuba-us-militaers-beraten-offenbar-ueber-moegliche-intervention-auf-der-insel-a-047c850c-ed0c-4ce1-9026-e0e890dc1022#ref=rss",
+     "teaser": "Der Stabschef von US-Verteidigungsminister Pete Hegseth soll einem Bericht zufolge führende Generäle zu einem Planungstreffen für eine mögliche Intervention auf Kuba versammelt haben. Havanna verstärkt unterdessen die Verteidigungsmaßnahmen"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Pentagon diskutiert mögliche Militäroperationen gegen Kuba",
+     "url": "https://en.tempo.co/read/2125990/pentagon-discusses-possible-military-operations-against-cuba",
+     "original": "Pentagon Discusses Possible Military Operations Against Cuba",
+     "teaser": "The US defense officials discussed military options involving Cuba, while reports say Washington is weighing renewed Marine deployments to Guantanamo."
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Die USA könnten Venezuela als Präzedenzfall für mögliche Maßnahmen gegen Kuba folgen: Waltz",
+     "url": "https://www.aa.com.tr/en/americas/us-could-follow-venezuela-precedent-in-potential-action-against-cuba-waltz/4164418",
+     "original": "US could follow Venezuela precedent in potential action against Cuba: Waltz",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "'This is completely within our law, international law, and we'll see what the president decides,' incoming White House press secretary says"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Pentagon erhöht militärische Planung für mögliche Operationen gegen Kuba: Beamte",
+     "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
+     "original": "Pentagon ramps up military planning for potential operation targeting Cuba: Officials",
+     "teaser": "High-level Pentagon officials held a meeting this week to review and update plans related to a potential military operation targeting Cuba, two U.S. officials said."
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "USA verhängen neue Sanktionen gegen Kuba",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/gli-usa-impongono-nuove-sanzioni-a-cuba_dea2b491-a2e5-4a61-ac8b-7686686494ce.html",
+     "original": "Gli Usa impongono nuove sanzioni a Cuba"
+    },
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Wir drohen Kuba mit einer Militäroperation, und Havanna antwortete: \"Können wir dies durch einen Dialog lösen?\"",
+     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/18/eu-amenaza-a-cuba-con-una-operacion-militar-y-la-habana-responde-lo-podemos-resolver-por-el-dialogo/",
+     "original": "EU amenaza a Cuba con una operación militar... y La Habana responde: ‘Lo podemos resolver por el diálogo’"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "EU legt neue Sanktionen gegen Kuba fest und schließt zwei chinesische Solarpaneel-Importeure ein",
+     "url": "https://www.eluniversal.com.mx/mundo/eu-impone-nuevas-sanciones-a-cuba-incluye-a-2-importadoras-de-paneles-solares-chinos/",
+     "original": "EU impone nuevas sanciones a Cuba; incluye a 2 importadoras de paneles solares chinos"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "US-Planung Militäroperation in Kuba, Pentagon hielt geheime Treffen ab: Bericht",
+     "url": "https://www.ndtv.com/world-news/us-planning-military-operation-in-cuba-pentagon-held-secret-meetings-report-12484995#publisher=newsstand",
+     "original": "US Planning Military Operation In Cuba, Pentagon Held Secret Meetings: Report"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 7,
+   "zuletzt": "2026-12-19 05:13 UTC",
+   "meldungen": [
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Ukraine schlägt russische Brücke zur Krim, sagt Russland",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "original": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "teaser": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Russischer Angriff in Saporizhia, Selenskyj: \"USA-Russland-Ukraine nach den Ferien in Abu Dhabi\"",
+     "url": "https://www.rainews.it/maratona/2026/12/attacco-russo-a-zaporizhzhia-zelensky-vertice-usa-russia-ucraina-ad-abu-dhabi-dopo-le-feste-999fc6bc-ac5f-482b-933d-9839134ab981.html",
+     "original": "Attacco russo a Zaporizhzhia. Zelensky: \"Vertice Usa-Russia-Ucraina ad Abu Dhabi dopo le feste\"",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "SBS News",
+     "land": "Australien",
+     "titel": "Russland wirft der Ukraine vor, die Schlüsselbrücke zur besetzten Krim getroffen zu haben",
+     "url": "https://www.sbs.com.au/news/article/russia-accuses-ukraine-of-striking-key-bridge-to-occupied-crimea/52iudd9me",
+     "original": "Russia accuses Ukraine of striking key bridge to occupied Crimea",
+     "teaser": "The attack caused train traffic to be suspended for several hours before Russia's transport ministry said it had resumed."
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Die Ukraine trifft die Kertsch-Brücke der Krim erneut, während Selenskyj auf eine verlängerte Waffenruhe drängt",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
+     "original": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
+     "teaser": "Ukraine launched another air attack on the Kerch Bridge linking Russia to the occupied Crimean Peninsula, forcing the suspension of rail traffic across the span for hours but causing no critical damage to the structure, authorities said. “W"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Die Ukraine schlägt die Kertsch-Brücke der Krim erneut an, während Selenskyj auf einen verlängerten Waffenstillstand drängt",
+     "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/ukraine-strikes-crimeas-kerch-bridge-again-as-zelenskyy-urges-an-extended-ceasefire/",
+     "original": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Ukraine greift Krim-Brücke an, meldet Russland und stoppt Schienenverkehr",
+     "url": "https://www.eluniversal.com.mx/mundo/ucrania-ataca-de-nuevo-el-puente-de-crimea-reporta-rusia-suspenden-el-trafico-ferroviario-en-la-via/",
+     "original": "Ucrania ataca de nuevo el puente de Crimea, reporta Rusia; suspenden el tráfico ferroviario en la vía"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "Ukraine greift Krim-Brücke vor dem Waffenstillstand mit Russland an",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ucrania-ataca-ponte-da-crimeia-antes-de-tregua-com-a-russia.shtml",
+     "original": "Ucrânia ataca ponte da Crimeia antes de trégua com a Rússia"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 7,
+   "zuletzt": "2026-12-19 01:30 UTC",
+   "meldungen": [
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Jacky Liang Märsche bezahlt, um den Mythos der geteilten überseeischen Chinesen",
+     "url": "https://www.scmp.com/opinion/world-opinion/article/3378548/jacky-liang-marches-put-paid-myth-divided-overseas-chinese",
+     "original": "Jacky Liang marches put paid to the myth of divided overseas Chinese",
+     "teaser": "From the day I left China, I was repeatedly warned to guard against three things – fire, theft and fellow countrymen. Among overseas Chinese, I have often heard an even harsher version of that saying: the people most likely to hurt Chinese "
+    },
+    {
+     "sender": "CGTN",
+     "land": "China",
+     "titel": "Tausende trauern um Jacky Liang bei Beerdigung",
+     "url": "https://newsus.cgtn.com/news/2026-12-19/Thousands-mourn-Jacky-Liang-at-funeral-1SZC3ZTadnW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "original": "Thousands mourn Jacky Liang at funeral",
+     "hinweis": "staatlich",
+     "teaser": "Thousands mourn Jacky Liang at funeral"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "In New York die Beerdigung des chinesischen Kochs brutal in der U-Bahn geschlagen: Es gibt auch Bürgermeister Mamdani",
+     "url": "https://video.corriere.it/esteri/a-new-york-i-funerali-dello-chef-cinese-ucciso-in-metropolitana-presente-anche-il-sindaco-mamdani/7bf5122f-df53-4683-8f6a-b97ea308fxlk",
+     "original": "A New York i funerali dello chef cinese pestato brutalmente in metropolitana: presente anche il sindaco Mamdani",
+     "teaser": "Der 42-Jährige starb am 4. Dezember nach einem Hinterhalt in der U-Bahn"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Hunderte besuchen Beerdigung von Jacky Jie Cai Liang als Familie ruft nach Liebe, nicht Hass",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city",
+     "original": "Hundreds attend funeral of Jacky Jie Cai Liang as family calls for love, not hate",
+     "teaser": "Residents, elected officials and Liang’s family from China pay respects to chef killed by youths in subway attack Hundreds of Brooklyn residents, visitors from across the country and political and religious leaders paid their respects to th"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Tribute gießen ein, als der chinesische Koch Jacky Liang sich ausruhen ließ - zusehen",
+     "url": "https://timesofindia.indiatimes.com/world/us/tributes-pour-in-as-chinese-chef-jacky-liang-laid-to-rest-mamdani-hochul-attend-funeral-watch/articleshow/136858975.cms",
+     "original": "Tributes pour in as Chinese chef Jacky Liang laid to rest - watch"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "Trauerlieder singen \"Wir sind Jacky\" bei der Beerdigung des chinesischen Mannes, der in der New Yorker U-Bahnstation geschlagen wurde",
+     "url": "https://www.cbc.ca/news/world/new-york-subway-attack-jacky-liang-9.7467144?cmp=rss",
+     "original": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway station"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Bürgermeister Mamdani und Gouverneur Hochul würdigen Liang 'Jacky' Jie Cai",
+     "url": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619",
+     "original": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 8,
+   "zuletzt": "2026-12-19 13:38 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Lampedusa: Mindestens 17 Tote bei Bootsunglück im Mittelmeer",
+     "url": "https://www.spiegel.de/ausland/lampedusa-mindestens-17-tote-bei-bootsunglueck-im-mittelmeer-a-d8ad1e55-0dc9-4895-93c3-10fc94a293cb#ref=rss",
+     "teaser": "Ausgerechnet am Welttag der Migranten sind bei einer Havarie vor der Mittelmeerinsel Lampedusa zahlreiche Flüchtende ums Leben gekommen. Unter den Opfern sind besonders viele Frauen und Minderjährige."
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Mindestens 15 Tote bei Bootsunglück vor Lampedusa",
+     "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
+     "teaser": "Kurz vor Erreichen der Küste Lampedusas ist ein Flüchtlingsboot untergegangen. Mindestens 15 Menschen starben, überwiegend Frauen und Kinder. Die Fluchtroute über das Mittelmeer gilt immer noch als die gefährlichste auf dem Weg nach Europa."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Ennesima Tragödie des Meeres in Lampedusa: Gummon von Migranten gegen Felsen, 19 Tote",
+     "url": "https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html",
+     "original": "Ennesima tragedia del mare a Lampedusa: gommone di migranti contro gli scogli, 19 morti",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Mindestens zwölf Tote und 14 Vermisste infolge heftiger Regenfälle im Zentrum von Ecuadors Küste",
+     "url": "https://www.infobae.com/america/agencias/2026/12/19/al-menos-doce-muertos-y-14-desaparecidos-por-las-intensas-lluvias-en-el-centro-de-la-costa-de-ecuador/",
+     "original": "Al menos doce muertos y 14 desaparecidos por las intensas lluvias en el centro de la costa de Ecuador",
+     "teaser": "Die ecuadorianische Regierung hat am Freitag bestätigt, dass mindestens sieben Menschen und 14 weitere vermisste Personen in der Provinz Manabí getötet wurden - von ihrem Zentrum im Westen bis zu ihrer Küstenregion."
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Das tödliche Wetter verursacht mindestens 32 Tote und 23 Vermisste in Ecuador und Peru",
+     "url": "https://www.lefigaro.fr/international/des-intemperies-meurtrieres-font-au-moins-30-morts-et-23-disparus-en-equateur-et-au-perou-20261219",
+     "original": "Des intempéries meurtrières font au moins 32 morts et 23 disparus en Équateur et au Pérou"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "In Peru starben mindestens 21 Menschen in einem Bergdorf",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html",
+     "original": "Au Pérou, une coulée de boue fait au moins 21 morts dans un village de montagne"
+    },
+    {
+     "sender": "Asahi Shimbun",
+     "land": "Japan",
+     "titel": "4 Menschen wurden durch ein Feuer im Haus transportiert, Mutter von 60ern und Sohn von 30ern starben Chiba · Kashiwa",
+     "url": "http://www.asahi.com/articles/ASVDL7D2DVDLUDCB001M.html?ref=rss",
+     "original": "住宅火災で4人搬送、60代の母親と30代の息子が死亡 千葉・柏"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Erdrutsch in Peru tötete 21 Menschen",
+     "url": "https://www.interfax.ru/world/1137623",
+     "original": "Оползень в Перу унес жизни 21 человека",
+     "hinweis": "Nachrichtenagentur in Russland"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 7,
+   "zuletzt": "2026-12-19 15:18 UTC",
+   "meldungen": [
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Houthis behaupten Angriffe auf drei Kraftwerke im Südwesten Saudi-Arabiens",
+     "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-3-power-stations-in-southwestern-saudi-arabia/4164681",
+     "original": "Houthis claim attacks on 3 power stations in southwestern Saudi Arabia",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Group alleges attacks caused significant damage, widespread power outages in Jazan region"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Generalsekretariat des GCC: Anhaltende Huthi-Angriffe auf zivile Einrichtungen in Saudi-Arabien sind kriminelle, terroristische Handlungen",
+     "url": "https://english.aawsat.com/node/5354579",
+     "original": "GCC Sec-Gen: Continued Houthi Attacks on Civilian Facilities in Saudi Arabia Are Criminal, Terrorist Acts"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Die Huthis kündigten Angriffe auf drei Kraftwerke in Saudi-Arabien an",
+     "url": "https://www.interfax.ru/world/1137697",
+     "original": "Хуситы заявили об атаках на три электростанции в Саудовской Аравии",
+     "hinweis": "Nachrichtenagentur in Russland",
+     "teaser": "Die Ansar-Allah-Bewegung hat drei Kraftwerke im Distrikt Jizan im Südwesten Saudi-Arabiens getroffen, berichteten westliche Medien am Samstag unter Berufung auf den Huthi-Militärsprecher Yahya Sari."
+    },
+    {
+     "sender": "Saudi Gazette",
+     "land": "Saudi-Arabien",
+     "titel": "Houthi-Angriff auf Jazan Kraftwerk zieht weit verbreitete Verurteilung",
+     "url": "https://saudigazette.com.sa/article/667076/saudi-arabia/houthi-attack-on-jazan-power-station-draws-widespread-condemnation",
+     "original": "Houthi attack on Jazan power station draws widespread condemnation",
+     "teaser": "JAZAN — Bahrain, Kuwait, Jordan, the Muslim World League (MWL) and the Arab Parliament strongly condemned the continued Houthi attacks against Saudi Arabia, including the targeting of a power load distribution station in Al-Madaya in the Ja"
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Saudi-Arabien verurteilt einen Angriff der Huti auf eine elektrische Umspannstation im Südwesten des Sudan, ohne dass es zu Verletzungen kommt",
+     "url": "https://www.infobae.com/america/agencias/2026/12/19/arabia-saudi-denuncia-un-ataque-huti-contra-una-subestacion-electrica-en-el-suroeste-del-pais-sin-causar-heridos/",
+     "original": "Arabia Saudí denuncia un ataque hutí contra una subestación eléctrica en el suroeste del país sin causar heridos"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Iran-USA-Krieg und Israel, Nachrichten live | Zwei weitere Tanker in Brand geraten in der Straße von Hormuz. Saudi-Arabien, Houthi: drei Kraftwerke getroffen",
+     "url": "https://www.corriere.it/esteri/diretta-live/26_dicembre_19/iran-usa-israele-news-diretta.shtml",
+     "original": "Guerra Iran-Usa e Israele, le notizie in diretta | Altre due petroliere in fiamme nello Stretto di Hormuz. Arabia Saudita, Houthi: colpite tre centrali elettriche"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Jemens Houthis sagen, sie zielten auf Energieanlagen in ganz Saudi-Arabien",
+     "url": "https://www.ndtv.com/world-news/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-12485119#publisher=newsstand",
+     "original": "Yemen's Houthis Say They Targeted Energy Facilities Across Saudi Arabia"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 7,
+   "zuletzt": "2026-12-19 15:08 UTC",
+   "meldungen": [
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Aktuelles zum Krieg in der Ukraine",
+     "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+     "teaser": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker."
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Russland lockt SE asiatische Arbeiter mit gefälschten Stellenangeboten in den Ukraine-Krieg",
+     "url": "https://www.dailysabah.com/world/asia-pacific/russia-lures-se-asian-workers-into-ukraine-war-with-fake-job-offers",
+     "original": "Russia lures SE Asian workers into Ukraine war with fake job offers",
+     "hinweis": "regierungsnah",
+     "teaser": "Vergel Mabini believed he had found an opportunity to transform his family's fortunes when he was offered a lucrative construction job in Russia while working as a barber in Dubai...."
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "In der Ukraine schwärmt es, den Krieg zu überleben",
+     "url": "https://www.france24.com/fr/europe/20261219-ukraine-guerre-raves-techno-kiev-kharkiv",
+     "original": "En Ukraine, les raves pour survivre à la guerre",
+     "teaser": "In Kiew, Charkiw und vielen anderen ukrainischen Städten füllen sich Technoabende trotz russischer Bombardements und ständiger Luftalarme."
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "IN DIREKT, Krieg in der Ukraine: Russische Angriffe auf Zaporijia am Freitagabend töten einen",
+     "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html",
+     "original": "EN DIRECT, guerre en Ukraine : les attaques russes menées sur Zaporijia vendredi soir font un mort",
+     "teaser": "In der Nacht von Freitag auf Samstag griff Russland die Ukraine mit drei ballistischen Raketen sowie 155 Drohnen an, berichtete am Samstagmorgen die ukrainische Luftwaffe in ihrem Tagespunkt."
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Ukraine-Russland-Krieg, Nachrichten live | Rumänien: Angriffe auf drei Kaufleute von Russland gestartet. Macron: Russland wählt weiter die Eskalation",
+     "url": "https://www.corriere.it/esteri/diretta-live/26_dicembre_19/ucraina-russia-news-guerra.shtml",
+     "original": "Guerra Ucraina-Russia, le notizie in diretta | Romania: attacchi a tre mercantili lanciati da Russia. Macron: Russia continua a scegliere l'escalation"
+    },
+    {
+     "sender": "Meduza",
+     "land": "Russland",
+     "titel": "Die Europäische Kommission verlangt von Russen, die ein Schengen-Visum beantragen, dass sie bestätigen, dass sie nicht an Russlands Krieg gegen die Ukraine teilgenommen haben",
+     "url": "https://meduza.io/en/news/2026/12/18/european-commission-requires-russians-applying-for-schengen-visas-to-certify-they-haven-t-taken-part-in-russia-s-war-against-ukraine",
+     "original": "European Commission requires Russians applying for Schengen visas to certify they haven’t taken part in Russia’s war against Ukraine",
+     "hinweis": "unabhängig, Redaktion im Exil"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Russischer Angriff zerstört historische Kosakenkirche in der Ukraine Zaporischzhia",
+     "url": "https://www.euronews.com/video/2026/12/18/russian-strike-destroys-historic-cossack-church-in-ukraines-zaporizhzhia",
+     "original": "Russian strike destroys historic Cossack church in Ukraine's Zaporizhzhia"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 7,
+   "zuletzt": "2026-12-19 10:58 UTC",
+   "meldungen": [
+    {
+     "sender": "La Jornada",
+     "land": "Mexiko",
+     "titel": "Verkauft, mehr als eine Million Tickets nach Brasilien 2027",
+     "url": "https://www.jornada.com.mx/2026/12/19/deportes/a09n2dep?partner=rss",
+     "original": "Vendidos, más de un millón de boletos para Brasil 2027",
+     "teaser": "Die FIFA meldete den Verkauf von einer Million 97 Tausend 53 Tickets für Brasiliens FYROM 2027 während der ersten beiden Phasen und des Krankenhausprogramms, was einen früheren historischen Rekord darstellt."
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Mann, der eine Waffe an den ROTC-Terrorschützen der Old Dominion University verkaufte, wurde nach vorherigem Verkauf von Tatorten verurteilt",
+     "url": "https://www.foxnews.com/us/man-sold-gun-old-dominion-university-rotc-terror-shooter-sentenced-prior-crime-scene-sales",
+     "original": "Man who sold gun to Old Dominion University ROTC terror shooter sentenced after prior crime scene sales",
+     "teaser": "Kenya Mcchell Chapman, who sold the gun used in the Old Dominion University shooting, was sentenced to nearly 10 years in federal prison for straw purchases."
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Sie ordneten eine Untersuchung des Verkaufs von Land an der Grenze zu Argentinien und Chile an.",
+     "url": "https://www.infobae.com/judiciales/2026/12/18/ordenaron-profundizar-una-investigacion-por-la-venta-de-tierras-en-la-frontera-entre-argentina-y-chile/",
+     "original": "Ordenaron profundizar una investigación por la venta de tierras en la frontera entre Argentina y Chile",
+     "teaser": "Die Bundeskammer von Portiña hat neue Testmaßnahmen zur möglichen Kontrolle chilenischer Hauptstädte über ein 60.000 Hektar großes Unternehmen in Santa Cruz in Auftrag gegeben"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "GloboNews gewinnt CNN Brasilien im kumulierten 2026 und erreicht fast 50 Millionen",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globonews-vence-cnn-brasil-no-acumulado-de-2026-e-atinge-quase-50-milhoes.shtml",
+     "original": "GloboNews vence CNN Brasil no acumulado de 2026 e atinge quase 50 milhões",
+     "teaser": "GloboNews schloss das akkumulierte Jahr 2026 in der isolierten Führung unter den Nachrichtenkanälen des brasilianischen Fernsehens ab und gewann von Januar bis Dezember CNN Brasilien."
+    },
+    {
+     "sender": "Chosun Ilbo",
+     "land": "Südkorea",
+     "titel": "\"Wenn Sie bis zu 500 Millionen Dollar im ersten Jahr sind, ...\" eine Scharfschützenrettung! ML Legendary Sniper, der junge Spieler machen wird",
+     "url": "https://www.chosun.com/sports/world-baseball/2026/12/19/MQ4TSODBMQ2DKMTFGY2DCYJZMM/",
+     "original": "\"최저 연봉 500만 달러로 높이면…\" 파격 구상! ML 레전드 포수 소신 발언, 젊은 선수들을 부자로 만들자"
+    },
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Das Tesla-Werk, das nicht bei NL gebaut wurde: Hat sein Platz dem Vater von Samuel Garcia eine Million hinterlassen?",
+     "url": "https://www.elfinanciero.com.mx/estados/2026/12/18/la-planta-de-tesla-que-no-se-hizo-en-nl-terreno-dejo-millones-a-despacho-del-padre-de-samuel-garcia/",
+     "original": "La planta de Tesla que no se hizo en NL: ¿Terreno dejó millones a despacho del padre de Samuel García?"
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "Eine 1,25 Millionen Dollar teure Newtown-Einfahrt und ein Tamarama-Haus mit 9 Millionen Dollar Rabatt: Sydneys wildeste Auktionen im Jahr 2026",
+     "url": "https://www.smh.com.au/property/news/a-1-25m-newtown-driveway-and-a-tamarama-house-with-9m-discount-sydney-s-wildest-auctions-of-2026-20261219-p61koz.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "A $1.25m Newtown driveway and a Tamarama house with $9m discount: Sydney’s wildest auctions of 2026"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 7,
+   "zuletzt": "2026-12-19 07:27 UTC",
+   "meldungen": [
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Im Libanon handelt die UNO den Rückzug eines geschwächten Finul, so dass Angst vor einem \"Sicherheitsvakuum\" im Süden des Landes",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html",
+     "original": "Au Liban, l’ONU acte le retrait d’une Finul affaiblie, laissant craindre un « vide sécuritaire » dans le sud du pays",
+     "teaser": "Die am Freitag vom UN-Sicherheitsrat verabschiedete Resolution schmälert die Vorrechte der seit 2006 im Libanon stationierten Interimstruppe, aber sie löst nicht die entscheidende Frage ihrer Ablösung, während die USA kürzlich außerhalb der"
+    },
+    {
+     "sender": "SBS News",
+     "land": "Australien",
+     "titel": "UN-Sicherheitsrat unterstützt schrittweisen Rückzug der Friedenssicherung im Libanon",
+     "url": "https://www.sbs.com.au/news/article/un-security-council-backs-phased-peacekeeping-withdrawal-in-lebanon/zy0ygryfp",
+     "original": "UN Security Council backs phased peacekeeping withdrawal in Lebanon",
+     "teaser": "The departure of 7,500 UN peacekeepers has heightened fears of renewed violence in southern Lebanon."
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "UN-Resolution zum Ende der Friedensmission im Libanon",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/onu-aprova-resolucao-detalhando-fim-da-missao-de-paz-no-libano.shtml",
+     "original": "ONU aprova resolução detalhando fim da missão de paz no Líbano",
+     "teaser": "Der UN-Sicherheitsrat hat am Freitag (18) eine Resolution verabschiedet, in der er den Abzug der UNO-Truppen aus dem Libanon nach fast 50 Jahren Tätigkeit detailliert beschreibt."
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "UN-Sicherheitsrat will Friedenstruppen aus Libanon abziehen",
+     "url": "https://www.interfax.ru/world/1137614",
+     "original": "СБ ООН проголосовал за вывод миротворцев из Ливана",
+     "hinweis": "Nachrichtenagentur in Russland",
+     "teaser": "Der UN-Sicherheitsrat hat am Freitag eine Resolution verabschiedet, die den Abschluss des Mandats der Interimstruppe der Vereinten Nationen im Libanon (UNIFIL) am 31. Dezember und ihren Rückzug innerhalb von 2027 vorsieht."
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Libanon: Finul erlaubte, einige seiner Missionen im Jahr 2027 fortzusetzen",
+     "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france",
+     "original": "Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "UN-Sicherheitsrat genehmigt einige Unifil-Missionen bis 2027",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/consiglio-sicurezza-onu-autorizza-alcune-missione-dellunifil-fino-al-2027_7cf02b3c-c98c-414c-8d8a-8e6b5bb302ac.html",
+     "original": "Consiglio Sicurezza Onu autorizza alcune missione dell'Unifil fino al 2027"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Libanon sucht neue multinationale Truppe, da sich das UN-Mandat dem Ende nähert",
+     "url": "https://english.aawsat.com/node/5354221",
+     "original": "Lebanon Seeks New Multinational Force as UN Mandate Nears End"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 6,
+   "zuletzt": "2026-12-19 15:13 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1703928.html",
+     "teaser": "Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Hamas wirft Eisenkot vor, das Waffenstillstandsabkommen in Gaza zu verachten und behauptet, dass Israel die erste Phase nicht einhält",
+     "url": "https://www.eluniversal.com.mx/mundo/hamas-acusa-a-eisenkot-de-despreciar-acuerdo-de-alto-el-fuego-en-gaza-afirma-que-israel-incumple-la-primera-fase-del-pacto/",
+     "original": "Hamas acusa a Eisenkot de despreciar acuerdo de alto el fuego en Gaza; afirma que Israel incumple la primera fase del pacto",
+     "teaser": "Der Führer und Mitglied des politischen Hügels der Hamas, Basem Naim, bekräftigte sein Engagement für die Roadmap des Gaza Peace Board. Er nannte sie eine eklatante Missachtung aller getroffenen Vereinbarungen - Worte des israelischen Premi"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Gaza: Eisenkot schließt israelischen Rückzug in \"naher Zukunft\" aus",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
+     "original": "Gaza : Eisenkot exclut un retrait israélien dans \"un avenir proche\"",
+     "teaser": "Der israelische Ministerpräsident Gadi Eisenkot sagt, dass Israel den Gazastreifen in \"naher Zukunft\" nicht verlassen wird. Die Bombardements gehen weiter und die jüngsten Überschwemmungen verschlechtern die Lebensbedingungen der Bevölkerun"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Eisenkot wirft Zweifel an der Gaza-Polizei auf und schließt den bevorstehenden israelischen Rückzug aus",
+     "url": "https://english.aawsat.com/node/5354459",
+     "original": "Eisenkot Casts Doubt on Gaza Police Force, Rules Out Imminent Israeli Withdrawal"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Eisenkot schloss den schnellen Rückzug der israelischen Streitkräfte aus Gaza aus",
+     "url": "https://www.interfax.ru/world/1137587",
+     "original": "Айзенкот исключил скорый вывод ВС Израиля из сектора Газа",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Eisenkot: \"Bis zur Entwaffnung der Hamas wird die Idf bei naiven Kräften in Gaza bleiben.\"",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/eisenkot-fino-al-disarmo-di-hamas-lidf-rimarra-con-forze-ingenti-dentro_26f8767e-955c-4e65-b64d-86d396fa559a.html",
+     "original": "Eisenkot, 'fino al disarmo di Hamas, l'Idf rimarrà con forze ingenti dentro Gaza'"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 6,
+   "zuletzt": "2026-12-19 15:01 UTC",
+   "meldungen": [
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Erneuert einen anderen Google-Ingenieur inmitten von Bedenken über IA und Fortschritte zu schnell, Alarm",
+     "url": "https://www.eluniversal.com.mx/mundo/renuncia-otro-ingeniero-de-google-en-medio-de-preocupaciones-sobre-la-ia-avanza-demasiado-rapido-alerta/",
+     "original": "Renuncia otro ingeniero de Google en medio de preocupaciones sobre la IA; \"avanza demasiado rápido\", alerta",
+     "teaser": "Neel Nanda glaubt nicht, dass die Branche auf dem Weg ist, Herausforderungen der Sicherheit und Interpretation mit künstlicher Intelligenz rechtzeitig zu lösen"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "IA, Alarm von einem ehemaligen Google-Forscher, \"Sie riskieren ein Tschernobyl\"",
+     "url": "https://www.repubblica.it/economia/2026/12/19/news/ia_allarme_da_un_ex_ricercatore_google_si_rischia_una_chernobyl-425810305/",
+     "original": "IA, allarme da un ex ricercatore Google, \"si rischia una Chernobyl\"",
+     "teaser": "Es besteht die Gefahr einer Art großen, dramatischen Unfalls und die Sicherheitsmechanismen werden bald nutzlos sein, ja, außer Kontrolle geratene Agenten, deren Interessen nicht mehr denen der Menschheit entsprechen."
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Zweiter Google-Ingenieur tritt inmitten von KI-Bedenken öffentlich zurück",
+     "url": "https://english.aawsat.com/node/5354467",
+     "original": "Second Google Engineer Resigns Publicly Amid AI Concerns"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Google DeepMind AI-Sicherheitsforscher tritt zurück, warnt KI-Entwicklung bewegt sich zu schnell",
+     "url": "https://www.aa.com.tr/en/world/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast/4164389",
+     "original": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Neel Nanda, who led Google's AI interpretability team for 3 years, warns that researchers losing ability to detect deceptive behavior in increasingly powerful AI systems"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Zweiter Google-Ingenieur tritt wegen KI-Bedenken öffentlich zurück",
+     "url": "https://www.ctvnews.ca/sci-tech/article/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+     "original": "Second Google engineer resigns publicly amid AI concerns"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Führender Google-KI-Forscher tritt zurück, warnt vor \"AI Tschernobyl\" und fordert Verlangsamung",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+     "original": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 6,
+   "zuletzt": "2026-12-19 15:00 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "USA werfen China vor, Aussage von Donald Trump über Taiwan falsch zitiert zu haben",
+     "url": "https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben-a-480ad900-0f2d-4298-b68f-72587e49be7c#ref=rss",
+     "teaser": "Washington und Peking streiten über einen Satz von Donald Trump. Laut China soll sich der US-Präsident abfällig über Taiwan geäußert haben. Das dementiert ein Vertreter. Derweil liefern die USA Kampfjets an den Inselstaat."
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "Taiwan schlägt Trumps Rede über \"Made Chips in China\"",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/taiwan-rebate-falas-de-trump-sobre-chips-fabricados-na-china.shtml",
+     "original": "Taiwan rebate falas de Trump sobre chips 'fabricados na China'",
+     "teaser": "Taiwan traf am Samstag (19) Erklärungen des Präsidenten der Vereinigten Staaten, Donald Trump, über fortschrittliche Chips, die auf der Insel produziert wurden. Trump sagte, dass Chips \"in China hergestellt\" wurden, Informationen, von denen"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Trump nennt Taiwan-Chips \"Made in China\"",
+     "url": "https://en.tempo.co/read/2125975/trump-calls-taiwan-made-chips-made-in-china",
+     "original": "Trump Calls Taiwan-Made Chips 'Made in China'",
+     "teaser": "In a surprising departure from the long-standing US position of supporting Taiwan, Trump referred to Taiwan-made chips as \"made in China.\""
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Trump bezeichnet in Taiwan hergestellte Chips als \"Made in China\"",
+     "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/",
+     "original": "Trump labels Taiwan-made chips as ‘made in China’",
+     "teaser": "While U.S. policy acknowledges Beijing's position that Taiwan is a part of China, it does not endorse this stance."
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Trump behauptet, dass Chips in Taiwan hergestellt werden.",
+     "url": "https://www.eluniversal.com.mx/mundo/trump-sostiene-que-chips-se-fabrican-en-china-taiwan-pertenece-a-beijing-dice/",
+     "original": "Trump sostiene que chips \"se fabrican en Taiwán. Para ser exactos, se fabrican en China\""
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Donald Trump sagt, Chips aus Taiwan werden \"Made in China\"",
+     "url": "https://www.lefigaro.fr/international/donald-trump-declare-que-des-puces-faites-a-taiwan-sont-fabriquees-en-chine-20261218",
+     "original": "Donald Trump déclare que des puces faites à Taïwan sont «fabriquées en Chine»"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 6,
+   "zuletzt": "2026-12-19 10:40 UTC",
+   "meldungen": [
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "Trumps Veto gekippt: Was nun mit den Epstein-Files passiert",
+     "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "In einer historischen Abstimmung hat der US-Kongress ein Veto des Präsidenten überstimmt. Ein neues Transparenz-Gesetz zu den Epstein-Files tritt in Kraft. Wie geht es jetzt weiter mit der Aufklärung des Skandals?"
+    },
+    {
+     "sender": "The Citizen",
+     "land": "Südafrika",
+     "titel": "Trumps Griff auf Republikaner durch Epstein-Veto geschwächt",
+     "url": "https://www.citizen.co.za/news/news-world/trumps-grip-on-republicans-weakened-by-epstein-veto/",
+     "original": "Trump’s grip on Republicans weakened by Epstein veto",
+     "teaser": "The fear factor associated with Trump has 'diminished'"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Trump behauptet, sein Epstein-Veto sei bei republikanischen Gesetzgebern \"populär\", die ihm danken wollten - wie es passiert ist",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+     "original": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
+     "teaser": "This live blog is now closed. Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within d"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Trumps Griff auf Republikaner durch Epstein-Veto geschwächt",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/",
+     "original": "Trump’s grip on Republicans weakened by Epstein veto",
+     "teaser": "The unpopular, 80-year-old was already weakened by the Republican Party's crushing loss to the Democrats in November's U.S. midterm elections."
+    },
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Die republikanische Herausforderung für Trumps Veto setzt seine Machtgrenzen offen und erwartet ein Ende der Amtszeit",
+     "url": "https://www.lanacion.com.ar/estados-unidos/el-desafio-republicano-al-veto-de-trump-expone-los-limites-de-su-poder-y-anticipa-un-final-de-nid18122026/",
+     "original": "El desafío republicano al veto de Trump expone los límites de su poder y anticipa un final de mandato cuesta arriba"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Republikanerin Nancy Mace gegen Trumps Veto gegen Epstein-Akten: \"Wir sind nicht hier, um Pädophile zu schützen\"",
+     "url": "https://video.corriere.it/esteri/video-verticali/la-repubblicana-nancy-mace-contro-il-veto-di-trump-sugli-epstein-files-non-siamo-qui-per-proteggere-pedofili/2ef0dadb-8286-4bf0-b4bf-69640c7f9xlk",
+     "original": "La repubblicana Nancy Mace contro il veto di Trump sugli Epstein Files: «Non siamo qui per proteggere pedofili»"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 7,
+   "zuletzt": "2026-12-19 14:51 UTC",
+   "meldungen": [
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Das russische Militär kündigte neue Angriffe auf Brücken in Zaporizhia und die Überführung des Dnjepr HPP an",
+     "url": "https://www.interfax.ru/russia/1137704",
+     "original": "Военные РФ заявили о новых ударах по мостам в Запорожье и эстакаде Днепровской ГЭС",
+     "hinweis": "Nachrichtenagentur in Russland",
+     "teaser": "Das russische Verteidigungsministerium berichtete, dass am Samstag in Zaporozhye Transporteinrichtungen für den Transit von militärischer Ausrüstung und die Lieferung von Militärgütern getroffen wurden."
+    },
+    {
+     "sender": "The Moscow Times",
+     "land": "Russland",
+     "titel": "7 russische Soldaten im Wolgograder Militärkrankenhaus getötet",
+     "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
+     "original": "7 Russian Soldiers Killed in Fire at Volgograd Military Hospital",
+     "hinweis": "unabhängig, Redaktion im Exil",
+     "teaser": "The facility is part of the Defense Ministry’s 413th Military Hospital, which has served as one of Russia’s key treatment and rehabilitation centers for wounded and ill soldiers since the full-scale invasion of Ukraine."
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "7 Tote bei Feuer im Militärkrankenhaus in Russlands Wolgograd: Bericht",
+     "url": "https://www.aa.com.tr/en/eurasia/7-killed-in-fire-at-military-hospital-in-russia-s-volgograd-report/4164584",
+     "original": "7 killed in fire at military hospital in Russia’s Volgograd: Report",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Blaze destroys 1,000-square-meter building on Russian Defense Ministry hospital grounds"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Haiti: Drei salvadorianische Soldaten bei einer Offensive gegen Banden getötet",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-ha%C3%AFti-trois-militaires-salvadoriens-tu%C3%A9s-dans-une-offensive-contre-les-gangs",
+     "original": "Haïti : trois militaires salvadoriens tués dans une offensive contre les gangs",
+     "teaser": "In Haiti setzt die salvadorianische Armee ihre Operationen gegen bewaffnete Banden in der Gemeinde Carrefour bei Port-au-Prince fort. Drei salvadorische Soldaten wurden Anfang dieser Woche bei Zusammenstößen getötet, von denen auch viele Zi"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Feuerflammen, russische Bombardierung fällt auf Zaporizhzhia: Video",
+     "url": "https://www.rainews.it/video/2026/12/fuoco-fiamme-bombardamento-russo-si-abbatte-su-zaporizhzhia-video-la-guerra-in-ucraina-95bf1b76-72e6-48a4-8ed4-d4eee735a01f.html",
+     "original": "Fuoco fiamme, bombardamento russo si abbatte su Zaporizhzhia: video",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Meduza",
+     "land": "Russland",
+     "titel": "Russlands oberster General Valery Gerasimov behauptet, dass die NATO innerhalb eines Monats bis zu 300.000 Soldaten in der Nähe der russischen Grenzen stationieren könnte und \"Wege\" zur Blockade von Kaliningrad erfindet",
+     "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
+     "original": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
+     "hinweis": "unabhängig, Redaktion im Exil"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Katar feiert Nationalfeiertag mit Militärparade und fliegenden Soldaten",
+     "url": "https://www.euronews.com/2026/12/18/qatar-celebrates-national-day-with-military-parade-and-flying-soldiers",
+     "original": "Qatar celebrates National Day with military parade and flying soldiers"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 7,
+   "zuletzt": "2026-12-19 14:31 UTC",
+   "meldungen": [
+    {
+     "sender": "Clarín",
+     "land": "Argentinien",
+     "titel": "Quiniela de Córdoba: Das Ergebnis der heutigen Auslosung von Matutina, Samstag 19 Dezember",
+     "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-matutina-hoy-sabado-19-diciembre_0_c7IRQIX9VB.html",
+     "original": "Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, sábado 19 de diciembre",
+     "teaser": "Ich traf die Gewinnzahlen, die heute herauskamen und alles, was Sie wissen müssen."
+    },
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "Wettervorhersage | Samstag, 19. Dezember 2026",
+     "url": "https://www.enca.com/weather/weather-forecast-saturday-19-december-2026",
+     "original": "Weather forecast | Saturday, 19 December 2026",
+     "teaser": "Weather forecast | Saturday, 19 December 2026 Ntandoyenkosi… Sat, 12/19/2026 - 08:45"
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Risaralda Lotterien: Nobel-Ergebnisse von Samstag, 19. Dezember",
+     "url": "https://www.infobae.com/colombia/2026/12/19/loteria-de-risaralda-resultados-ganadores-del-sabado-19-de-diciembre/",
+     "original": "Lotería de Risaralda: resultados ganadores del sábado 19 de diciembre",
+     "teaser": "Ein traditionelles Glücksspiel ist zu einem Schlüsselinstrument für die Finanzierung von Initiativen in lokalen Gemeinschaften geworden"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Wettervorhersage für Samstag 19 Dezember",
+     "url": "https://www.rainews.it/video/2026/12/meteo-bb8d3b17-2d53-4dfd-866a-56a4e2d78a02.html",
+     "original": "Le previsioni del tempo per sabato 19 dicembre",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Decembrine Holiday Begins: Heute keine Zirkulationen Samstag, 19. Dezember bei CDMX und Edomex",
+     "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/18/hoy-no-circula-sabado-19-de-diciembre-de-2026-holograma-2-descansa-source-ia/",
+     "original": "Inician las vacaciones decembrinas: Hoy No Circula del sábado 19 de diciembre en CDMX y Edomex"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Ereignisse vom 19. Dezember: Justiz bestätigt Verbot der Parade zwischen Republik und Nation in Paris, während die Behörden einen Hochspannungs-Samstag befürchten",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
+     "original": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension"
+    },
+    {
+     "sender": "The Citizen",
+     "land": "Südafrika",
+     "titel": "Hitze, Regen und Hagel: Hier ist das Wetter am Samstag zu erwarten",
+     "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-19-december-2026/",
+     "original": "Heat, rain and hail: Here’s what weather to expect on Saturday"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 6,
+   "zuletzt": "2026-12-19 07:53 UTC",
+   "meldungen": [
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Japan warnt vor schwerem Erdbeben nach dem Beben der Magnitude 7,4 in Hokkaido",
+     "url": "https://www.ndtv.com/world-news/japan-warns-of-major-earthquake-after-magnitude-7-4-quake-in-hokkaido-12485625#publisher=newsstand",
+     "original": "Japan Warns Of Major Earthquake After Magnitude 7.4 Quake In Hokkaido",
+     "teaser": "A megaquake could trigger powerful shaking and a tsunami, but officials are unsure if that will happen, Disaster Management Minister Goshi Hosono said at an emergency meeting."
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Japan gibt eine Woche lang \"Megaquake\" Beratung nach Erdbeben vor Hokkaido",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
+     "original": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
+     "teaser": "A powerful offshore quake registering a magnitude of 7.4 struck near Japan’s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country’s meteorological agency said. The Japan Meteorological Agency later i"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "\"Megaquake\" Beratung in Japan nach Magnitude-7,2 Tremor vor Hokkaido",
+     "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620",
+     "original": "'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido",
+     "teaser": "Officials say the chance of a magnitude-8 tremor occurring within one week has risen to 1 per cent following Friday's earthquake."
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Magnitude 7.2 Erdbeben schlägt vor Nord-Japan",
+     "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
+     "original": "Magnitude 7.2 earthquake strikes off northern Japan",
+     "teaser": "The Japanese prime minister advised those that \"experienced strong shaking\" to remain vigilant, warning that \"further earthquakes of a similar magnitude may occur.\""
+    },
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Nordjapans Erdbeben: Ein Beben von 7,2 wurde in der Hokkaido-Präfektur erschüttert",
+     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/18/terremoto-en-el-norte-de-japon-sismo-de-72-sacude-a-prefectura-de-hokkaido/",
+     "original": "Terremoto en el norte de Japón: Sismo de 7.2 ‘sacude’ a prefectura de Hokkaido"
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "Magnitude 7.2 Erdbeben schlägt vor Japan",
+     "url": "https://www.smh.com.au/world/asia/magnitude-7-2-earthquake-strikes-off-japan-20261219-p61nob.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "Magnitude 7.2 earthquake strikes off Japan"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 6,
+   "zuletzt": "2026-12-18 22:24 UTC",
+   "meldungen": [
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Justin Timberlake war mit 3 Jahren Opfer von sexuellem Missbrauch: Ich hatte Zeit, das Geschehene zu assimilieren.",
+     "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/18/justin-timberlake-revela-que-fue-victima-de-abuso-sexual-a-los-3-anos/",
+     "original": "⁠Justin Timberlake fue víctima de abuso sexual a los 3 años: ‘Me costó tiempo asimilar lo que ocurrió’",
+     "teaser": "Justin Timberlake enthüllte, dass sie im Alter von 3 Jahren in seinem Apple TV-Dokument missbraucht wurde. Ihre Mutter erzählte, wie sie Details darüber trafen, was auf Memphers Bericht passiert war und etwas falsch mit ihnen als Folge dies"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "Justin Timberlake behauptet, er sei als Kleinkind missbraucht worden",
+     "url": "https://www.cbc.ca/news/entertainment/justin-timberlake-alleges-abuse-9.7467777?cmp=rss",
+     "original": "Justin Timberlake alleges he was abused as a toddler",
+     "teaser": "Justin Timberlake alleges he was abused as a child while attending a Baptist-run daycare in Memphis, Tenn., in the latest episode of a docuseries on Apple TV."
+    },
+    {
+     "sender": "Global News",
+     "land": "Kanada",
+     "titel": "Justin Timberlake sagt, dass er als Kleinkind von Pastor in Dokumentarfilm missbraucht wurde",
+     "url": "https://globalnews.ca/news/12198266/justin-timberlake-abuse-pastor-documentary/",
+     "original": "Justin Timberlake says he was abused as a toddler by pastor in documentary",
+     "teaser": "Justin Timberlake says in the latest installment of his new documentary series that he was abused as a young child by a church pastor at a Christian day care centre."
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Justin Timberlake enthüllt, dass er als Kleinkind sexuell missbraucht wurde",
+     "url": "https://www.abc.net.au/news/2026-12-19/justin-timberlake-sexually-abused/107519496",
+     "original": "Justin Timberlake reveals he was sexually abused as a toddler",
+     "teaser": "The pop star tells a new documentary about his career that he was abused at a daycare centre when he was three years old."
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Justin Timberlake: Der Sänger verrät, dass er im Alter von 3 Jahren sexuell missbraucht wurde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/18/justin-timberlake-le-chanteur-revele-avoir-ete-agresse-sexuellement-a-l-age-de-3-ans_6822837_3224.html",
+     "original": "Justin Timberlake : le chanteur révèle avoir été agressé sexuellement à l’âge de 3 ans"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Justin Timberlake sagt, dass Kindesmissbrauch \"eine Schockwelle durch unsere Familie\" gesendet hat: Dokumentarfilm",
+     "url": "https://www.foxnews.com/entertainment/justin-timberlake-says-childhood-abuse-sent-a-shockwave-through-our-family-documentary",
+     "original": "Justin Timberlake says childhood abuse sent ‘a shockwave through our family’: documentary"
+    }
+   ]
+  }
+ ],
+ "deutschland_weitere": [
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Entdecken Sie das ZDF-Nachrichtenstudio",
+   "url": "https://3d.zdf.de/nachrichten-studio-design/",
+   "teaser": "Nach 12 Jahren erscheinen die ZDF-Nachrichten im neuen Look. Werfen Sie einen Blick hinter die Kulissen – und entdecken das neue Studio in unserer 3D-Story."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Aktuelle Pressemitteilungen des ZDF",
+   "url": "https://presseportal.zdf.de/pressemitteilungen/",
+   "teaser": "Aktuelle Pressemitteilungen des ZDF"
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Aufruf zu landesweiten Protesten in Frankreich",
+   "url": "https://www.tagesschau.de/video/video-1704110.html",
+   "teaser": "Aufruf zu landesweiten Protesten in Frankreich"
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "tagesschau in 100 Sekunden",
+   "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1704108.html",
+   "teaser": "tagesschau in 100 Sekunden"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Sparkassen-Einbruch von Gelsenkirchen: Gutachten rügt Sicherheitsmängel",
+   "url": "https://www.spiegel.de/panorama/sparkassen-einbruch-von-gelsenkirchen-gutachten-ruegt-sicherheitsmaengel-a-36d32221-a5f8-4ffb-8a4a-07296f2b7c73#ref=rss",
+   "teaser": "Beim Schließfach-Coup von Gelsenkirchen erbeuteten Unbekannte 150 Millionen Euro von Kunden der Sparkasse. Ein Gutachten, das dem SPIEGEL vorliegt, könnte für die Bank nun zum Desaster werden."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Packender Zielsprint: Wimpernschlag entscheidet über Armbrusters ersten Saisonsieg",
+   "url": "https://www.n-tv.de/sport/Wintersport/Wimpernschlag-entscheidet-ueber-Armbrusters-ersten-Saisonsieg-id31663938.html",
+   "teaser": "Kombiniererin Nathalie Armbruster zeigt ihre Laufstärke und belohnt sich in Ramsau mit dem ersten Saisonsieg. Am Ende entscheidet im packenden Zielsprint weniger als ein Wimpernschlag."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Podest für DSV-Athletin: Skispringerin Reisch verpasst knapp ersten deutschen Sieg seit zwei Jahren",
+   "url": "https://www.n-tv.de/sport/Wintersport/Skispringerin-Reisch-verpasst-knapp-ersten-deutschen-Sieg-seit-zwei-Jahren-id31663809.html",
+   "teaser": "Die deutsche Skispringerin Agnes Reisch setzt bei der Tournee-Generalprobe ein Ausrufezeichen. Beim Springen in Engelberg muss sie sich nur der überlegenen Japanerin Nozomi Maruyama geschlagen geben und fliegt zum zweiten Mal in dieser Sais"
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Schlagzeilen",
+   "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+   "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Kombiniererin Armbruster mit erstem Saisonsieg",
+   "url": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-116.html",
+   "teaser": "Nathalie Armbruster beschert den deutschen Kombiniererinnen in Ramsau den ersten Weltcupsieg des Winters. Die Wintersport-News im Überblick."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Werder-Frauen lassen nach oben abreißen",
+   "url": "https://www.zdfheute.de/sport/frauen-bundesliga-fussball-tabelle-spiele-statistiken-ergebnisse-liveticker-100.html",
+   "teaser": "So läuft der Spieltag in der Fußball-Bundesliga der Frauen: Spielplan, Konferenz-Liveticker, Ergebnisse, Tabelle."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Die Linke: Gregor Gysi sieht Gefahr einer gezielten Unterwanderung der Linken",
+   "url": "https://www.spiegel.de/politik/deutschland/die-linke-gregor-gysi-sieht-gefahr-einer-gezielten-unterwanderung-der-linken-a-e0048a92-cbbb-4e58-a399-c73e99d631cc#ref=rss",
+   "teaser": "Wird die Linke von radikalen Neumitgliedern für falsche Zwecke missbraucht? Der Politiker Gregor Gysi warnt die Führung der Partei davor, Antisemitismus in den eigenen Reihen zu tolerieren."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Skispringen: Reisch fliegt auf Platz zwei",
+   "url": "https://www.zdfheute.de/sport/wintersport/skispringen-weltcup-agnes-reisch-100.html",
+   "teaser": "Neun Tage vor Beginn der Vierschanzentournee springt Agnes Reisch beim Weltcup in Engelberg auf Rang zwei. Nicht am Start war Selina Freitag nach einem Sturz."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Rasante Aufholjagd in Umfragen: Dieser Bürgermeister attackiert Le Pen überraschend von rechts",
+   "url": "https://www.n-tv.de/politik/Dieser-Buergermeister-attackiert-Le-Pen-ueberraschend-von-rechts-id31655274.html",
+   "teaser": "Wie Präsident Milei in Argentinien zielt David Lisnard in Frankreich darauf, den Staat zu schreddern. Der Bürgermeister von Cannes will in den Élysée einziehen. Er macht der Favoritin Le Pen ernsthafte Konkurrenz im rechten Lager - mit Posi"
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Janniks Familie macht sich für Organspenden stark",
+   "url": "https://www.zdfheute.de/video/panorama-organspende-jannik-video-100.html",
+   "teaser": "Mit 19 Jahren erleidet Jannik bei einem Autounfall ein tödliches Schädel-Hirn-Trauma. Ärzte sprechen seine Familie auf Organspende an. Sie muss entscheiden, ob er das gewollt hätte."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+   "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
+   "teaser": "Die Berliner Polizei hat einen 23-jährigen islamistischen Gefährder vorsorglich festgenommen. Der Mann soll gegen polizeiliche Auflagen verstoßen haben. Die Festnahme erfolgte in der Nacht zum zehnten Jahrestag des Terroranschlags am Breits"
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Mit Auto durch U-Bahn-Tunnel: Irrfahrt in Stuttgart",
+   "url": "https://www.zdfheute.de/video/panorama-stuttgart-ubahn-polizeieinsatz-video-100.html",
+   "teaser": "Ein Mann ist mit seinem Auto in der Nacht in Stuttgart durch einen Stadtbahn-Tunnel gefahren. Mutmaßlich war er betrunken."
+  },
+  {
+   "sender": "Deutsche Welle",
+   "land": "Deutschland",
+   "titel": "Afrikas Opposition zunehmend unter Druck",
+   "url": "https://www.dw.com/de/afrikas-opposition-zunehmend-unter-druck/a-80247273?maca=de-rss-de-all-1119-xml-mrss",
+   "teaser": "Oppositionelle in Afrika sehen sich durch Verhaftungswellen in ihrer Arbeit behindert, politische Aktivitäten sind zunehmend beschränkt. Ein Muster, das sich in vielen Ländern beobachten lässt."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Dobrindt will Arbeitsgruppe offenbar nicht einberufen",
+   "url": "https://www.zdfheute.de/politik/deutschland/afd-verbotsverfahren-arbeitsgruppe-dobrindt-dagegen-100.html",
+   "teaser": "Zwölf Länder haben im Bundesrat für eine Arbeitsgruppe gestimmt, die ein mögliches AfD-Verbot prüfen soll. Laut einem Bericht will Innenminister Dobrindt sie aber nicht einberufen."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
+   "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
+   "teaser": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+   "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+   "teaser": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "»Ungeduld des Herzens« am Wiener Burgtheater: Taugt eine Liebeskatastrophe als Vorbotin der Weltkriegskatastrophe?",
+   "url": "https://www.spiegel.de/kultur/ungeduld-des-herzens-am-wiener-burgtheater-taugt-eine-liebeskatastrophe-als-vorbotin-der-weltkriegskatastrophe-a-0a1e89b1-c4d7-4496-84ac-97ddec3d0439#ref=rss",
+   "teaser": "Jan Bosse hat in Wien eine Bühnenversion von Stefan Zweigs Erfolgsroman »Ungeduld des Herzens« auf die Bühne gestellt. Und macht aus dem Schmachtstoff eine manchmal kluge, manchmal rührende Komödie."
+  },
+  {
+   "sender": "Deutsche Welle",
+   "land": "Deutschland",
+   "titel": "Holodomor: 102 Jahre alter Ukrainer erinnert an Hungersnot von 1933",
+   "url": "https://www.dw.com/de/holodomor-102-jahre-alter-ukrainer-erinnert-an-hungersnot-von-1933/a-80256766?maca=de-rss-de-all-1119-xml-mrss",
+   "teaser": "Der 102-jährige Mychajlo Rudenko berichtet der DW, wie seiner Familie während des Holodomor 1932/33 alle Lebensmittel weggenommen wurden, wie Angehörige verhungerten und wie seine Mutter versuchte, ihre Kinder zu retten."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "tagesschau",
+   "url": "https://www.tagesschau.de/tagesschau/ts-82704.html",
+   "teaser": "tagesschau"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Polizeieinsatz bei \"The Todd\": \"Scrubs\"-Star Robert Maschio vorübergehend festgenommen",
+   "url": "https://www.n-tv.de/leute/Scrubs-Star-Robert-Maschio-voruebergehend-festgenommen-id31663772.html",
+   "teaser": "Für Robert Maschio endet ein Abend in Kalifornien hinter Gittern. Dem Serienstar wird häusliche Gewalt vorgeworfen, ein Familienmitglied soll leichte Verletzungen davongetragen haben. Schon bald muss sich der Schauspieler vor Gericht verant"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Hunderte Schüler betroffen: Elternrat fordert nach Zeugnispanne in Niedersachsen Entschädigungen",
+   "url": "https://www.n-tv.de/panorama/Elternrat-fordert-nach-Zeugnispanne-in-Niedersachsen-Entschaedigungen-id31663720.html",
+   "teaser": "Jahrelang bleiben Fehler bei der Vergabe von Zeugnissen in Niedersachsen unentdeckt - mit schwerwiegenden Folgen für Betroffene. Nach der Entdeckung weiterer Fehler steigt der Druck auf das Kultusministerium - Elternvertreter fordern Entsch"
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Auto fährt in Stuttgart über Gleise im Stadtbahntunnel",
+   "url": "https://www.tagesschau.de/video/video-1704080.html",
+   "teaser": "Auto fährt in Stuttgart über Gleise im Stadtbahntunnel"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Ökostrom in Norddeutschland: Küstenstädte fordern Steuereinnahmen aus Offshore-Windparks",
+   "url": "https://www.spiegel.de/politik/deutschland/oekostrom-in-norddeutschland-kuestenstaedte-fordern-steuereinnahmen-aus-offshore-windparks-a-fa3b05df-e1c2-4475-826f-a34f0bc50423#ref=rss",
+   "teaser": "Windräder in Nord- und Ostsee bringen Millionen an Gewerbesteuer ein, die Städte an den Küsten profitieren davon aber kaum. Nun klagen mehrere Kommunen, um mehr Geld zu bekommen."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Verschwörungsglaube ungebrochen: Schwurbler unterm Weihnachtsbaum - und nun?",
+   "url": "https://www.n-tv.de/panorama/Schwurbler-unterm-Weihnachtsbaum-und-nun-id31660333.html",
+   "teaser": "Nicht allen Menschen bescheren die anstehenden Feiertage ein entspanntes Familienfest. Neben banalen Konflikten sind manche mit seltsamen Ideologien konfrontiert: Wie reagiert man, wenn die eigenen Eltern an die Herrschaft von Echsenmensche"
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Polizei nimmt islamistischen Gefährder vorsorglich fest",
+   "url": "https://www.zdfheute.de/politik/deutschland/festnahme-islamist-anschlag-100.html",
+   "teaser": "Die Berliner Polizei hat einen Mann aus der islamistischen Szene vorsorglich festgenommen. Er soll Weihnachtsmärkte besucht haben, obwohl ihm das verboten sei."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Verbündete nicht konsultiert: US-Demokraten wollen Iran-Krieg untersuchen",
+   "url": "https://www.n-tv.de/politik/US-Demokraten-wollen-Iran-Krieg-untersuchen-id31663731.html",
+   "teaser": "Im neuen Jahr übernehmen die Demokraten die Mehrheit im Kongress. Senator Chris Coons will dann auch den Iran-Krieg untersuchen lassen. Er macht US-Präsident Donald Trump schwere Vorwürfe. Auch nach einer Lösung des Konflikts soll gesucht w"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "KSC verliert Tor-Spektakel: Hertha BSC wischt kleinsten Zweifel torreich vom Tisch",
+   "url": "https://www.n-tv.de/sport/fussball/Hertha-BSC-wischt-kleinsten-Zweifel-torreich-vom-Tisch-id31663664.html",
+   "teaser": "Zweimal in Folge lässt Hertha BSC unnötig Punkte liegen, doch am 15. Spieltag der 2. Fußball-Bundesliga wischen die schon meilenweit enteilten Hauptstädter Hoffnungen auf ein bevorstehendes Ende der Wunder-Serie vom Tisch. Verfolger Wolfsbu"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "»Back to the Beginning« von Black Sabbath: Fröhliche Höllenfahrt",
+   "url": "https://www.spiegel.de/kultur/back-to-the-beginning-von-black-sabbath-froehliche-hoellenfahrt-a-c0613a8f-a1a9-47f9-923e-7a58456a76a2#ref=rss",
+   "teaser": "Der »größte Tag in der Geschichte des Heavy Metal« ist nun auch in Albumlänge zu erleben: »Back to the Beginning« feiert den Live-Abschied von Ozzy Osbourne und Black Sabbath – 17 Tage vor seinem Tod."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Noch ein Ritual: Wichteltrend beschäftigt Eltern in der Weihnachtszeit zusätzlich",
+   "url": "https://www.n-tv.de/panorama/Wichteltrend-beschaeftigt-Eltern-in-der-Weihnachtszeit-zusaetzlich-id31650537.html",
+   "teaser": "Kindern wird in der Weihnachtszeit einiges geboten. Manche werden jetzt auch noch täglich von einem Wichtel unterhalten. Für die Eltern bedeutet das vor allem Stress. Was es damit auf sich hat."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Trotz Kritik an KI-Plänen: US-Luftfahrtbehörde will Fluglotsen durch Algorithmen ersetzen",
+   "url": "https://www.n-tv.de/panorama/US-Luftfahrtbehoerde-will-Fluglotsen-durch-Algorithmen-ersetzen-id31663631.html",
+   "teaser": "Die US-Flugsicherung will Künstliche Intelligenz ans Steuer lassen: Hoch über den Wolken sollen Algorithmen Flugzeuge lotsen, Menschen greifen demnach nur im Notfall ein. Kritiker schlagen Alarm."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Serena Williams: Bereut Beichte über Schwangerschaft gegenüber Schwester Venus",
+   "url": "https://www.spiegel.de/sport/tennis/serena-williams-bereut-beichte-ueber-schwangerschaft-gegenueber-schwester-venus-a-4c139a67-e65f-468a-9c87-4ff446514487#ref=rss",
+   "teaser": "Im Finale der Australian Open 2017 trafen Serena und Venus Williams aufeinander. Kurz davor offenbart Serena sich, gewinnt das Endspiel – und ärgert sich bis heute darüber."
+  }
+ ]
+}
