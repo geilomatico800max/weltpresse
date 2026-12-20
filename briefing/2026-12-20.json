@@ -1,0 +1,556 @@
+{
+ "datum": "2026-12-20",
+ "titel": "Aufruhr in Tel Aviv, Drohnen vor Rumänien",
+ "einleitung": "Der Sonntag beginnt mit Unruhe an mehreren Fronten: In Israel eskaliert der Machtkampf zwischen dem abgelösten Netanjahu und der neuen Regierung Eisenkot auf der Straße, vor Rumäniens Küste treffen Drohnen erneut Handelsschiffe – und Bukarest zeigt auf Moskau. Dazu setzt Donald Trump Verbündete wie Südkorea unter Druck und genehmigt milliardenschwere Waffenverkäufe an Israel, während in Frankreich der Protest gegen hohe Preise anhält.",
+ "lesezeit": 11,
+ "basis": "2.690 Meldungen von 65 Sendern aus 21 Ländern",
+ "erstellt": "2026-12-20T06:13:57+01:00",
+ "top": [
+  {
+   "ueberschrift": "Israel: Gewalt bei Protesten gegen die neue Regierung Eisenkot",
+   "absaetze": [
+    "Gut eine Woche nach dem Machtwechsel in Israel ist die Lage auf der Straße eskaliert. Tausende Menschen folgten am Samstag dem Aufruf des abgelösten Ministerpräsidenten Benjamin Netanjahu und demonstrierten gegen die neue Regierung von Gadi Eisenkot. Es war nach Angaben mehrerer Sender die größte Kundgebung seit Eisenkots Amtsantritt. In Tel Aviv kam es zu Zusammenstößen mit der Polizei.",
+    "Die Angaben zur Bilanz gehen auseinander und stiegen im Laufe der Nacht: Zunächst war von sechs verletzten Polizisten die Rede, später meldete die israelische Polizei laut ANSA 29 verletzte Beamte und mehr als 20 Festnahmen. Die Behörden hatten im Vorfeld ausdrücklich vor Gewalt gegen Araber gewarnt.",
+    "Netanjahu, der Israel viele Jahre regiert hat, ruft seine Anhänger offen dazu auf, die neue Regierung zu stürzen. Laut Infobae verband er das mit dem Appell, überall, aber ohne Gewalt zu protestieren. Für Eisenkot ist es ein unruhiger Start. Seine Regierung steht zugleich außenpolitisch unter Druck: Laut Rai News stellt sie der Hamas eine Frist von vier Monaten zur Entwaffnung, andernfalls drohe eine neue Offensive."
+   ],
+   "perspektiven": "Westliche Sender von BBC bis ABC Australien stellen Netanjahus Sturz-Aufruf in den Mittelpunkt, der Spiegel betont die Warnungen vor Gewalt gegen Araber. Die russische Agentur Interfax meldet knapp die verletzten Polizisten, ohne auf den politischen Hintergrund einzugehen.",
+   "quellen": [
+    {
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86#ref=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+    },
+    {
+     "name": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_c5dc1c88-f38f-4461-9680-437d2a56a74a.html"
+    },
+    {
+     "name": "ABC News (Australien)",
+     "url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Drohnen treffen drei Handelsschiffe vor Rumänien – Bukarest beschuldigt Moskau",
+   "absaetze": [
+    "Vor der rumänischen Schwarzmeerküste sind drei Handelsschiffe von Drohnen getroffen worden. Auf einem Tanker brach Feuer aus, ein Kapitän wird vermisst. Rumänien ließ F-16-Kampfjets aufsteigen; eine der Maschinen schoss nach Berichten von ANSA und dem Sydney Morning Herald eine Drohne über dem Schwarzen Meer ab.",
+    "Präsident Nicușor Dan macht Russland für die Angriffe verantwortlich und wirft Moskau zudem eine Verletzung des rumänischen Luftraums vor. Bukarest spricht von einer unverantwortlichen Eskalation; laut Fox News warnte Dan vor einem größeren Krieg gegen Europa. Es ist nicht der erste Vorfall dieser Art: Schiffe im Schwarzen Meer werden seit Wochen immer wieder mit Drohnen attackiert.",
+    "Die Angriffe treffen ein NATO- und EU-Mitglied direkt vor der eigenen Küste. Europäische Vertreter verurteilten sie, und die EU arbeitet nach Angaben von Le Monde an einem Notfallprotokoll, um Mitgliedstaaten bei feindseligen Akten unterhalb der Schwelle eines bewaffneten Angriffs rasch zu unterstützen. Kanadische Medien berichten von wachsender Sorge, Moskau könne gezielt eine Eskalation mit Europa suchen, um dessen Unterstützung für die Ukraine zu schwächen."
+   ],
+   "perspektiven": "Die Berichterstattung reicht von Australien bis Argentinien und ist weitgehend einheitlich; die staatliche türkische Agentur Anadolu hebt die europäischen Verurteilungen hervor, russische Sender im Rohmaterial greifen die Vorwürfe nicht auf.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/politik/Rumaenien-wirft-Russland-Drohnenangriffe-auf-Handelsschiffe-vor-id31663101.html"
+    },
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/en/europe/european-officials-condemn-drone-strikes-on-ships-off-romanias-black-sea-coast/4164765"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Trump droht Südkorea mit Truppenabzug und will Kim Jong Un treffen",
+   "absaetze": [
+    "US-Präsident Donald Trump hat beim Treffen mit Südkoreas Präsident Lee Jae Myung die Zukunft der in Südkorea stationierten US-Soldaten an das Handelsdefizit geknüpft. Werde das Ungleichgewicht nicht abgebaut, würden die Truppen abgezogen, sagte Trump laut Guardian. Er verwies auf die hohen Kosten der Militärpräsenz.",
+    "Im selben Atemzug kündigte Trump an, Nordkoreas Machthaber Kim Jong Un irgendwann im kommenden Jahr treffen zu wollen; wo, wisse er noch nicht. Ähnliche Ankündigungen hatte er laut Euronews in diesem Jahr bereits mehrfach gemacht, ohne dass es dazu kam – das letzte persönliche Treffen der beiden liegt bis 2019 zurück.",
+    "Seoul bemüht sich um Gelassenheit: Südkoreanische Regierungsvertreter spielten einen unmittelbar bevorstehenden Abzug herunter, beide Seiten wollen über Handel und Sicherheit weiterverhandeln, auch über atomgetriebene U-Boote. Lee erklärte, Staaten sollten Verantwortung für ihre eigene Verteidigung übernehmen; Südkorea erhöht seine Verteidigungsausgaben auf 3,5 Prozent der Wirtschaftsleistung."
+   ],
+   "perspektiven": "Deutsche Medien rücken die Drohung gegen einen engen Verbündeten in den Vordergrund, der Korea Herald die Verknüpfung mit dem Handelsdefizit. Die staatliche Nachrichtenagentur Yonhap betont dagegen Trumps Bekenntnis zum Dialog mit Nordkorea.",
+   "quellen": [
+    {
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
+    },
+    {
+     "name": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10974551"
+    },
+    {
+     "name": "Yonhap",
+     "url": "https://en.yna.co.kr/view/AEN20261219003400315"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "USA genehmigen Waffenverkäufe an Israel für fast sieben Milliarden Dollar",
+   "absaetze": [
+    "Die Trump-Regierung hat Rüstungsgeschäfte mit Israel im Wert von fast sieben Milliarden US-Dollar auf den Weg gebracht. Insgesamt geht es laut ABC Australien um Verkäufe von 7,7 Milliarden Dollar an vier Länder, darunter auch die Vereinigten Arabischen Emirate. Laut Times of India umfasst das Paket unter anderem Zehntausende Bomben und Ausrüstung für Luftangriffe.",
+    "Der Kongress wurde dabei umgangen. Eine demokratische Senatorin lehnt das Geschäft entschieden ab, sieht das Parlament übergangen und forderte, Israel müsse die Waffenruhe im Gazastreifen uneingeschränkt einhalten. Ein Abgeordneter warf der Regierung laut Anadolu vor, die Feiertage zu nutzen, um die Verkäufe durchzudrücken.",
+    "Der Zeitpunkt ist heikel: Die Waffenruhe in Gaza gilt als brüchig, am Freitag meldete France 24 erneut Tote, darunter Kinder, durch israelische Angriffe. Zudem wurden bei einem israelischen Angriff auf den syrischen Golanhöhen vier UN-Blauhelme aus Nepal getötet (siehe Kurzmeldungen)."
+   ],
+   "perspektiven": "In westlichen Medien steht der Konflikt mit dem Kongress im Vordergrund; die staatliche türkische Agentur Anadolu und Times of India betonen Umfang und Art der Waffen. Die Angaben zur Summe schwanken zwischen sechs und sieben Milliarden Dollar.",
+   "quellen": [
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/politik/USA-genehmigen-Waffenverkaeufe-an-Israel-id31663197.html"
+    },
+    {
+     "name": "ABC News (Australien)",
+     "url": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/defence/international/tens-of-thousands-of-bombs-airstrike-equipment-trump-clears-7bn-arms-sale-to-israel-despite-dems-oppn/articleshow/136867557.cms"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/en/americas/us-congressman-says-trump-administration-using-holidays-to-push-weapons-sales-to-israel/4164357"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Frankreich: 73.000 Menschen protestieren gegen hohe Preise, fast 700 Festnahmen",
+   "absaetze": [
+    "In Frankreich sind erneut Zehntausende gegen soziale Ungleichheit und hohe Lebenshaltungskosten auf die Straße gegangen. Nach Angaben des Innenministeriums beteiligten sich landesweit 73.000 Menschen, davon 5.500 in Paris. Innenminister Laurent Nuñez meldete fast 700 Festnahmen; vereinzelt kam es zu neuen Gewaltausbrüchen.",
+    "Die Regierung hatte rund 70.000 Polizisten aufgeboten und in den Innenstädten mehrerer Großstädte, darunter Marseille und Lyon, Kundgebungen verboten. Sie wollte damit eine Wiederholung der Ausschreitungen und Plünderungen vom Oktober verhindern.",
+    "Laut n-tv begann die Protestwelle Mitte September mit Kundgebungen von Schülern; inzwischen dominiert der Zorn über die hohen Lebenshaltungskosten. Für die Regierung bleibt die Bewegung eine Belastungsprobe, zumal sie nicht immer friedlich verläuft."
+   ],
+   "perspektiven": "Die tagesschau hob zunächst die geringe Beteiligung hervor, später die Festnahmen. Die russische Agentur Interfax berichtet ausführlich über die Teilnehmerzahlen, die South China Morning Post über das Polizeiaufgebot.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/panorama/Hunderte-Festnahmen-bei-neuen-Protesten-in-Frankreich-id31664378.html"
+    },
+    {
+     "name": "NDTV",
+     "url": "https://www.ndtv.com/world-news/france-deploys-70-000-police-amid-new-renewed-protests-over-cost-of-living-12487560#publisher=newsstand"
+    },
+    {
+     "name": "Interfax",
+     "url": "https://www.interfax.ru/world/1137719"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+   "absaetze": [
+    "Luigi Mangione ist in New York zu mehr als 35 Jahren Haft verurteilt worden. Der 28-Jährige hatte gestanden, Brian Thompson, den Chef des Krankenversicherers UnitedHealthcare, ausgespäht und erschossen zu haben. Damit endet nach Einschätzung des Guardian eine fast zweijährige Saga, die die USA erschüttert hat.",
+    "Die Urteilsverkündung war von Emotionen geprägt: Thompsons Mutter konfrontierte den Täter im Gerichtssaal und nannte ihn laut NDTV einen Feigling; nach Angaben der BBC entschuldigte sich Mangione. Vor dem Gericht versammelten sich dennoch Unterstützer des Verurteilten.",
+    "Der Fall hatte weit über das Verbrechen hinaus Wellen geschlagen. Die Tötung erschütterte die Chefetagen der US-Wirtschaft und rückte zugleich den Unmut vieler Amerikaner über ihre Krankenversicherer ins Licht der Öffentlichkeit."
+   ],
+   "perspektiven": "Die Meldung lief in zehn Ländern; italienische Medien wie der Corriere della Sera zeigten vor allem die Unterstützerszene vor dem Gericht, indische und britische Sender die Konfrontation mit der Mutter des Opfers.",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/luigi-mangione-haft-35-jahre-versicherungschef-erschossen-100.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+    },
+    {
+     "name": "NDTV",
+     "url": "https://www.ndtv.com/world-news/healthcare-ceo-brian-thompsons-mother-confronts-killer-luigi-mangione-in-court-coward-12485429#publisher=newsstand"
+    },
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "kurz": [
+  {
+   "rubrik": "Deutschland",
+   "meldungen": [
+    {
+     "ueberschrift": "Gedenken zehn Jahre nach dem Anschlag am Breitscheidplatz",
+     "text": "Politiker und Hinterbliebene haben in Berlin der 13 Todesopfer des Anschlags auf den Weihnachtsmarkt 2016 gedacht. Bundespräsident Steinmeier sprach von einem unersetzlichen Verlust und kritisierte, dass es damals an Hilfsangeboten für Betroffene gefehlt habe. Wenige Stunden zuvor war in Berlin ein islamistischer Gefährder festgenommen worden.",
+     "quellen": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html"
+      },
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/panorama/breitscheidplatz-berlin-politiker-und-hinterbliebene-gedenken-opfern-des-anschlags-a-4db88011-9166-4aed-b861-fe493e0afd43#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Zwei Tote bei ICE-Unfall an Bahnübergang bei Potsdam",
+     "text": "In Brandenburg ist ein Auto an einem Bahnübergang mit einem ICE zusammengestoßen, zwei Menschen kamen ums Leben. Die Strecke Berlin–Hannover war gesperrt; seit Samstagabend ist ein Gleis wieder frei, Züge aus der Gegenrichtung müssen weiter umgeleitet werden.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/panorama/ice-unfall-brandenburg-tote-100.html"
+      },
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/panorama/Nach-ICE-Unfall-bei-Potsdam-ein-Gleis-wieder-frei-id31664507.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Freie Wähler wählen nach Aiwangers Tod eine Doppelspitze",
+     "text": "Sechs Wochen nach dem Tod von Hubert Aiwanger haben Bayerns Freie Wähler Landrätin Sonja Rahm und Digitalminister Fabian Mehring an die Spitze gewählt, beide mit rund 92 Prozent. Erstmals führt eine Doppelspitze die Partei.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Freie-Waehler-waehlen-nach-Aiwangers-Tod-erstmals-Doppelspitze-id31664331.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Sachsen-Anhalt: CDU-Kommission prüft Umgang mit der AfD",
+     "text": "Die CDU-Fraktion im Magdeburger Landtag will in einer Kommission unter Holger Stahlknecht Alternativen zur bisherigen Abgrenzung von der AfD prüfen. In Sachsen-Anhalt regiert inzwischen AfD-Ministerpräsident Ulrich Siegmund; Fans des 1. FC Magdeburg protestierten am Samstag gegen dessen Sparkurs.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Magdeburger-CDU-Kommission-prueft-Alternativen-zur-Brandmauer-id31664475.html"
+      },
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/sport/fussball/Magdeburg-Fans-senden-Botschaft-an-Ministerpraesident-Ulrich-Siegmund-id31664464.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Politik international",
+   "meldungen": [
+    {
+     "ueberschrift": "USA bereiten Abschiebung von 4.400 somalischen Flüchtlingen vor",
+     "text": "US-Außenminister Marco Rubio hat festgestellt, dass Somalier ohne dauerhaften Aufenthaltsstatus abgeschoben werden können; er begründet das mit einer Gefahr für die nationale Sicherheit. Damit kann das Heimatschutzministerium Verfahren gegen mehr als 4.400 Menschen einleiten, Abschiebebescheide gibt es aber noch nicht.",
+     "quellen": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+      },
+      {
+       "name": "Africanews",
+       "url": "http://www.africanews.com/2026/12/19/us-moves-to-deport-more-than-4400-somali-refugees/"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Melania Trump wehrt sich gegen Epstein-Spekulationen",
+     "text": "Die First Lady hat dem republikanischen Abgeordneten Thomas Massie grundlose Lügen vorgeworfen. Er hatte ohne Belege angedeutet, die Epstein-Akten könnten peinliche Informationen über sie enthalten – ein für eine Präsidentengattin ungewöhnlicher öffentlicher Angriff.",
+     "quellen": [
+      {
+       "name": "CBC News",
+       "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957?cmp=rss"
+      },
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/ausland/melania-trump-ueber-jeffrey-epstein-first-lady-weist-spekulationen-zurueck-a-0b5ed256-e179-4034-8b0e-fc10c93dd733#ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Konflikte & Krieg",
+   "meldungen": [
+    {
+     "ueberschrift": "US-Geheimdienste verdächtigen Russland nach Explosion in Serbien",
+     "text": "Hinter der Explosionsserie in einer Sprengstofffabrik nahe Belgrad, bei der vor einer Woche 16 Menschen starben und mehr als 1.700 verletzt wurden, vermuten US-Geheimdienste laut New York Times den russischen Militärgeheimdienst GRU. Offiziell ist die Ursache weiter ungeklärt.",
+     "quellen": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+      },
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Vier UN-Blauhelme auf den Golanhöhen getötet",
+     "text": "Bei einem israelischen Angriff im Süden Syriens sind vier Friedenssoldaten aus Nepal ums Leben gekommen. Der UN-Sicherheitsrat verurteilte den Angriff, forderte eine rasche Untersuchung und verlängerte das Mandat der Golan-Mission UNDOF; Nepal verlangt volle Rechenschaft. Auch die Kongo-Mission Monusco wurde um ein Jahr verlängert.",
+     "quellen": [
+      {
+       "name": "Anadolu Ajansı",
+       "url": "https://www.aa.com.tr/en/world/un-security-council-condemns-israeli-strike-that-killed-4-nepali-peacekeepers-in-syrias-golan-heights/4164353"
+      },
+      {
+       "name": "NDTV",
+       "url": "https://www.ndtv.com/world-news/nepal-demands-full-accountability-after-israeli-strike-kills-peacekeepers-12487676#publisher=newsstand"
+      },
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/world/article/un-extends-peacekeeping-mission-in-congo-for-a-year/"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Ukraine klagt Verdächtigen nach Autobombe in Kiew an",
+     "text": "Der ukrainische Geheimdienst hat einen 66-jährigen, in Russland geborenen Mann wegen eines Autobombenanschlags in Kiew angeklagt, bei dem vier Menschen starben, darunter ein hochdekorierter Kommandeur. Der Mann soll nach Belarus geflohen sein und auf Anweisung Russlands gehandelt haben.",
+     "quellen": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Selenskyj: Dreiergespräche in Abu Dhabi nach den Feiertagen",
+     "text": "Nach einem russischen Angriff auf Saporischschja kündigte der ukrainische Präsident an, Gespräche zwischen den USA, Russland und der Ukraine sollten nach den Feiertagen in Abu Dhabi stattfinden. Italienische Medien melden zudem einen neuen Angriff auf die Krim-Brücke.",
+     "quellen": [
+      {
+       "name": "Rai News",
+       "url": "https://www.rainews.it/maratona/2026/12/attacco-russo-a-zaporizhzhia-zelensky-vertice-usa-russia-ucraina-ad-abu-dhabi-dopo-le-feste-999fc6bc-ac5f-482b-933d-9839134ab981.html"
+      },
+      {
+       "name": "la Repubblica",
+       "url": "https://www.repubblica.it/esteri/2026/12/20/diretta/guerra_ucraina_russia_news_oggi-425811934/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Wirtschaft & Finanzen",
+   "meldungen": [
+    {
+     "ueberschrift": "E-Auto-Boom: 100.000 Neuzulassungen im November",
+     "text": "Nach Daten des Kraftfahrt-Bundesamts sind die Zulassungen neuer Elektroautos drastisch gestiegen. Der Bundesumweltminister spricht von einem Boom und erwartet, dass er sich im kommenden Jahr fortsetzt.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/wirtschaft/Umweltminister-freut-sich-ueber-E-Auto-Boom-id31664417.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Indonesien erwartet 30 Prozent mehr Handel mit der EU",
+     "text": "Mit dem Wirtschaftsabkommen IEU-CEPA soll der Handel zwischen Indonesien und der EU um 30 Prozent wachsen. Zugleich braucht der staatliche Stromversorger PLN nach eigenen Angaben mindestens 188 Milliarden US-Dollar für die Energiewende.",
+     "quellen": [
+      {
+       "name": "ANTARA",
+       "url": "https://en.antaranews.com/news/450683/indonesia-eu-trade-targeted-to-grow-30-percent-under-ieu-cepa"
+      },
+      {
+       "name": "ANTARA",
+       "url": "https://en.antaranews.com/news/450764/pln-seeks-us188-billion-to-accelerate-energy-transition"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "KI",
+   "meldungen": [
+    {
+     "ueberschrift": "Google-Forscher kündigen und warnen vor KI-Unfall",
+     "text": "Ein Sicherheitsforscher von Google DeepMind hat gekündigt und gewarnt, die KI-Entwicklung verlaufe zu schnell; es ist bereits der zweite Google-Ingenieur, der öffentlich aus diesem Grund geht. Er befürchtet eine Art Tschernobyl der KI, etwa durch außer Kontrolle geratene KI-Agenten.",
+     "quellen": [
+      {
+       "name": "CBC News",
+       "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss"
+      },
+      {
+       "name": "la Repubblica",
+       "url": "https://www.repubblica.it/economia/2026/12/19/news/ia_allarme_da_un_ex_ricercatore_google_si_rischia_una_chernobyl-425810305/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Unwetter & Klima",
+   "meldungen": [
+    {
+     "ueberschrift": "Dutzende Tote durch El-Niño-Regen in Ecuador und Peru",
+     "text": "Heftige Regenfälle, verstärkt durch ein besonders starkes El-Niño-Ereignis, haben in Ecuador und Peru Überschwemmungen und Erdrutsche ausgelöst. El Financiero meldet 74 Tote in Ecuador und 21 in Peru, wo eine Schlammlawine ein Bergdorf traf; die Opferzahlen schwanken je nach Quelle. Im ecuadorianischen Küstenort San Vicente wird nach Vermissten gesucht.",
+     "quellen": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+      },
+      {
+       "name": "El Financiero",
+       "url": "https://www.elfinanciero.com.mx/mundo/2026/12/19/videos-lluvias-por-el-nino-dejan-74-muertos-en-ecuador-y-21-en-peru-buscan-a-desaparecidos/"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Justiz & Kriminalität",
+   "meldungen": [
+    {
+     "ueberschrift": "US-Soldat wegen Wetten auf Maduros Sturz verurteilt",
+     "text": "Ein Geschworenengericht in Manhattan hat den Elitesoldaten Gannon Ken Van Dyke, der an der Gefangennahme des venezolanischen Ex-Präsidenten Nicolás Maduro beteiligt war, wegen Betrugs verurteilt. Er soll mit geheimem Wissen rund 32.000 Dollar auf Polymarket gesetzt und über 400.000 Dollar gewonnen haben; von weiteren Vorwürfen wurde er freigesprochen.",
+     "quellen": [
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674?maca=de-rss-de-all-1119-xml-mrss"
+      },
+      {
+       "name": "Times of India",
+       "url": "https://timesofindia.indiatimes.com/world/us/wager-and-war-us-soldier-convicted-for-betting-on-maduro-capture-winning-400k/articleshow/136882296.cms"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Richter verbietet Inhaftierung von Migranten in Guantanamo",
+     "text": "Ein US-Bundesgericht hat der Regierung untersagt, Abzuschiebende auf dem Marinestützpunkt Guantanamo Bay festzuhalten – ein Rückschlag für Trumps Einwanderungspolitik.",
+     "quellen": [
+      {
+       "name": "Tempo",
+       "url": "https://en.tempo.co/read/2125979/federal-judge-bars-us-from-detaining-immigrants-at-guantanamo-bay"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Sport",
+   "meldungen": [
+    {
+     "ueberschrift": "Thomas Müller gewinnt mit Vancouver die MLS",
+     "text": "Die Vancouver Whitecaps haben vor Rekordkulisse erstmals den Titel in der Major League Soccer gewonnen. Für Thomas Müller ist es der 36. Titel seiner Karriere; er verglich ihn mit seiner ersten Meisterschaft mit dem FC Bayern.",
+     "quellen": [
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/fussball/mehr-internationale-ligen/mueller-mit-vancouver-erstmals-mls-champion,mueller-holt-mls-titel-100.html"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/sport/fussball-mls-thomas-mueller-vancouver-whitecaps-100.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "BVB verliert in Leipzig und verpasst die Wintermeisterschaft",
+     "text": "Mit zwei Platzverweisen und ohne echte Chance unterlag Borussia Dortmund bei RB Leipzig mit 0:2 und verspielte damit die Herbstmeisterschaft.",
+     "quellen": [
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Handballerinnen greifen nach dem EM-Titel",
+     "text": "Die deutschen Handballerinnen stehen im EM-Finale gegen Frankreich. Kapitänin Antje Döll gibt sich selbstbewusst: Ihr Team sei gemacht, um Geschichte zu schreiben.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/sport/video/das-aktuelle-sportstudio/handball-em-frauen-antje-doell-schaltgespraech-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Kultur",
+   "meldungen": [
+    {
+     "ueberschrift": "China sagt Premieren von »Dune: Part Three« ab",
+     "text": "Peking hat Premierenvorführungen des Films offiziell wegen Programmanpassungen abgesagt. Hintergrund ist offenbar eine Äußerung der Kostümbildnerin, ein Kostüm sei vom Dalai Lama inspiriert; der Verleiher hat sich laut BBC entschuldigt. China betrachtet den exilierten tibetischen Geistlichen als Separatisten.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/kultur/kino/dune-3-china-sagt-filmpremieren-von-dune-3-wohl-wegen-kommentar-zu-dalai-lama-ab-a-7fe52004-52b0-442b-8956-e7b2857174ec#ref=rss"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Panorama",
+   "meldungen": [
+    {
+     "ueberschrift": "Mindestens 17 Tote bei Bootsunglück vor Lampedusa",
+     "text": "Ausgerechnet am Welttag der Migranten sind vor der italienischen Insel zahlreiche Flüchtende ums Leben gekommen, unter ihnen viele Frauen und Minderjährige.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/ausland/lampedusa-mindestens-17-tote-bei-bootsunglueck-im-mittelmeer-a-d8ad1e55-0dc9-4895-93c3-10fc94a293cb#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Brand in Militärkrankenhaus in Wolgograd",
+     "text": "Bei einem Feuer in einem Militärkrankenhaus in Wolgograd, das seit Kriegsbeginn verwundete Soldaten behandelt, sind sieben russische Soldaten gestorben. Die Behörden ermitteln wegen Fahrlässigkeit.",
+     "quellen": [
+      {
+       "name": "The Moscow Times",
+       "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575"
+      },
+      {
+       "name": "Interfax",
+       "url": "https://www.interfax.ru/russia/1137696"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Earthshot-Preis 2027 in Sydney",
+     "text": "Prinz William vergibt seinen Umweltpreis im kommenden Jahr in Sydney und wird dafür erstmals seit 13 Jahren Australien besuchen. Kylie Minogue, Cate Blanchett und Robert Irwin wirkten an der Ankündigung mit.",
+     "quellen": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
+      },
+      {
+       "name": "Sydney Morning Herald",
+       "url": "https://www.smh.com.au/world/prince-william-to-visit-australia-next-year-20261220-p61nqs.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "geschichte": {
+  "jahr": 1951,
+  "titel": "Vier Glühbirnen in Idaho: Der erste Atomstrom der Welt",
+  "text": "Am 20. Dezember 1951 legte Projektleiter Harold Lichtenberger in der Wüste bei Arco im US-Bundesstaat Idaho einen Schalter um – und vier Glühbirnen zu je 200 Watt begannen zu leuchten. Der Strom stammte aus dem Experimental Breeder Reactor I, kurz EBR-I. Zum ersten Mal hatte ein Kernreaktor elektrische Energie erzeugt. Schon am nächsten Tag lieferte die Anlage genug Strom für das gesamte Gebäude.\n\nDer Reaktor war mehr als ein Stromerzeuger. Er war der erste funktionierende Brutreaktor: Uran-238 sollte darin Neutronen einfangen und zu spaltbarem Plutonium werden, sodass mehr Brennstoff entsteht als verbraucht wird. Gekühlt wurde er mit einem flüssigen Metallgemisch aus Natrium und Kalium. Die Idee ging auf eine Studie zurück, die Lichtenberger 1949 mit den Manhattan-Projekt-Veteranen Walter Zinn und Aaron Novick verfasst hatte.\n\nEBR-I lief bis 1963. Der Traum vom unerschöpflichen Brennstoff verblasste später, doch die vier Glühbirnen stehen bis heute für den Beginn der zivilen Kernenergie – und für eine Debatte über Atomkraft, die nun schon 75 Jahre andauert. Das Gebäude ist heute eine nationale historische Stätte und kann besichtigt werden.",
+  "bild": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ebr-1.zdv.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "quelle": {
+   "name": "Wikipedia: Experimental Breeder Reactor I",
+   "url": "https://de.wikipedia.org/wiki/Experimental_Breeder_Reactor_I"
+  }
+ }
+}
