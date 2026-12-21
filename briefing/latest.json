@@ -1,186 +1,181 @@
 {
- "datum": "2026-12-20",
- "titel": "Aufruhr in Tel Aviv, Drohnen vor Rumänien",
- "einleitung": "Der Sonntag beginnt mit Unruhe an mehreren Fronten: In Israel eskaliert der Machtkampf zwischen dem abgelösten Netanjahu und der neuen Regierung Eisenkot auf der Straße, vor Rumäniens Küste treffen Drohnen erneut Handelsschiffe – und Bukarest zeigt auf Moskau. Dazu setzt Donald Trump Verbündete wie Südkorea unter Druck und genehmigt milliardenschwere Waffenverkäufe an Israel, während in Frankreich der Protest gegen hohe Preise anhält.",
+ "datum": "2026-12-21",
+ "titel": "Straßenkampf in Tel Aviv, Feuer am Schwarzen Meer",
+ "einleitung": "Der Wochenbeginn steht im Zeichen politischer Machtkämpfe auf der Straße: In Israel eskalieren die Proteste gegen die neue Regierung Eisenkot, im Libanon mobilisiert die Hisbollah Zehntausende gegen ihre Entwaffnung. Zugleich spitzt sich der Konflikt zwischen Russland und Europa zu – von der erneut angegriffenen Krim-Brücke über Drohnen vor Rumänien bis zum Verdacht, Moskaus Militärgeheimdienst stecke hinter der Explosionskatastrophe in Serbien. In Washington reagiert der Senat auf den Nvidia-Skandal mit schärferen Chip-Exportregeln.",
  "lesezeit": 11,
- "basis": "2.690 Meldungen von 65 Sendern aus 21 Ländern",
- "erstellt": "2026-12-20T06:13:57+01:00",
+ "basis": "2.631 Meldungen von 64 Sendern aus 21 Ländern und Regionen",
+ "erstellt": "2026-12-21T06:08:56+01:00",
  "top": [
   {
-   "ueberschrift": "Israel: Gewalt bei Protesten gegen die neue Regierung Eisenkot",
+   "ueberschrift": "Israel: Netanjahu ruft zum Sturz der Regierung auf – Straßenschlachten in Tel Aviv",
    "absaetze": [
-    "Gut eine Woche nach dem Machtwechsel in Israel ist die Lage auf der Straße eskaliert. Tausende Menschen folgten am Samstag dem Aufruf des abgelösten Ministerpräsidenten Benjamin Netanjahu und demonstrierten gegen die neue Regierung von Gadi Eisenkot. Es war nach Angaben mehrerer Sender die größte Kundgebung seit Eisenkots Amtsantritt. In Tel Aviv kam es zu Zusammenstößen mit der Polizei.",
-    "Die Angaben zur Bilanz gehen auseinander und stiegen im Laufe der Nacht: Zunächst war von sechs verletzten Polizisten die Rede, später meldete die israelische Polizei laut ANSA 29 verletzte Beamte und mehr als 20 Festnahmen. Die Behörden hatten im Vorfeld ausdrücklich vor Gewalt gegen Araber gewarnt.",
-    "Netanjahu, der Israel viele Jahre regiert hat, ruft seine Anhänger offen dazu auf, die neue Regierung zu stürzen. Laut Infobae verband er das mit dem Appell, überall, aber ohne Gewalt zu protestieren. Für Eisenkot ist es ein unruhiger Start. Seine Regierung steht zugleich außenpolitisch unter Druck: Laut Rai News stellt sie der Hamas eine Frist von vier Monaten zur Entwaffnung, andernfalls drohe eine neue Offensive."
+    "Am zweiten Wochenende in Folge sind Anhänger des abgewählten Regierungschefs Benjamin Netanjahu gegen das neue Kabinett von Ministerpräsident Gadi Eisenkot auf die Straße gegangen. In Tel Aviv kam es am Samstagabend zu schweren Zusammenstößen mit der Polizei; die italienische Agentur ANSA meldet 45 Festnahmen und 43 verletzte Beamte. Im Süden des Landes wurde laut Spiegel zeitweise der Parlamentspräsident von Demonstranten belagert. Le Figaro berichtet zudem von antiarabischen Parolen unter den Protestierenden.",
+    "Netanjahu will den Machtverlust nicht hinnehmen und hat seine Anhänger offen dazu aufgerufen, die neue Regierung zu stürzen. Eisenkot verurteilte die Gewalt und kündigte an, politisch motivierte Gewalt auf den Straßen nicht zu dulden; zugleich mahnte er die Opposition zur Mäßigung. Der Sicherheitsminister warf Netanjahu laut Guardian vor, Hass gegen die Polizei zu schüren.",
+    "Parallel arbeitet die Regierung an ihrer Agenda: Sie billigte nach Angaben der türkischen Agentur Anadolu einen Ausschuss, der die Befreiung ultraorthodoxer Männer vom Militärdienst prüfen soll – eines der umstrittensten Themen der israelischen Politik. Für Israel ist die Lage brisant, weil der Machtwechsel in die Zeit des Iran-Kriegs fällt und die Frage nach einem geordneten Übergang die Stabilität des Landes berührt."
    ],
-   "perspektiven": "Westliche Sender von BBC bis ABC Australien stellen Netanjahus Sturz-Aufruf in den Mittelpunkt, der Spiegel betont die Warnungen vor Gewalt gegen Araber. Die russische Agentur Interfax meldet knapp die verletzten Polizisten, ohne auf den politischen Hintergrund einzugehen.",
+   "perspektiven": "Kaum ein Thema wurde so breit aufgegriffen: 30 Sender aus 17 Ländern berichteten. Während europäische Medien vor allem die Gewalt und Netanjahus Rolle betonen, hebt die staatliche türkische Agentur Anadolu die Wehrdienst-Frage hervor; Fox News stellt dagegen die Aussicht auf enge Beziehungen zwischen Trump und Eisenkot in den Vordergrund.",
    "quellen": [
     {
      "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86#ref=rss"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+     "url": "https://www.spiegel.de/ausland/israel-netanyahu-ruft-zu-regierungssturz-auf-eisenkot-zur-maessigung-a-bdf1847f-2bfa-4f85-84cc-7fc10d828cb5#ref=rss"
     },
     {
      "name": "ANSA",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_c5dc1c88-f38f-4461-9680-437d2a56a74a.html"
-    },
-    {
-     "name": "ABC News (Australien)",
-     "url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010"
-    },
-    {
-     "name": "n-tv",
-     "url": "https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Drohnen treffen drei Handelsschiffe vor Rumänien – Bukarest beschuldigt Moskau",
-   "absaetze": [
-    "Vor der rumänischen Schwarzmeerküste sind drei Handelsschiffe von Drohnen getroffen worden. Auf einem Tanker brach Feuer aus, ein Kapitän wird vermisst. Rumänien ließ F-16-Kampfjets aufsteigen; eine der Maschinen schoss nach Berichten von ANSA und dem Sydney Morning Herald eine Drohne über dem Schwarzen Meer ab.",
-    "Präsident Nicușor Dan macht Russland für die Angriffe verantwortlich und wirft Moskau zudem eine Verletzung des rumänischen Luftraums vor. Bukarest spricht von einer unverantwortlichen Eskalation; laut Fox News warnte Dan vor einem größeren Krieg gegen Europa. Es ist nicht der erste Vorfall dieser Art: Schiffe im Schwarzen Meer werden seit Wochen immer wieder mit Drohnen attackiert.",
-    "Die Angriffe treffen ein NATO- und EU-Mitglied direkt vor der eigenen Küste. Europäische Vertreter verurteilten sie, und die EU arbeitet nach Angaben von Le Monde an einem Notfallprotokoll, um Mitgliedstaaten bei feindseligen Akten unterhalb der Schwelle eines bewaffneten Angriffs rasch zu unterstützen. Kanadische Medien berichten von wachsender Sorge, Moskau könne gezielt eine Eskalation mit Europa suchen, um dessen Unterstützung für die Ukraine zu schwächen."
-   ],
-   "perspektiven": "Die Berichterstattung reicht von Australien bis Argentinien und ist weitgehend einheitlich; die staatliche türkische Agentur Anadolu hebt die europäischen Verurteilungen hervor, russische Sender im Rohmaterial greifen die Vorwürfe nicht auf.",
-   "quellen": [
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
-    },
-    {
-     "name": "n-tv",
-     "url": "https://www.n-tv.de/politik/Rumaenien-wirft-Russland-Drohnenangriffe-auf-Handelsschiffe-vor-id31663101.html"
-    },
-    {
-     "name": "CBC News",
-     "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html"
-    },
-    {
-     "name": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/en/europe/european-officials-condemn-drone-strikes-on-ships-off-romanias-black-sea-coast/4164765"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Trump droht Südkorea mit Truppenabzug und will Kim Jong Un treffen",
-   "absaetze": [
-    "US-Präsident Donald Trump hat beim Treffen mit Südkoreas Präsident Lee Jae Myung die Zukunft der in Südkorea stationierten US-Soldaten an das Handelsdefizit geknüpft. Werde das Ungleichgewicht nicht abgebaut, würden die Truppen abgezogen, sagte Trump laut Guardian. Er verwies auf die hohen Kosten der Militärpräsenz.",
-    "Im selben Atemzug kündigte Trump an, Nordkoreas Machthaber Kim Jong Un irgendwann im kommenden Jahr treffen zu wollen; wo, wisse er noch nicht. Ähnliche Ankündigungen hatte er laut Euronews in diesem Jahr bereits mehrfach gemacht, ohne dass es dazu kam – das letzte persönliche Treffen der beiden liegt bis 2019 zurück.",
-    "Seoul bemüht sich um Gelassenheit: Südkoreanische Regierungsvertreter spielten einen unmittelbar bevorstehenden Abzug herunter, beide Seiten wollen über Handel und Sicherheit weiterverhandeln, auch über atomgetriebene U-Boote. Lee erklärte, Staaten sollten Verantwortung für ihre eigene Verteidigung übernehmen; Südkorea erhöht seine Verteidigungsausgaben auf 3,5 Prozent der Wirtschaftsleistung."
-   ],
-   "perspektiven": "Deutsche Medien rücken die Drohung gegen einen engen Verbündeten in den Vordergrund, der Korea Herald die Verknüpfung mit dem Handelsdefizit. Die staatliche Nachrichtenagentur Yonhap betont dagegen Trumps Bekenntnis zum Dialog mit Nordkorea.",
-   "quellen": [
-    {
-     "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss"
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_13dbe2a8-048a-4e85-b0db-0d6cfd556500.html"
     },
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+     "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
-    },
-    {
-     "name": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10974551"
-    },
-    {
-     "name": "Yonhap",
-     "url": "https://en.yna.co.kr/view/AEN20261219003400315"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "USA genehmigen Waffenverkäufe an Israel für fast sieben Milliarden Dollar",
-   "absaetze": [
-    "Die Trump-Regierung hat Rüstungsgeschäfte mit Israel im Wert von fast sieben Milliarden US-Dollar auf den Weg gebracht. Insgesamt geht es laut ABC Australien um Verkäufe von 7,7 Milliarden Dollar an vier Länder, darunter auch die Vereinigten Arabischen Emirate. Laut Times of India umfasst das Paket unter anderem Zehntausende Bomben und Ausrüstung für Luftangriffe.",
-    "Der Kongress wurde dabei umgangen. Eine demokratische Senatorin lehnt das Geschäft entschieden ab, sieht das Parlament übergangen und forderte, Israel müsse die Waffenruhe im Gazastreifen uneingeschränkt einhalten. Ein Abgeordneter warf der Regierung laut Anadolu vor, die Feiertage zu nutzen, um die Verkäufe durchzudrücken.",
-    "Der Zeitpunkt ist heikel: Die Waffenruhe in Gaza gilt als brüchig, am Freitag meldete France 24 erneut Tote, darunter Kinder, durch israelische Angriffe. Zudem wurden bei einem israelischen Angriff auf den syrischen Golanhöhen vier UN-Blauhelme aus Nepal getötet (siehe Kurzmeldungen)."
-   ],
-   "perspektiven": "In westlichen Medien steht der Konflikt mit dem Kongress im Vordergrund; die staatliche türkische Agentur Anadolu und Times of India betonen Umfang und Art der Waffen. Die Angaben zur Summe schwanken zwischen sechs und sieben Milliarden Dollar.",
-   "quellen": [
-    {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "name": "n-tv",
-     "url": "https://www.n-tv.de/politik/USA-genehmigen-Waffenverkaeufe-an-Israel-id31663197.html"
-    },
-    {
-     "name": "ABC News (Australien)",
-     "url": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/defence/international/tens-of-thousands-of-bombs-airstrike-equipment-trump-clears-7bn-arms-sale-to-israel-despite-dems-oppn/articleshow/136867557.cms"
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/slogans-anti-arabes-policiers-blesses-a-tel-aviv-les-manifestations-des-partisans-de-benyamin-netanyahou-degenerent-20261220"
     },
     {
      "name": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/en/americas/us-congressman-says-trump-administration-using-holidays-to-push-weapons-sales-to-israel/4164357"
+     "url": "https://www.aa.com.tr/en/middle-east/israeli-government-approves-formation-of-committee-to-examine-military-service-exemptions-for-ultra-orthodox-jews/4165329"
     }
    ]
   },
   {
-   "ueberschrift": "Frankreich: 73.000 Menschen protestieren gegen hohe Preise, fast 700 Festnahmen",
+   "ueberschrift": "Ukraine greift Krim-Brücke erneut an – Rumänien beschuldigt Russland wegen Drohnen auf Frachter",
    "absaetze": [
-    "In Frankreich sind erneut Zehntausende gegen soziale Ungleichheit und hohe Lebenshaltungskosten auf die Straße gegangen. Nach Angaben des Innenministeriums beteiligten sich landesweit 73.000 Menschen, davon 5.500 in Paris. Innenminister Laurent Nuñez meldete fast 700 Festnahmen; vereinzelt kam es zu neuen Gewaltausbrüchen.",
-    "Die Regierung hatte rund 70.000 Polizisten aufgeboten und in den Innenstädten mehrerer Großstädte, darunter Marseille und Lyon, Kundgebungen verboten. Sie wollte damit eine Wiederholung der Ausschreitungen und Plünderungen vom Oktober verhindern.",
-    "Laut n-tv begann die Protestwelle Mitte September mit Kundgebungen von Schülern; inzwischen dominiert der Zorn über die hohen Lebenshaltungskosten. Für die Regierung bleibt die Bewegung eine Belastungsprobe, zumal sie nicht immer friedlich verläuft."
+    "Die Brücke über die Straße von Kertsch ist zum zweiten Mal innerhalb weniger Tage Ziel eines ukrainischen Angriffs geworden. Nach russischen Angaben wurden rund 200 Drohnen und Raketen auf das Bauwerk abgefeuert, das die 2014 annektierte Halbinsel mit dem russischen Festland verbindet. Die japanische Zeitung Asahi berichtet, diesmal sei der Eisenbahnteil getroffen worden, der Verkehr sei vollständig blockiert. La Repubblica schreibt von einer isolierten Krim, die teils ohne Strom sei. Die russische Agentur Interfax meldet, Zugreisenden werde angeboten, umzukehren oder in eine Notunterkunft im Badeort Anapa gebracht zu werden.",
+    "Zeitgleich setzte Russland seine Angriffe auf die Ukraine fort: Bei Schlägen auf eine ukrainische Stadt kamen laut Politico Europe vier Menschen ums Leben, Dutzende wurden verletzt.",
+    "Auch am westlichen Schwarzen Meer wächst die Spannung. Rumäniens Präsident Nicușor Dan machte Russland für Drohnenangriffe auf drei Handelsschiffe in rumänischen Gewässern verantwortlich, eines davon geriet in Brand. Rumänische F-16-Piloten schossen eine Drohne ab, die in den Luftraum des Nato-Landes eingedrungen war. Kanada und die EU verurteilten die Angriffe. Für Europa ist das ein Warnsignal, weil der Krieg zunehmend auf Nato-Gebiet und zivile Schifffahrt übergreift."
    ],
-   "perspektiven": "Die tagesschau hob zunächst die geringe Beteiligung hervor, später die Festnahmen. Die russische Agentur Interfax berichtet ausführlich über die Teilnehmerzahlen, die South China Morning Post über das Polizeiaufgebot.",
+   "perspektiven": "Westliche Medien wie der Guardian ordnen den Brückenangriff in die wachsenden Spannungen zwischen Russland und Europa ein; die russische Agentur Interfax konzentriert sich auf die praktischen Folgen für Reisende, ohne die Angriffe politisch einzuordnen.",
    "quellen": [
     {
      "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
+     "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
     },
     {
-     "name": "n-tv",
-     "url": "https://www.n-tv.de/panorama/Hunderte-Festnahmen-bei-neuen-Protesten-in-Frankreich-id31664378.html"
-    },
-    {
-     "name": "NDTV",
-     "url": "https://www.ndtv.com/world-news/france-deploys-70-000-police-amid-new-renewed-protests-over-cost-of-living-12487560#publisher=newsstand"
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/"
     },
     {
      "name": "Interfax",
-     "url": "https://www.interfax.ru/world/1137719"
+     "url": "https://www.interfax.ru/russia/1137813"
+    },
+    {
+     "name": "Politico Europe",
+     "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12200408/romania-russia-drone-attacks-reaction/"
     }
    ]
   },
   {
-   "ueberschrift": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+   "ueberschrift": "Explosionskatastrophe in Serbien: US-Geheimdienste vermuten Russlands GRU dahinter",
    "absaetze": [
-    "Luigi Mangione ist in New York zu mehr als 35 Jahren Haft verurteilt worden. Der 28-Jährige hatte gestanden, Brian Thompson, den Chef des Krankenversicherers UnitedHealthcare, ausgespäht und erschossen zu haben. Damit endet nach Einschätzung des Guardian eine fast zweijährige Saga, die die USA erschüttert hat.",
-    "Die Urteilsverkündung war von Emotionen geprägt: Thompsons Mutter konfrontierte den Täter im Gerichtssaal und nannte ihn laut NDTV einen Feigling; nach Angaben der BBC entschuldigte sich Mangione. Vor dem Gericht versammelten sich dennoch Unterstützer des Verurteilten.",
-    "Der Fall hatte weit über das Verbrechen hinaus Wellen geschlagen. Die Tötung erschütterte die Chefetagen der US-Wirtschaft und rückte zugleich den Unmut vieler Amerikaner über ihre Krankenversicherer ins Licht der Öffentlichkeit."
+    "Gut eine Woche nach der verheerenden Explosion in der serbischen Sprengstofffabrik Prva Iskra gehen US-Geheimdienste laut einem Bericht der New York Times davon aus, dass der russische Militärgeheimdienst GRU dafür verantwortlich ist. Bei dem Unglück in der Nacht zum 11. Dezember starben nach Angaben des Corriere della Sera 16 Menschen, rund 1.800 wurden verletzt. Die Fabrik soll Rüstungsgüter produziert haben, die auch in die Ukraine gelangten.",
+    "Belgrad hat nach italienischen Medienberichten das FBI und die EU-Justizbehörde Eurojust um Unterstützung bei den Ermittlungen gebeten. Das russische Außenministerium wies die Vorwürfe zurück und sprach laut Deutscher Welle von Russophobie. Ein vom ZDF befragter Experte mahnte zur Vorsicht: Der Bericht sei bislang nicht mehr als ein Indiz.",
+    "Der Fall hat Folgen über Serbien hinaus: Polen verschärft nach einem Bericht der tagesthemen bereits die Sicherheitsregeln für seine Rüstungsbetriebe. Sollte sich der Verdacht erhärten, wäre es ein schwerer mutmaßlicher Sabotageakt mitten in Europa."
    ],
-   "perspektiven": "Die Meldung lief in zehn Ländern; italienische Medien wie der Corriere della Sera zeigten vor allem die Unterstützerszene vor dem Gericht, indische und britische Sender die Konfrontation mit der Mutter des Opfers.",
+   "perspektiven": "Die unabhängige, im Exil arbeitende Moscow Times berichtet ausführlich über den NYT-Bericht, während russische Staatsstellen ihn als antirussische Kampagne abtun.",
    "quellen": [
     {
      "name": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/luigi-mangione-haft-35-jahre-versicherungschef-erschossen-100.html"
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-explosion-russland-100.html"
     },
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "name": "Corriere della Sera",
+     "url": "https://www.corriere.it/esteri/26_dicembre_20/serbia-fabbrica-baric-russia-421e121f-9391-48bd-b7b9-9416f6040xlk.shtml"
+    },
+    {
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577"
+    },
+    {
+     "name": "tagesschau (tagesthemen)",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1704622.html"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "US-Senat verschärft Chip-Exporte nach China als Reaktion auf den Nvidia-Skandal",
+   "absaetze": [
+    "Der US-Senat hat in der Nacht zum Sonntag ein Gesetzespaket verabschiedet, das Chinas Zugang zu modernen US-Halbleitern weiter beschneiden soll. Nach Angaben der Times of India sieht es unter anderem eine Nachverfolgung von Chip-Lieferungen vor und fordert Verbündete der USA auf, den Verkauf von Anlagen zur Halbleiterherstellung einzuschränken. Die Vorlage geht nun an das Repräsentantenhaus.",
+    "Auslöser ist der Skandal um den Chipkonzern Nvidia: Berichten zufolge sollen leistungsfähige KI-Chips trotz bestehender Beschränkungen nach China umgeleitet worden sein; indische Medien sprechen sogar von einem Spionagefall. Der Druck auf die Abgeordneten, schnell zu handeln, war zuletzt stark gestiegen.",
+    "Für die Weltwirtschaft ist das Gesetz bedeutsam, weil Hochleistungschips die Grundlage der KI-Entwicklung sind und der Technologiewettlauf zwischen den USA und China damit in eine neue Runde geht. Betroffen wären auch Unternehmen in Europa und Asien, die Maschinen für die Chipfertigung liefern."
+   ],
+   "perspektiven": "Die Geschichte lief in 15 Ländern; die Hongkonger South China Morning Post betont die China-Dimension, die staatliche türkische Agentur Anadolu stellt die Vorwürfe der Umleitung nach China in den Mittelpunkt.",
+   "quellen": [
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
     },
     {
-     "name": "NDTV",
-     "url": "https://www.ndtv.com/world-news/healthcare-ceo-brian-thompsons-mother-confronts-killer-luigi-mangione-in-court-coward-12485429#publisher=newsstand"
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/us/us-senate-passes-sweeping-bill-to-tighten-chip-exports-to-china-amid-nvidia-scrutiny/articleshow/136906971.cms"
     },
     {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Libanon: Hisbollah bringt Zehntausende gegen Entwaffnungspläne auf die Straße",
+   "absaetze": [
+    "In Beirut sind am Sonntag auf Aufruf der Hisbollah Zehntausende Menschen gegen die libanesische Regierung auf die Straße gegangen; France 24 spricht von rund 150.000 Teilnehmern. Es war die bislang größte Kundgebung einer Protestwelle, zu der die pro-iranische Miliz seit Anfang Dezember immer wieder aufruft. Am Rande fielen Schüsse: Mindestens ein Hisbollah-Anhänger wurde getötet, mehrere Menschen wurden verletzt; einige Medien berichten von zwei Toten.",
+    "Im Kern geht es um Pläne der Regierung, die Hisbollah zu entwaffnen und das Gewaltmonopol des Staates durchzusetzen. Der Hisbollah-Chef erklärte laut SBS, die Protestbewegung kenne keine Grenzen. Die Miliz verlangt, den Schusswaffenvorfall an den Obersten Justizrat zu verweisen und die Verantwortlichen hart zu bestrafen.",
+    "Die Machtprobe ist heikel, weil sie den Staat und die bewaffnete Miliz direkt gegeneinander in Stellung bringt. Le Monde zitiert Demonstranten mit dem Satz, man vertraue dem Staat nicht mehr."
+   ],
+   "perspektiven": "",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/hezbollah-protest-in-beirut-against-lebanon-government/v9lmwywex"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Ebola im Kongo: WHO-Chef fordert Waffenruhe im Epizentrum",
+   "absaetze": [
+    "WHO-Generaldirektor Tedros Adhanom Ghebreyesus hat die umkämpfte Provinz Nord-Kivu im Osten der Demokratischen Republik Kongo besucht, das Zentrum des am schnellsten wachsenden Ebola-Ausbruchs, der je erfasst wurde. Nach Angaben von France 24 wurden in sechs Monaten mehr als 13.500 Fälle registriert, fast 6.800 Menschen starben.",
+    "In Regionen ohne Gewalt sei der Ausbruch unter Kontrolle, sagte Tedros bei seiner Ankunft in Bunia; in den Konfliktgebieten halte er sich jedoch hartnäckig. Kämpfe zwischen Rebellengruppen und der Armee behindern Impfungen, Kontaktverfolgung und die Versorgung von Erkrankten. Der WHO-Chef rief deshalb zu einer Waffenruhe auf."
+   ],
+   "perspektiven": "Der Sender Africanews der Afrikanischen Union stellt die Gewalt als Haupttreiber des Ausbruchs in den Vordergrund; in deutschen Medien spielte die Reise kaum eine Rolle.",
+   "quellen": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/health/article/who-chief-visits-ebola-epicentre-in-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/"
+    },
+    {
+     "name": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10975074"
+    },
+    {
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/"
     }
    ]
   }
@@ -190,54 +185,32 @@
    "rubrik": "Deutschland",
    "meldungen": [
     {
-     "ueberschrift": "Gedenken zehn Jahre nach dem Anschlag am Breitscheidplatz",
-     "text": "Politiker und Hinterbliebene haben in Berlin der 13 Todesopfer des Anschlags auf den Weihnachtsmarkt 2016 gedacht. Bundespräsident Steinmeier sprach von einem unersetzlichen Verlust und kritisierte, dass es damals an Hilfsangeboten für Betroffene gefehlt habe. Wenige Stunden zuvor war in Berlin ein islamistischer Gefährder festgenommen worden.",
+     "ueberschrift": "Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags",
+     "text": "Zwei Jahre nach dem Anschlag auf den Magdeburger Weihnachtsmarkt hat die Stadt mit einer Gedenkstunde und einer Lichterkette an die Opfer erinnert. Um 19:02 Uhr, zur Tatzeit, läuteten alle Kirchenglocken.",
+     "quellen": [
+      {
+       "name": "MDR / tagesschau",
+       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/weihnachtsmarkt-erinnerung-jahrestag-2026-lichterkette,anschlag-gedenken-136.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Zentralrat der Juden sorgt sich um Antisemitismus und mögliche AfD-Wahlsiege",
+     "text": "Beim Gemeindetag des Zentralrats der Juden standen die Sorge vor wachsendem Antisemitismus und vor einem Wahlsieg der AfD im Mittelpunkt.",
      "quellen": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html"
-      },
+       "url": "https://www.tagesschau.de/tagesthemen/video-1704626.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Nach ICE-Unfall bei Potsdam: Tagelange Umleitungen",
+     "text": "Nach dem tödlichen Zusammenstoß eines ICE mit einem Auto bleibt der Streckenabschnitt bei Potsdam mehrere Tage für Reparaturen gesperrt. Züge auf der wichtigen Verkehrsachse werden umgeleitet, mehrere Halte entfallen.",
+     "quellen": [
       {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/panorama/breitscheidplatz-berlin-politiker-und-hinterbliebene-gedenken-opfern-des-anschlags-a-4db88011-9166-4aed-b861-fe493e0afd43#ref=rss"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Zwei Tote bei ICE-Unfall an Bahnübergang bei Potsdam",
-     "text": "In Brandenburg ist ein Auto an einem Bahnübergang mit einem ICE zusammengestoßen, zwei Menschen kamen ums Leben. Die Strecke Berlin–Hannover war gesperrt; seit Samstagabend ist ein Gleis wieder frei, Züge aus der Gegenrichtung müssen weiter umgeleitet werden.",
-     "quellen": [
-      {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/panorama/ice-unfall-brandenburg-tote-100.html"
-      },
-      {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/panorama/Nach-ICE-Unfall-bei-Potsdam-ein-Gleis-wieder-frei-id31664507.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Freie Wähler wählen nach Aiwangers Tod eine Doppelspitze",
-     "text": "Sechs Wochen nach dem Tod von Hubert Aiwanger haben Bayerns Freie Wähler Landrätin Sonja Rahm und Digitalminister Fabian Mehring an die Spitze gewählt, beide mit rund 92 Prozent. Erstmals führt eine Doppelspitze die Partei.",
-     "quellen": [
-      {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/politik/Freie-Waehler-waehlen-nach-Aiwangers-Tod-erstmals-Doppelspitze-id31664331.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Sachsen-Anhalt: CDU-Kommission prüft Umgang mit der AfD",
-     "text": "Die CDU-Fraktion im Magdeburger Landtag will in einer Kommission unter Holger Stahlknecht Alternativen zur bisherigen Abgrenzung von der AfD prüfen. In Sachsen-Anhalt regiert inzwischen AfD-Ministerpräsident Ulrich Siegmund; Fans des 1. FC Magdeburg protestierten am Samstag gegen dessen Sparkurs.",
-     "quellen": [
-      {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/politik/Magdeburger-CDU-Kommission-prueft-Alternativen-zur-Brandmauer-id31664475.html"
-      },
-      {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/sport/fussball/Magdeburg-Fans-senden-Botschaft-an-Ministerpraesident-Ulrich-Siegmund-id31664464.html"
+       "url": "https://www.spiegel.de/mobilitaet/bus-bahn/ice-unfall-bei-potsdam-bahnverkehr-muss-tagelang-umgeleitet-werden-a-56283f3b-1055-47d0-b412-2d4a4f583969#ref=rss"
       }
      ]
     }
@@ -247,30 +220,50 @@
    "rubrik": "Politik international",
    "meldungen": [
     {
-     "ueberschrift": "USA bereiten Abschiebung von 4.400 somalischen Flüchtlingen vor",
-     "text": "US-Außenminister Marco Rubio hat festgestellt, dass Somalier ohne dauerhaften Aufenthaltsstatus abgeschoben werden können; er begründet das mit einer Gefahr für die nationale Sicherheit. Damit kann das Heimatschutzministerium Verfahren gegen mehr als 4.400 Menschen einleiten, Abschiebebescheide gibt es aber noch nicht.",
+     "ueberschrift": "Vance bei Konservativen-Treffen ausgebuht",
+     "text": "US-Vizepräsident JD Vance wurde bei der AmericaFest-Konferenz von Turning Point USA in Phoenix von Zwischenrufern unterbrochen, die gegen den Iran-Krieg protestierten. Beobachter sehen darin ein Zeichen für tiefe Risse im rechten Lager nach den Niederlagen bei den Zwischenwahlen; Präsident Trump rechnete zudem auf Truth Social mit zahlreichen Parteikollegen ab.",
      "quellen": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "name": "Africanews",
-       "url": "http://www.africanews.com/2026/12/19/us-moves-to-deport-more-than-4400-somali-refugees/"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-rechnet-auf-truth-social-mit-parteikollegen-ab-a-fa258e45-5a75-4ad0-86e6-e1087a72c3a8#ref=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Melania Trump wehrt sich gegen Epstein-Spekulationen",
-     "text": "Die First Lady hat dem republikanischen Abgeordneten Thomas Massie grundlose Lügen vorgeworfen. Er hatte ohne Belege angedeutet, die Epstein-Akten könnten peinliche Informationen über sie enthalten – ein für eine Präsidentengattin ungewöhnlicher öffentlicher Angriff.",
+     "ueberschrift": "Senat blockiert Verteidigungshaushalt mit Rekordausgaben",
+     "text": "Im US-Senat ist das Verteidigungsgesetz vorerst gescheitert, mit dem das Pentagon mehr Geld für den Krieg gegen den Iran erhalten sollte. Neben Demokraten stimmten auch Republikaner dagegen; eine Lösung wird erst im neuen Jahr erwartet.",
      "quellen": [
       {
-       "name": "CBC News",
-       "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957?cmp=rss"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/US-Senat-blockiert-Verteidigungsgesetz-mit-Rekordausgaben-id31665267.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Frankreich: Hunderte Festnahmen bei Protesten gegen hohe Lebenshaltungskosten",
+     "text": "Bei landesweiten Protesten gegen steigende Preise nahm die französische Polizei Hunderte Menschen fest und setzte Tränengas ein. Rund 70.000 Einsatzkräfte waren mobilisiert, weil Ausschreitungen wie im Oktober befürchtet wurden.",
+     "quellen": [
+      {
+       "name": "ABC News (Australien)",
+       "url": "https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040"
       },
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/melania-trump-ueber-jeffrey-epstein-first-lady-weist-spekulationen-zurueck-a-0b5ed256-e179-4034-8b0e-fc10c93dd733#ref=rss"
+       "name": "Tempo",
+       "url": "https://en.tempo.co/read/2126007/france-hundreds-arrested-in-cost-of-living-protests-before-christmas"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Melania Trump weist Epstein-Spekulationen zurück",
+     "text": "Die First Lady verlangt eine Entschuldigung vom republikanischen Abgeordneten Thomas Massie, der über sie betreffende Inhalte in unveröffentlichten Epstein-Akten spekuliert hatte. Sie nannte seine Äußerungen grundlose Lügen.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/melania-trump-spekulation-epstein-100.html"
       }
      ]
     }
@@ -280,62 +273,30 @@
    "rubrik": "Konflikte & Krieg",
    "meldungen": [
     {
-     "ueberschrift": "US-Geheimdienste verdächtigen Russland nach Explosion in Serbien",
-     "text": "Hinter der Explosionsserie in einer Sprengstofffabrik nahe Belgrad, bei der vor einer Woche 16 Menschen starben und mehr als 1.700 verletzt wurden, vermuten US-Geheimdienste laut New York Times den russischen Militärgeheimdienst GRU. Offiziell ist die Ursache weiter ungeklärt.",
+     "ueberschrift": "Weitere Tanker in der Straße von Hormus beschädigt",
+     "text": "Nach iranischen Angaben ist erneut ein Öltanker östlich der Straße von Hormus auf eine Seemine gelaufen und in Brand geraten. In irakischen Gewässern traf eine Drohne einen Tanker, worauf das Ölpumpen in Basra vorübergehend gestoppt wurde.",
+     "quellen": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+      },
+      {
+       "name": "Anadolu Ajansı",
+       "url": "https://www.aa.com.tr/en/middle-east/iranian-army-says-another-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/4165437"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "US-Militär greift erneut mutmaßliches Drogenboot an",
+     "text": "Bei einem weiteren US-Angriff auf ein Boot in der Karibik wurden vier Menschen getötet; nach Zählung der Times of India sind bei der Kampagne bislang 257 Menschen ums Leben gekommen. Kritiker bezweifeln die Rechtmäßigkeit der Einsätze in internationalen Gewässern.",
      "quellen": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+       "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html"
       },
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8#ref=rss"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Vier UN-Blauhelme auf den Golanhöhen getötet",
-     "text": "Bei einem israelischen Angriff im Süden Syriens sind vier Friedenssoldaten aus Nepal ums Leben gekommen. Der UN-Sicherheitsrat verurteilte den Angriff, forderte eine rasche Untersuchung und verlängerte das Mandat der Golan-Mission UNDOF; Nepal verlangt volle Rechenschaft. Auch die Kongo-Mission Monusco wurde um ein Jahr verlängert.",
-     "quellen": [
-      {
-       "name": "Anadolu Ajansı",
-       "url": "https://www.aa.com.tr/en/world/un-security-council-condemns-israeli-strike-that-killed-4-nepali-peacekeepers-in-syrias-golan-heights/4164353"
-      },
-      {
-       "name": "NDTV",
-       "url": "https://www.ndtv.com/world-news/nepal-demands-full-accountability-after-israeli-strike-kills-peacekeepers-12487676#publisher=newsstand"
-      },
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/world/article/un-extends-peacekeeping-mission-in-congo-for-a-year/"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Ukraine klagt Verdächtigen nach Autobombe in Kiew an",
-     "text": "Der ukrainische Geheimdienst hat einen 66-jährigen, in Russland geborenen Mann wegen eines Autobombenanschlags in Kiew angeklagt, bei dem vier Menschen starben, darunter ein hochdekorierter Kommandeur. Der Mann soll nach Belarus geflohen sein und auf Anweisung Russlands gehandelt haben.",
-     "quellen": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
-      },
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Selenskyj: Dreiergespräche in Abu Dhabi nach den Feiertagen",
-     "text": "Nach einem russischen Angriff auf Saporischschja kündigte der ukrainische Präsident an, Gespräche zwischen den USA, Russland und der Ukraine sollten nach den Feiertagen in Abu Dhabi stattfinden. Italienische Medien melden zudem einen neuen Angriff auf die Krim-Brücke.",
-     "quellen": [
-      {
-       "name": "Rai News",
-       "url": "https://www.rainews.it/maratona/2026/12/attacco-russo-a-zaporizhzhia-zelensky-vertice-usa-russia-ucraina-ad-abu-dhabi-dopo-le-feste-999fc6bc-ac5f-482b-933d-9839134ab981.html"
-      },
-      {
-       "name": "la Repubblica",
-       "url": "https://www.repubblica.it/esteri/2026/12/20/diretta/guerra_ucraina_russia_news_oggi-425811934/"
+       "name": "Times of India",
+       "url": "https://timesofindia.indiatimes.com/world/us/4-killed-in-us-strike-on-drug-boat-in-caribbean-257-dead-in-campaign-so-far-video/articleshow/136890686.cms"
       }
      ]
     }
@@ -345,45 +306,74 @@
    "rubrik": "Wirtschaft & Finanzen",
    "meldungen": [
     {
-     "ueberschrift": "E-Auto-Boom: 100.000 Neuzulassungen im November",
-     "text": "Nach Daten des Kraftfahrt-Bundesamts sind die Zulassungen neuer Elektroautos drastisch gestiegen. Der Bundesumweltminister spricht von einem Boom und erwartet, dass er sich im kommenden Jahr fortsetzt.",
+     "ueberschrift": "Gasmangel legt Iran für einen Tag still",
+     "text": "Obwohl Iran zu den größten Gasproduzenten der Welt zählt, gehen dem Land die Brennstoffe aus. Am Dienstag bleiben Behörden, Regierungseinrichtungen und Schulen geschlossen, um Reserven zu schonen.",
      "quellen": [
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/wirtschaft/Umweltminister-freut-sich-ueber-E-Auto-Boom-id31664417.html"
+       "url": "https://www.n-tv.de/politik/Gasmangel-Teheran-schickt-Behoerden-und-Schulen-in-Zwangspause-id31666335.html"
+      },
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/ausland/iran-behoerden-und-schulen-bleiben-wegen-energie-krise-einen-tag-geschlossen-a-ae5a5e07-0937-406f-9cd4-f786e25b506a#ref=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Indonesien erwartet 30 Prozent mehr Handel mit der EU",
-     "text": "Mit dem Wirtschaftsabkommen IEU-CEPA soll der Handel zwischen Indonesien und der EU um 30 Prozent wachsen. Zugleich braucht der staatliche Stromversorger PLN nach eigenen Angaben mindestens 188 Milliarden US-Dollar für die Energiewende.",
+     "ueberschrift": "Südkoreanische Kleinanleger stoßen Chip-ETFs ab",
+     "text": "Privatanleger in Südkorea trennen sich laut Korea Herald von gehebelten US-Chip-ETFs, die stark auf Nvidia setzen – eine Reaktion auf die Turbulenzen um den Konzern.",
      "quellen": [
       {
-       "name": "ANTARA",
-       "url": "https://en.antaranews.com/news/450683/indonesia-eu-trade-targeted-to-grow-30-percent-under-ieu-cepa"
-      },
-      {
-       "name": "ANTARA",
-       "url": "https://en.antaranews.com/news/450764/pln-seeks-us188-billion-to-accelerate-energy-transition"
+       "name": "The Korea Herald",
+       "url": "https://www.koreaherald.com/article/10975175"
       }
      ]
     }
    ]
   },
   {
-   "rubrik": "KI",
+   "rubrik": "Wissenschaft & Technik",
    "meldungen": [
     {
-     "ueberschrift": "Google-Forscher kündigen und warnen vor KI-Unfall",
-     "text": "Ein Sicherheitsforscher von Google DeepMind hat gekündigt und gewarnt, die KI-Entwicklung verlaufe zu schnell; es ist bereits der zweite Google-Ingenieur, der öffentlich aus diesem Grund geht. Er befürchtet eine Art Tschernobyl der KI, etwa durch außer Kontrolle geratene KI-Agenten.",
+     "ueberschrift": "Starship-Start wegen Treibstofflecks abgebrochen",
+     "text": "SpaceX hat den nächsten Testflug seiner Riesenrakete Starship rund zehn Minuten vor dem Start abgesagt, weil ein Leck an der Bodeninfrastruktur in Texas auftrat. Ziel des Flugs ist es, erstmals beide Raketenstufen wieder aufzufangen; ein neuer Versuch könnte bereits am Montag folgen.",
      "quellen": [
       {
-       "name": "CBC News",
-       "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/wissenschaft/weltall/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab-a-d4f46bb1-a2b2-4378-85b3-6bfc7e6332b0#ref=rss"
       },
       {
-       "name": "la Repubblica",
-       "url": "https://www.repubblica.it/economia/2026/12/19/news/ia_allarme_da_un_ex_ricercatore_google_si_rischia_una_chernobyl-425810305/"
+       "name": "South China Morning Post",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Australisches Innenministerium von Cyberangriff getroffen",
+     "text": "Das australische Innenministerium meldet einen Cyberangriff auf Online-Dienste, den jüngsten in einer Serie von Attacken auf Firmen und Behörden. Innenminister Tony Burke warnte vor einer neuen Phase KI-gestützter Angriffe.",
+     "quellen": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/america/mundo/2026/12/20/el-gobierno-de-australia-sufrio-un-nuevo-incidente-cibernetico-en-medio-de-una-ola-de-ciberataques-a-empresas-y-organismos/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Gesundheit",
+   "meldungen": [
+    {
+     "ueberschrift": "China meldet drei Mers-Infektionen",
+     "text": "China hat der WHO drei Infektionen mit dem Mers-Coronavirus gemeldet, ein Patient ist gestorben. Der mit Sars verwandte Erreger wird meist von Dromedaren übertragen, eine Ansteckung von Mensch zu Mensch ist aber möglich.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/wissen/China-meldet-drei-Infektionen-mit-dem-Mers-Coronavirus-id31666204.html"
       }
      ]
     }
@@ -393,20 +383,26 @@
    "rubrik": "Unwetter & Klima",
    "meldungen": [
     {
-     "ueberschrift": "Dutzende Tote durch El-Niño-Regen in Ecuador und Peru",
-     "text": "Heftige Regenfälle, verstärkt durch ein besonders starkes El-Niño-Ereignis, haben in Ecuador und Peru Überschwemmungen und Erdrutsche ausgelöst. El Financiero meldet 74 Tote in Ecuador und 21 in Peru, wo eine Schlammlawine ein Bergdorf traf; die Opferzahlen schwanken je nach Quelle. Im ecuadorianischen Küstenort San Vicente wird nach Vermissten gesucht.",
+     "ueberschrift": "El Niño bringt tödliche Fluten nach Ecuador und Peru",
+     "text": "Heftige Regenfälle im Zusammenhang mit einem besonders starken El Niño haben an der Küste Ecuadors Sturzfluten ausgelöst; zahlreiche Menschen werden vermisst. Die Opferzahlen gehen auseinander: Sky News nennt mindestens zwölf Tote durch die jüngsten Fluten, El Financiero zählt seit Beginn der Regenzeit 74 Tote in Ecuador und 21 in Peru.",
      "quellen": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+       "name": "Sky News",
+       "url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015"
       },
       {
        "name": "El Financiero",
        "url": "https://www.elfinanciero.com.mx/mundo/2026/12/19/videos-lluvias-por-el-nino-dejan-74-muertos-en-ecuador-y-21-en-peru-buscan-a-desaparecidos/"
-      },
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Hitze- und Unwetterwarnungen in Argentinien",
+     "text": "Der argentinische Wetterdienst warnt für Montag in mehreren Provinzen vor Gewittern und extremer Hitze; in Buenos Aires werden bis zu 33 Grad erwartet.",
+     "quellen": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html"
+       "name": "La Nación",
+       "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-lunes-21-de-diciembre-las-nid20122026/"
       }
      ]
     }
@@ -416,26 +412,26 @@
    "rubrik": "Justiz & Kriminalität",
    "meldungen": [
     {
-     "ueberschrift": "US-Soldat wegen Wetten auf Maduros Sturz verurteilt",
-     "text": "Ein Geschworenengericht in Manhattan hat den Elitesoldaten Gannon Ken Van Dyke, der an der Gefangennahme des venezolanischen Ex-Präsidenten Nicolás Maduro beteiligt war, wegen Betrugs verurteilt. Er soll mit geheimem Wissen rund 32.000 Dollar auf Polymarket gesetzt und über 400.000 Dollar gewonnen haben; von weiteren Vorwürfen wurde er freigesprochen.",
+     "ueberschrift": "Jordanien richtet neun verurteilte Terroristen hin",
+     "text": "Jordanien hat neun wegen Terrorismus verurteilte Männer gehängt, darunter drei, die für einen tödlichen Angriff auf eine Kirche verantwortlich gemacht wurden. Es ist die größte Massenhinrichtung des Landes seit 2017; die EU verurteilte den Schritt und forderte eine Rückkehr zum Moratorium.",
      "quellen": [
       {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674?maca=de-rss-de-all-1119-xml-mrss"
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences"
       },
       {
-       "name": "Times of India",
-       "url": "https://timesofindia.indiatimes.com/world/us/wager-and-war-us-soldier-convicted-for-betting-on-maduro-capture-winning-400k/articleshow/136882296.cms"
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Richter verbietet Inhaftierung von Migranten in Guantanamo",
-     "text": "Ein US-Bundesgericht hat der Regierung untersagt, Abzuschiebende auf dem Marinestützpunkt Guantanamo Bay festzuhalten – ein Rückschlag für Trumps Einwanderungspolitik.",
+     "ueberschrift": "Iran nimmt vor Protest-Jahrestag 26 Menschen fest",
+     "text": "Iranische Behörden haben laut Asharq Al-Awsat im Vorfeld eines Jahrestags früherer Proteste 26 Menschen festgenommen.",
      "quellen": [
       {
-       "name": "Tempo",
-       "url": "https://en.tempo.co/read/2125979/federal-judge-bars-us-from-detaining-immigrants-at-guantanamo-bay"
+       "name": "Asharq Al-Awsat",
+       "url": "https://english.aawsat.com/node/5354936"
       }
      ]
     }
@@ -445,36 +441,46 @@
    "rubrik": "Sport",
    "meldungen": [
     {
-     "ueberschrift": "Thomas Müller gewinnt mit Vancouver die MLS",
-     "text": "Die Vancouver Whitecaps haben vor Rekordkulisse erstmals den Titel in der Major League Soccer gewonnen. Für Thomas Müller ist es der 36. Titel seiner Karriere; er verglich ihn mit seiner ersten Meisterschaft mit dem FC Bayern.",
+     "ueberschrift": "Leverkusen überwintert an der Spitze",
+     "text": "Bayer Leverkusen gewann das Spitzenspiel gegen Eintracht Frankfurt mit 4:1 und geht als Tabellenführer in die Winterpause. Der SC Freiburg sprang mit einem Last-Minute-Sieg gegen Stuttgart auf Rang zwei, Union Berlin steckt nach dem 1:5 gegen Hoffenheim tief im Abstiegskampf.",
      "quellen": [
       {
-       "name": "Sportschau",
-       "url": "https://www.sportschau.de/fussball/mehr-internationale-ligen/mueller-mit-vancouver-erstmals-mls-champion,mueller-holt-mls-titel-100.html"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/bayer-leverkusen-eintracht-frankfurt-saison-2026-27-100.html"
       },
       {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/sport/fussball-mls-thomas-mueller-vancouver-whitecaps-100.html"
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "BVB verliert in Leipzig und verpasst die Wintermeisterschaft",
-     "text": "Mit zwei Platzverweisen und ohne echte Chance unterlag Borussia Dortmund bei RB Leipzig mit 0:2 und verspielte damit die Herbstmeisterschaft.",
+     "ueberschrift": "Handballerinnen verlieren EM-Finale gegen Frankreich",
+     "text": "Die deutschen Handballerinnen haben den ersten EM-Titel verpasst und das Finale nach einer schwachen ersten Halbzeit gegen Frankreich verloren. Kapitänin Antje Döll betonte trotzdem den Stolz auf die Silbermedaille.",
      "quellen": [
       {
        "name": "Sportschau",
-       "url": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html"
+       "url": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html"
       }
      ]
     },
     {
-     "ueberschrift": "Handballerinnen greifen nach dem EM-Titel",
-     "text": "Die deutschen Handballerinnen stehen im EM-Finale gegen Frankreich. Kapitänin Antje Döll gibt sich selbstbewusst: Ihr Team sei gemacht, um Geschichte zu schreiben.",
+     "ueberschrift": "Zverev und Aicher sind Sportler des Jahres",
+     "text": "Tennisprofi Alexander Zverev, Skirennfahrerin Emma Aicher und die Hockey-Weltmeister wurden in Baden-Baden als Deutschlands Sportler des Jahres 2026 geehrt.",
      "quellen": [
       {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/sport/video/das-aktuelle-sportstudio/handball-em-frauen-antje-doell-schaltgespraech-100.html"
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zverev-102.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Darts-WM: Greaves schlägt Clemens",
+     "text": "Die Engländerin Beau Greaves hat Gabriel Clemens nach 0:2-Rückstand besiegt und als zweite Frau überhaupt die dritte Runde der Darts-WM erreicht.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/sport/darts-wm-2027-beau-greaves-schlaegt-gabriel-clemens-und-steht-in-runde-drei-a-5847596d-4126-40e1-a8c4-c51e998484a7#ref=rss"
       }
      ]
     }
@@ -484,16 +490,26 @@
    "rubrik": "Kultur",
    "meldungen": [
     {
-     "ueberschrift": "China sagt Premieren von »Dune: Part Three« ab",
-     "text": "Peking hat Premierenvorführungen des Films offiziell wegen Programmanpassungen abgesagt. Hintergrund ist offenbar eine Äußerung der Kostümbildnerin, ein Kostüm sei vom Dalai Lama inspiriert; der Verleiher hat sich laut BBC entschuldigt. China betrachtet den exilierten tibetischen Geistlichen als Separatisten.",
+     "ueberschrift": "Rekordwochenende an den US-Kinokassen",
+     "text": "Der Start von Avengers: Doomsday und Dune: Part Three bescherte den Kinos in den USA und Kanada laut BBC Einnahmen von 465 Millionen Dollar an einem Wochenende – ein Rekord, trotz schwacher Kritiken für den Marvel-Film.",
+     "quellen": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Iran verbietet GTA 6",
+     "text": "Die iranische Justiz hat den Verkauf des Videospiels GTA 6 untersagt und verweist auf Gewalt, Nacktheit und Drogenkonsum. Die Durchsetzung dürfte laut Spiegel schwierig werden, da das Spiel auch in Iran beliebt ist.",
      "quellen": [
       {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/kultur/kino/dune-3-china-sagt-filmpremieren-von-dune-3-wohl-wegen-kommentar-zu-dalai-lama-ab-a-7fe52004-52b0-442b-8956-e7b2857174ec#ref=rss"
+       "url": "https://www.spiegel.de/netzwelt/games/gta-6-iran-untersagt-verkauf-wegen-gewalt-nacktheit-und-drogenkonsum-a-3701757b-7c05-4563-8a44-662ef3f21584#ref=rss"
       },
       {
        "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -503,40 +519,22 @@
    "rubrik": "Panorama",
    "meldungen": [
     {
-     "ueberschrift": "Mindestens 17 Tote bei Bootsunglück vor Lampedusa",
-     "text": "Ausgerechnet am Welttag der Migranten sind vor der italienischen Insel zahlreiche Flüchtende ums Leben gekommen, unter ihnen viele Frauen und Minderjährige.",
+     "ueberschrift": "Zwei Tote durch Geisterfahrer auf der A61",
+     "text": "Bei Alzey in Rheinland-Pfalz ist ein 86-jähriger Falschfahrer frontal mit einem entgegenkommenden Auto zusammengestoßen. Zwei Männer starben, eine Frau wurde schwer verletzt.",
      "quellen": [
       {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/lampedusa-mindestens-17-tote-bei-bootsunglueck-im-mittelmeer-a-d8ad1e55-0dc9-4895-93c3-10fc94a293cb#ref=rss"
+       "url": "https://www.spiegel.de/panorama/a61-bei-alzey-in-rheinland-pfalz-86-jaehriger-geisterfahrer-auf-der-autobahn-zwei-tote-bei-falschfahrerunfall-a-515f661f-caee-4bd0-ae5b-78a2a879d1d6#ref=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Brand in Militärkrankenhaus in Wolgograd",
-     "text": "Bei einem Feuer in einem Militärkrankenhaus in Wolgograd, das seit Kriegsbeginn verwundete Soldaten behandelt, sind sieben russische Soldaten gestorben. Die Behörden ermitteln wegen Fahrlässigkeit.",
+     "ueberschrift": "Pogačar bricht Rekord – und das Tempolimit",
+     "text": "Radstar Tadej Pogačar fuhr den Coll de Rates in Spanien so schnell hinauf wie niemand zuvor und überschritt dabei offenbar die dort geltende Geschwindigkeitsgrenze.",
      "quellen": [
       {
-       "name": "The Moscow Times",
-       "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575"
-      },
-      {
-       "name": "Interfax",
-       "url": "https://www.interfax.ru/russia/1137696"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Earthshot-Preis 2027 in Sydney",
-     "text": "Prinz William vergibt seinen Umweltpreis im kommenden Jahr in Sydney und wird dafür erstmals seit 13 Jahren Australien besuchen. Kylie Minogue, Cate Blanchett und Robert Irwin wirkten an der Ankündigung mit.",
-     "quellen": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
-      },
-      {
-       "name": "Sydney Morning Herald",
-       "url": "https://www.smh.com.au/world/prince-william-to-visit-australia-next-year-20261220-p61nqs.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/sport/tadej-pogacar-radstar-ueberschreitet-tempolimit-am-coll-de-rates-und-stellt-rekord-auf-a-6d5bdd83-5690-49f2-ae27-189203b91053#ref=rss"
       }
      ]
     }
@@ -544,13 +542,13 @@
   }
  ],
  "geschichte": {
-  "jahr": 1951,
-  "titel": "Vier Glühbirnen in Idaho: Der erste Atomstrom der Welt",
-  "text": "Am 20. Dezember 1951 legte Projektleiter Harold Lichtenberger in der Wüste bei Arco im US-Bundesstaat Idaho einen Schalter um – und vier Glühbirnen zu je 200 Watt begannen zu leuchten. Der Strom stammte aus dem Experimental Breeder Reactor I, kurz EBR-I. Zum ersten Mal hatte ein Kernreaktor elektrische Energie erzeugt. Schon am nächsten Tag lieferte die Anlage genug Strom für das gesamte Gebäude.\n\nDer Reaktor war mehr als ein Stromerzeuger. Er war der erste funktionierende Brutreaktor: Uran-238 sollte darin Neutronen einfangen und zu spaltbarem Plutonium werden, sodass mehr Brennstoff entsteht als verbraucht wird. Gekühlt wurde er mit einem flüssigen Metallgemisch aus Natrium und Kalium. Die Idee ging auf eine Studie zurück, die Lichtenberger 1949 mit den Manhattan-Projekt-Veteranen Walter Zinn und Aaron Novick verfasst hatte.\n\nEBR-I lief bis 1963. Der Traum vom unerschöpflichen Brennstoff verblasste später, doch die vier Glühbirnen stehen bis heute für den Beginn der zivilen Kernenergie – und für eine Debatte über Atomkraft, die nun schon 75 Jahre andauert. Das Gebäude ist heute eine nationale historische Stätte und kann besichtigt werden.",
-  "bild": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ebr-1.zdv.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "jahr": 1968,
+  "titel": "Aufbruch zum Mond: Wie Apollo 8 die Erde neu sehen ließ",
+  "text": "Am 21. Dezember 1968 hob vom Kennedy Space Center eine Saturn-V-Rakete ab – zum ersten Mal mit Menschen an Bord. Frank Borman, James Lovell und William Anders verließen als erste Menschen überhaupt die Erdumlaufbahn. Statt wie bisher in einigen hundert Kilometern Höhe zu kreisen, flogen sie rund tausendmal weiter hinaus: zum Mond.\n\nDas Wagnis war gewaltig. Die riesige Rakete hatte noch nie eine Besatzung getragen. Über Weihnachten umrundete die Kapsel den Mond zehnmal. Am Heiligabend lasen die Astronauten vor einem Millionenpublikum am Fernseher aus der Schöpfungsgeschichte vor – ein Moment, der weltweit in Erinnerung blieb.\n\nBerühmt wurde vor allem ein Foto: William Anders fing ein, wie die blaue Erde über dem grauen Mondhorizont aufgeht. Das Bild „Earthrise“ zeigte den Heimatplaneten erstmals als kleine, verletzliche Kugel im Dunkel des Alls und gilt bis heute als Inspiration der Umweltbewegung. Die Mission bewies, dass Menschen sicher zum Mond und zurück fliegen können, und ebnete zugleich den Weg für die erste Mondlandung nur sieben Monate später.",
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Apollo-8-patch.png/3840px-Apollo-8-patch.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "quelle": {
-   "name": "Wikipedia: Experimental Breeder Reactor I",
-   "url": "https://de.wikipedia.org/wiki/Experimental_Breeder_Reactor_I"
+   "name": "Wikipedia: Apollo 8",
+   "url": "https://de.wikipedia.org/wiki/Apollo_8"
   }
  }
 }
