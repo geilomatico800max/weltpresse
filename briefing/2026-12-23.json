@@ -1,0 +1,629 @@
+{
+ "datum": "2026-12-23",
+ "titel": "Bomben vor der Waffenruhe, Diplomatie in Florida, Abschied von Clint Eastwood",
+ "einleitung": "Zwei Tage vor Weihnachten bestimmen Krieg und Diplomatie die Weltlage: Kurz vor der ersten vereinbarten Feiertagswaffenruhe überzieht Russland die Ukraine mit schweren Angriffen, während Donald Trump beim ersten Treffen mit Israels neuem Premier Eisenkot neue Schläge gegen Iran vorerst ausschließt. Washington verschärft zugleich den Technologiestreit mit China, der auch Europa trifft – und die Filmwelt trauert um Clint Eastwood.",
+ "lesezeit": 11,
+ "basis": "3.004 Meldungen von 66 Sendern aus den G20-Staaten, der EU und der Afrikanischen Union",
+ "erstellt": "2026-12-23T06:14:11+01:00",
+ "top": [
+  {
+   "ueberschrift": "Trump empfängt Israels neuen Premier Eisenkot – „kein unmittelbarer Plan“ gegen Iran",
+   "absaetze": [
+    "US-Präsident Donald Trump hat Israels neuen Ministerpräsidenten Gadi Eisenkot zu einem ersten persönlichen Treffen auf seinem Anwesen Mar-a-Lago in Florida empfangen. Im Mittelpunkt standen nach Trumps Angaben Iran, die Hamas und die Hisbollah. Anschließend erklärte der US-Präsident, es gebe derzeit keinen unmittelbaren Plan für neue militärische Schritte gegen Iran. Eisenkot bezeichnete Trump bei dem Termin als den besten Freund Israels.",
+    "Für Eisenkot war es der Antrittsbesuch beim wichtigsten Verbündeten seines Landes. Er will sich die amerikanische Unterstützung sichern, während der Iran-Krieg nach Darstellung australischer Medien wieder an Schärfe gewinnt und die israelische Armee weiter im Gazastreifen präsent ist. Vor dem Treffen hatte Trump laut der indonesischen Zeitschrift Tempo Eisenkots Vorgänger Benjamin Netanjahu vorgeworfen, die neue Regierung zu untergraben. Auch die künftige US-Militärhilfe für Israel kam zur Sprache.",
+    "Bedeutsam ist das Treffen, weil es die Tonlage zwischen Washington und Jerusalem nach dem Regierungswechsel festlegt. Kanadische Kommentatoren sehen die Chance, dass Trump mit Eisenkot mehr Übereinstimmung findet als zuletzt mit Netanjahu. Zugleich bleibt die Lage gespannt: Iran droht nach tödlichen Angriffen im Irak mit Vergeltung, während die USA ihre Seeblockade und Sanktionen gegen Teheran fortsetzen."
+   ],
+   "perspektiven": "Deutsche und angelsächsische Medien stellen Trumps Zurückhaltung beim Thema Iran in den Vordergrund. Die russische Agentur Interfax hebt dagegen Trumps Aussage hervor, Israel brauche keine US-Militärhilfe mehr; Chinas Staatssender CGTN und die türkische Staatsagentur Anadolu berichten weitgehend nüchtern über den Empfang.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
+    },
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-9.7471139?cmp=rss"
+    },
+    {
+     "name": "Tempo",
+     "url": "https://en.tempo.co/read/2126224/trump-says-netanyahu-is-trying-to-sabotage-eisenkots-government"
+    },
+    {
+     "name": "Interfax",
+     "url": "https://www.interfax.ru/world/1138331"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "US-Kongress verschärft Chip-Exportkontrollen – China droht, Europa protestiert",
+   "absaetze": [
+    "Der US-Kongress hat ein weitreichendes Gesetzespaket zur Kontrolle von Chip-Exporten verabschiedet und Präsident Trump zur Unterschrift vorgelegt. Das Repräsentantenhaus stimmte nach Angaben südafrikanischer Medien mit 331 zu 0 Stimmen zu. Ziel ist es, vor allem China den Zugang zu den fortschrittlichsten KI-Chips amerikanischer Hersteller und zur Ausrüstung für deren Produktion zu erschweren. Anlass ist der Skandal um Nvidia: Konzernchef Jensen Huang hatte Anfang Dezember vor dem Kongress eingeräumt, dass Prozessoren des Unternehmens an chinesische Stellen umgeleitet worden waren.",
+    "Ob Trump das Gesetz unterzeichnet, ist offen. Er äußerte sich unverbindlich und warnte gegenüber dem Wall Street Journal, die Maßnahme könne Chip-Aktien erheblich belasten. China drohte mit Gegenmaßnahmen und warnte die USA vor überhasteten Beschränkungen im KI-Bereich.",
+    "Auch in Europa stößt das Vorhaben auf Kritik, denn es verpflichtet Verbündete, den Verkauf moderner Chips an China ebenfalls strenger zu kontrollieren. Brüssel plant laut Politico Europe keine sofortige Vergeltung und setzt auf Gespräche. Besonders betroffen wäre der niederländische Chipmaschinen-Hersteller ASML, Europas wertvollstes Unternehmen. An den Börsen gerieten Chipwerte bereits unter Druck."
+   ],
+   "perspektiven": "Die Deutsche Welle zitiert einen führenden Demokraten mit dem Satz, die nationale Sicherheit stehe „nicht zum Verkauf“. Europäische Medien wie EUobserver betonen, die EU und die Niederlande hätten die Folgen zu spät erkannt; indische und japanische Medien fragen vor allem nach den Auswirkungen auf die eigene KI-Branche und Börse.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
+    },
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "name": "Politico Europe",
+     "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+     "name": "IOL",
+     "url": "https://iol.co.za/news/world/2026-12-22-china-threatens-retaliation-after-us-lawmakers-vote-331-0-to-tighten-ai-chip-controls/"
+    },
+    {
+     "name": "EUobserver",
+     "url": "https://euobserver.com/261386/the-eu-and-the-netherlands-both-slept-on-the-ramifications-of-new-us-chip-controls/"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Schwere russische Angriffe auf Kiew und Saporischschja kurz vor der Weihnachtswaffenruhe",
+   "absaetze": [
+    "Wenige Stunden vor der ersten vereinbarten Feiertagswaffenruhe hat Russland die Ukraine massiv angegriffen. In Kiew wurden am späten Dienstagabend etwa 15 Einschläge ballistischer Raketen gemeldet; mehrere Stadtteile waren ohne Strom und Wasser. Nach Angaben von Bürgermeister Vitali Klitschko starb in der Hauptstadt ein Mensch, 14 wurden verletzt. In Saporischschja kamen bei fast dreistündigem Beschuss sechs Menschen ums Leben. Auch die Ukraine griff an: Flughäfen in Moskau mussten ihren Betrieb einschränken.",
+    "Unter US-Vermittlung haben beide Seiten drei kurze Feuerpausen vereinbart – zu Weihnachten am 25. Dezember, zu Neujahr und zum orthodoxen Weihnachtsfest im Januar. Präsident Wolodymyr Selenskyj sprach nach eigenen Angaben mit Donald Trump über die Waffenruhen und über weitere Gefangenenaustausche.",
+    "Zugleich meldete Selenskyj den ersten erfolgreichen Einsatz der im eigenen Land entwickelten ballistischen Rakete FP-7 gegen eine russische Stellung im Süden. Fachleute werten das als wichtigen Schritt für die ukrainische Rüstungsproduktion. Die BBC berichtet, dass beide Seiten vor der Waffenruhe ihre Angriffe auf Brücken verstärkt haben."
+   ],
+   "perspektiven": "Die russische Agentur Interfax meldet vor allem den Abschuss von 94 ukrainischen Drohnen durch das Verteidigungsministerium. Chinas Staatssender CGTN stellt die Gespräche über Waffenruhe und Gefangenenaustausch in den Mittelpunkt, westliche Medien die Opfer der Angriffe.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
+    },
+    {
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/ballistische-raketen-tauchen-kyjiw-in-finsternis-a-ce9d2881-7207-42c2-bbd8-7dcdccd564a0"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html"
+    },
+    {
+     "name": "NDTV",
+     "url": "https://www.ndtv.com/world-news/zelensky-speaks-to-trump-ahead-of-ukraine-russia-holiday-ceasefires-12500772"
+    },
+    {
+     "name": "Politico Europe",
+     "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Explosion in serbischer Sprengstofffabrik: 20 Tote – Verdacht gegen Russland",
+   "absaetze": [
+    "Die Zahl der Todesopfer nach der Explosion in einer Sprengstofffabrik im serbischen Barić nahe Belgrad ist auf 20 gestiegen. Nach neuen Angaben des Innenministeriums wurden bei der Detonation am 12. Dezember rund 1.800 Menschen verletzt, Hunderte Gebäude beschädigt. Die EU-Justizbehörde Eurojust bereitet sich darauf vor, sich an den Ermittlungen zu beteiligen.",
+    "Die New York Times berichtete unter Berufung auf Sicherheitskreise, Drohnen könnten die Explosion ausgelöst haben; dahinter solle ein russischer Geheimdienst stecken. Auch US-Geheimdienste gehen laut australischen Medien von einer russischen Beteiligung aus. Kremlsprecher Dmitri Peskow wies die Vorwürfe als haltlos zurück.",
+    "Auch in Deutschland prüfen Ermittler derzeit mögliche russische Hintermänner: In Südbaden wurde ein mutmaßlich geplanter Brandanschlag auf eine Firma vereitelt, die Teile für ukrainische Drohnen fertigt."
+   ],
+   "perspektiven": "Die im Exil arbeitende Moscow Times gibt Peskows Dementi ausführlich wieder, die italienische Agentur ANSA zitiert den Kreml mit der Behauptung, selbst die Serben bestritten eine Verwicklung. Westliche Medien stützen sich vor allem auf den Bericht der New York Times.",
+   "quellen": [
+    {
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication"
+    },
+    {
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/en/europe/death-toll-from-factory-explosions-in-serbia-rises-to-20/4167210"
+    },
+    {
+     "name": "ABC News (Australien)",
+     "url": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "SpaceX fängt erstmals beide Starship-Stufen auf – Meilenstein für wiederverwendbare Raketen",
+   "absaetze": [
+    "Beim 16. Testflug seiner Riesenrakete Starship ist SpaceX eine Premiere gelungen: Erstmals kehrten beide Stufen zurück und wurden von den Greifarmen des Startturms in Texas aufgefangen. Zunächst landete der Booster, rund 22 Stunden später folgte die obere Stufe nach ihrer Rückkehr aus dem Orbit. Firmengründer Elon Musk sprach von einem Durchbruch.",
+    "Eine vollständig wiederverwendbare Rakete gilt als Schlüssel, um Raumfahrt deutlich billiger zu machen. Musk verfolgt damit langfristig das Ziel, den Mars zu erschließen; kurzfristig ist Starship auch für neue Mondflüge vorgesehen.",
+    "Ob sich das Verfahren im Routinebetrieb bewährt, müssen weitere Flüge zeigen."
+   ],
+   "perspektiven": "Die Berichterstattung ist weltweit einhellig anerkennend; die türkische Staatsagentur Anadolu spricht von der weltweit ersten vollständigen Bergung einer Orbitalrakete. Deutsche Sender betonen die Kostenfrage, britische und asiatische Medien das Spektakel des Fangs.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/wissen/SpaceX-gelingt-beim-16-Starship-Testflug-Meilenstein-id31673582.html"
+    },
+    {
+     "name": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10978472"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Hollywood-Legende Clint Eastwood mit 96 Jahren gestorben",
+   "absaetze": [
+    "Der Schauspieler und Regisseur Clint Eastwood ist tot. Er starb am Dienstag im Alter von 96 Jahren in Kalifornien, wie eine Sprecherin der Familie bestätigte. Weltbekannt wurde Eastwood als wortkarger Revolverheld in Italo-Western und als kompromissloser Polizist „Dirty Harry“.",
+    "Später wandte er sich verstärkt der Regie zu und gewann insgesamt vier Oscars, unter anderem für „Erbarmungslos“ und „Million Dollar Baby“. Mit „Letters from Iwo Jima“ verfilmte er auch eine Schlacht des Pazifikkriegs. Zeitweise war Eastwood zudem politisch aktiv.",
+    "Sein Tod löste weltweit Würdigungen aus; Hollywood trauert um einen seiner prägendsten Künstler. Sean Penn nannte ihn einst eine Ikone, die niemals enttäusche."
+   ],
+   "perspektiven": "Die Nachrufe spiegeln nationale Bezüge: Japans NHK erinnert an „Letters from Iwo Jima“, Italiens Rai an die Western von Sergio Leone, argentinische und mexikanische Medien an seinen in Mexiko spielenden Film „Cry Macho“.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
+    },
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730?cmp=rss"
+    },
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96070"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html"
+    }
+   ]
+  }
+ ],
+ "kurz": [
+  {
+   "rubrik": "Deutschland",
+   "meldungen": [
+    {
+     "ueberschrift": "Merz lehnt Arbeitsgruppe zum AfD-Verbot ab",
+     "text": "Bundeskanzler Friedrich Merz will keine gemeinsame Arbeitsgruppe von Bund und Ländern, die ein AfD-Verbotsverfahren prüft. Der Politikwissenschaftler Oliver Lembcke warnt im ZDF, ein gescheitertes Verfahren könne der Partei ein „verfassungsrechtliches Gütesiegel“ verschaffen.",
+     "quellen": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/tagesthemen/video-1705826.html"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-merz-politikwissenschaftler-100.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Personaldebatte um AfD-Landesregierung in Sachsen-Anhalt",
+     "text": "Der neue AfD-Justizminister hat einen verurteilten früheren JA-Landeschef aus NRW zum Büroleiter gemacht; das Ministerium verweist auf gesetzliche Vorgaben. Staatskanzleichef Laurens Nothdurft soll laut einem Zeitungsbericht bis vor Kurzem für einen rechtsextremen Verlag tätig gewesen sein.",
+     "quellen": [
+      {
+       "name": "MDR",
+       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel,verurteilter-straftaeter-justizminister-buero-100.html"
+      },
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Anschlag auf Rüstungsfirma in Südbaden vereitelt",
+     "text": "Zwei Männer aus Lettland sollen bei einem Betrieb im Markgräflerland, der Komponenten für ukrainische Drohnen fertigt, Material für Brandsätze versteckt haben. Sie sitzen in U-Haft; die Ermittler schließen Auftraggeber in Russland nicht aus.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Ermittler-verhindern-Anschlag-auf-Ruestungsfirma-Zwei-Letten-verhaftet-id31672408.html"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/deutschland/cat-anschlag-ballrechten-dottingen-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Politik international",
+   "meldungen": [
+    {
+     "ueberschrift": "Catherine Pollard wird UN-Chefin auf Zeit",
+     "text": "Weil sich der Sicherheitsrat nicht auf einen dauerhaften Nachfolger für António Guterres einigen kann, hat er die hochrangige UN-Beamtin Catherine Pollard als kommissarische Generalsekretärin empfohlen.",
+     "quellen": [
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-all-1119-xml-mrss"
+      },
+      {
+       "name": "Africanews",
+       "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Trump will Rotkreuz-Zentrale ans Weiße Haus angliedern",
+     "text": "Der US-Präsident klagt über Platzmangel und will das historische Hauptquartier des Amerikanischen Roten Kreuzes in Washington für eine Erweiterung nutzen; seine Bibliotheksstiftung soll das Gebäude kaufen. Demokraten kritisieren den gemeldeten Verkauf für 25 Millionen Dollar scharf.",
+     "quellen": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale"
+      },
+      {
+       "name": "CBC News",
+       "url": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311?cmp=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Neuer Kommunikationsdirektor im Weißen Haus",
+     "text": "Trumps Energieberater Jarrod Agen wird neuer Kommunikationsdirektor des Weißen Hauses.",
+     "quellen": [
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/politics/white-house/jarrod-agen-named-new-white-house-communications-director-trump-adviso-rcna616036"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Konflikte & Krieg",
+   "meldungen": [
+    {
+     "ueberschrift": "Iran droht nach Angriffen im Irak mit Rache",
+     "text": "Nach einem Drohnenangriff im Südirak und einer tödlichen Explosion bei Teheran kündigen die Revolutionsgarden Vergeltung an; Teheran macht die USA verantwortlich. Irak und Iran wollen den Angriff, bei dem vier Menschen starben, gemeinsam untersuchen.",
+     "quellen": [
+      {
+       "name": "NDTV",
+       "url": "https://www.ndtv.com/world-news/iran-says-us-behind-terrorist-killings-in-iraq-vows-revenge-12498886"
+      },
+      {
+       "name": "Times of India",
+       "url": "https://timesofindia.indiatimes.com/world/middle-east/iraq-iran-launch-joint-probe-into-strike-that-killed-4-us-blamed/articleshow/136939338.cms"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "NATO verlegt Drohnenabwehr nach Rumänien",
+     "text": "Weil die Angriffe im Schwarzmeerraum zunehmen, setzen NATO-Verbündete Ausrüstung zum Abfangen von Drohnen in Rumänien ein.",
+     "quellen": [
+      {
+       "name": "The Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/nato-drone-romania-black-sea/"
+      },
+      {
+       "name": "Meduza",
+       "url": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Russland ehrt gefallene Nordkoreaner",
+     "text": "In der Region Kursk hat Russland ein Denkmal für nordkoreanische Soldaten eingeweiht, die beim Zurückschlagen der ukrainischen Offensive vor zwei Jahren gefallen sind.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Russland-ehrt-gefallene-Nordkoreaner-mit-Denkmal-id31673528.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Wirtschaft & Finanzen",
+   "meldungen": [
+    {
+     "ueberschrift": "Chipwerte belasten die Wall Street",
+     "text": "Die geplanten Exportkontrollen nähren an den US-Börsen erneut Zweifel am KI-Boom; vor allem Technologiewerte gerieten unter Druck. Auch in Tokio zeigten sich die Kurse uneinheitlich.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/wirtschaft/KI-Sorgen-trueben-Stimmung-ab-der-Wall-Street-id31673660.html"
+      },
+      {
+       "name": "Global News",
+       "url": "https://globalnews.ca/news/12202577/wall-street-ai-chips-china/"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Coles profitiert vom Hackerangriff auf Woolworths",
+     "text": "Australiens zweitgrößte Supermarktkette Coles meldet einen Umsatzschub von umgerechnet 234 Millionen US-Dollar, seit Konkurrent Woolworths nach einem der schwersten Cyberangriffe des Landes den Onlinehandel aussetzen musste.",
+     "quellen": [
+      {
+       "name": "South China Morning Post",
+       "url": "https://www.scmp.com/news/asia/australasia/article/3379060/australias-coles-gets-us234-million-sales-boost-amid-woolworths-hack-chaos"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "SpaceX-Aktien für Millionen US-Kinder",
+     "text": "SpaceX und Elon Musk haben Aktien an mehr als neun Millionen sogenannte Trump-Konten verschenkt, ein staatliches Programm zum Vermögensaufbau für Kinder. Jedes Konto erhielt zwei Aktien.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/usa-spacex-aktie-kinder-trump-konten-100.html"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "KI",
+   "meldungen": [
+    {
+     "ueberschrift": "S&P stuft Nvidia herab",
+     "text": "Die Ratingagentur S&P senkt die Bonitätsnote des KI-Chipkonzerns um eine Stufe auf „AA-“ und begründet das mit Mängeln in der Unternehmensführung, die der Skandal um Chef Jensen Huang offengelegt habe. Der Ausblick ist negativ.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/wirtschaft/Ratingagentur-S-P-stuft-Nvidias-Kreditwuerdigkeit-herab-id31673524.html"
+      },
+      {
+       "name": "South China Morning Post",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Huang verspricht bessere Kontrolle über Chip-Lieferwege",
+     "text": "Nvidia-Chef Jensen Huang kündigt Änderungen an, damit der Konzern besser nachverfolgen kann, wohin seine Chips gehen. Zugleich wirbt er erneut für US-Chipexporte und verweist auf einen Notfall-Nachfolgeplan.",
+     "quellen": [
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/sci-tech/article/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go/"
+      },
+      {
+       "name": "NDTV",
+       "url": "https://www.ndtv.com/world-news/nvidia-ceo-jensen-huang-reiterates-call-for-us-chip-exports-12501535"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Wissenschaft & Technik",
+   "meldungen": [
+    {
+     "ueberschrift": "Grab der Familie von Ramses II. entdeckt",
+     "text": "Archäologen haben in der Nekropole von Sakkara südlich von Kairo eine Grabanlage gefunden, die mit der Familie des Pharaos Ramses II. verbunden ist. Laut Ägyptens Regierungschef Mustafa Madbuli enthält sie Sarkophage eines Sohnes und der zweiten Ehefrau des Pharaos.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt-a-f9980349-8954-44c2-afd9-4a2b1df16036"
+      },
+      {
+       "name": "Africanews",
+       "url": "http://www.africanews.com/2026/12/22/egyptian-archaeologists-uncover-new-burial-site-linked-to-ramses-iis-family/"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Cyberangriffe in Australien nehmen stark zu",
+     "text": "Die Zahl der Cyberangriffe in Australien ist binnen eines Jahres um 70 Prozent gestiegen. Bei einem Hack bei Queensland Health sind rund 30.000 Menschen betroffen.",
+     "quellen": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Gesundheit",
+   "meldungen": [
+    {
+     "ueberschrift": "Erste MERS-Fälle in China seit 2015",
+     "text": "China meldet drei ungewöhnliche MERS-Fälle in der Region Xinjiang, darunter einen Todesfall. Die WHO untersucht die Fälle; unter 367 nachverfolgten Kontaktpersonen wurde bislang keine Weitergabe festgestellt.",
+     "quellen": [
+      {
+       "name": "Daily Maverick",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-22-china-reports-three-unusual-mers-cases-but-experts-play-down-spread-risk/"
+      },
+      {
+       "name": "Tempo",
+       "url": "https://en.tempo.co/read/2126140/china-reports-first-mers-cases-since-2015-including-one-death"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Masern: Mehr als 70 Menschen in der Schweiz in Quarantäne",
+     "text": "Eine an Masern erkrankte Person hielt sich in drei Krankenhäusern auf. In mehreren Kantonen müssen nun Kontaktpersonen in Isolation.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/wissenschaft/medizin/schweiz-masern-mehr-als-70-menschen-in-quarantaene-a-97f61dca-5407-4049-917e-837425cdf3fc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Justiz & Kriminalität",
+   "meldungen": [
+    {
+     "ueberschrift": "Haftstrafen im Maradona-Prozess",
+     "text": "Ein Gericht in San Isidro hat sechs Mitglieder des Behandlungsteams von Diego Maradona wegen seines Todes 2020 verurteilt. Neurochirurg Leopoldo Luque erhielt zehn Jahre Haft, die Psychiaterin Agustina Cosachov neun Jahre.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/panorama/maradona-fussballer-tod-urteil-prozess-100.html"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/22/proces-de-la-mort-de-diego-maradona-des-peines-de-dix-neuf-et-huit-ans-de-prison-pour-les-trois-principaux-accuses-de-l-equipe-soignante_6824532_3210.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Fall Joanne Young: Sechster Mann verurteilt",
+     "text": "In Großbritannien ist ein weiterer Mann wegen sexueller Übergriffe auf Joanne Young zu acht Jahren Haft verurteilt worden; ihr damaliger Ehemann hatte sie betäubt und online angeboten. Die Polizei sucht einen siebten Verdächtigen.",
+     "quellen": [
+      {
+       "name": "Sky News",
+       "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-abuse-case-as-sixth-man-jailed-13626870"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Amoktat in Thüringen: 17-Jähriger in U-Haft",
+     "text": "Nach einer Tat mit drei Verletzten wird dem Jugendlichen mehrfacher versuchter Mord vorgeworfen; die Ermittler prüfen Rache als Motiv.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/panorama/17-Jaehriger-nach-Amoktat-in-U-Haft-Rache-als-Motiv-id31673395.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "New York begnadigt 50 Cent",
+     "text": "Die Gouverneurin von New York hat den Rapper für Drogendelikte aus dem Jahr 1994 begnadigt, deren Vorstrafen ihn jahrzehntelang belastet hatten.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/panorama/leute/50-cent-new-york-begnadigt-rapper-fuer-drogendelikte-von-1994-a-08ebbf29-9226-4f95-807a-381a2d916b79"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Sport",
+   "meldungen": [
+    {
+     "ueberschrift": "Van Barneveld trumpft bei Darts-WM auf",
+     "text": "Der frühere Weltmeister Raymond van Barneveld hat überraschend seinen Landsmann Dirk van Duijvenbode mit 3:1 geschlagen und steht in Runde drei.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/sport/Altmeister-dreht-bei-Darts-WM-gewaltig-auf-und-freut-sich-auf-Disneyland-id31673658.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Aicher knapp am Podest vorbei",
+     "text": "Im Nachtslalom von Courchevel kämpfte sich Emma Aicher von Rang elf nach vorn und verpasste das Podium nur knapp; Lena Dürr wurde Vierte.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-120.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Sam Kerr kehrt zu Chelsea zurück",
+     "text": "Nur sechs Monate nach ihrem Abschied verlässt die australische Stürmerin Gotham FC und spielt ab Januar wieder für den FC Chelsea.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/sport/fussball/sam-kerr-kehrt-nur-sechs-monate-nach-ihrem-abschied-zum-fc-chelsea-zurueck-a-c5cc9d34-0f38-464d-8f8e-3f36806fa768"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Kultur",
+   "meldungen": [
+    {
+     "ueberschrift": "„Sopranos“-Darsteller Richard Portnow gestorben",
+     "text": "Der US-Schauspieler, bekannt als Anwalt in „Die Sopranos“, ist mit 79 Jahren in Los Angeles gestorben. Er drehte auch mit Woody Allen, den Coen-Brüdern und David Fincher.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben-a-52612fbb-ef0e-4112-9293-05ecd8d88a60"
+      },
+      {
+       "name": "CBC News",
+       "url": "https://www.cbc.ca/news/entertainment/richard-portnow-actor-best-known-for-role-in-the-sopranos-dead-at-79-9.7471665?cmp=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "„Aliens“-Star Lance Henriksen ist tot",
+     "text": "Der Schauspieler ist im Alter von 86 Jahren gestorben.",
+     "quellen": [
+      {
+       "name": "Tempo",
+       "url": "https://en.tempo.co/read/2126145/aliens-star-lance-henriksen-passes-away-at-86"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "UNICEF-Foto des Jahres gekürt",
+     "text": "UNICEF Deutschland hat eine Aufnahme der französischen Fotografin Gaëlle Girbes als Foto des Jahres ausgezeichnet.",
+     "quellen": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705752.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Panorama",
+   "meldungen": [
+    {
+     "ueberschrift": "Weihnachtsbaum unter Drohnennetz",
+     "text": "In Saporischschja soll ein Netz Besucher am Weihnachtsbaum schützen, nachdem Anfang Dezember dort eine Drohne eingeschlagen und fünf Menschen verletzt hatte.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/ausland/ukraine-weihnachtsbaum-unter-drohnennetz-gegen-angriffe-aus-russland-a-26cb6689-2758-4d95-acfa-9affe1c962cf"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Peta kritisiert Frank Zanders Obdachlosen-Essen",
+     "text": "Tierschützer bemängeln das traditionelle Weihnachtsessen, das der Sänger für Obdachlose ausrichtet.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Britney Spears verteidigt Justin Timberlake",
+     "text": "Nach Anfeindungen gegen ihren Ex-Freund infolge seiner neuen Doku-Serie bat die Sängerin in einem inzwischen gelöschten Beitrag darum, ihn in Ruhe zu lassen.",
+     "quellen": [
+      {
+       "name": "CBC News",
+       "url": "https://www.cbc.ca/news/entertainment/britney-spears-justin-timberlake-9.7471942?cmp=rss"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "geschichte": {
+  "jahr": 1971,
+  "titel": "Die Geburt von „Dirty Harry“ – der Film, der Clint Eastwood zum Star machte",
+  "text": "Am 23. Dezember 1971 kam ein Polizeifilm in die Kinos, der Hollywood nachhaltig verändern sollte: „Dirty Harry“. Regisseur Don Siegel schickte Clint Eastwood als Inspektor Harry Callahan durch San Francisco, auf die Jagd nach einem psychopathischen Serienmörder. Callahan hält sich dabei nicht immer an die Regeln – er bekämpft das Verbrechen notfalls auch mit zweifelhaften Methoden.\n\nFür Eastwood, bis dahin vor allem als schweigsamer Revolverheld aus Western bekannt, bedeutete der Film den Durchbruch in Hollywood. Die Figur des unbequemen Einzelgängers mit eigenem Gerechtigkeitssinn prägte sein Image über Jahrzehnte. „Dirty Harry“ gilt heute als einer der bekanntesten und einflussreichsten Polizeifilme überhaupt; 2012 nahm die Library of Congress ihn in das National Film Registry auf, das Werke von besonderer kultureller Bedeutung bewahrt.\n\nDas Jubiläum fällt in diesem Jahr auf einen traurigen Tag: Genau 55 Jahre nach der Premiere trauert die Filmwelt um ihren Hauptdarsteller. Clint Eastwood ist am Dienstag im Alter von 96 Jahren gestorben – und mit ihm eine Leinwandfigur, die das Bild des harten Großstadtpolizisten im Kino bis heute bestimmt.",
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Dirty_harry_de.svg/langde-330px-Dirty_harry_de.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "quelle": {
+   "name": "Wikipedia: Dirty Harry",
+   "url": "https://de.wikipedia.org/wiki/Dirty_Harry"
+  }
+ }
+}
