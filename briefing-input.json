@@ -1,0 +1,2281 @@
+{
+ "erstellt": "2026-12-26 19:41 UTC",
+ "zeitraum_stunden": 26,
+ "meldungen_gesamt": 2347,
+ "quellen": 65,
+ "themen": [
+  {
+   "laender": 16,
+   "sender": 32,
+   "zuletzt": "2026-12-26 19:02 UTC",
+   "meldungen": [
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Aktuelles zum Krieg in der Ukraine",
+     "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+     "teaser": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker."
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Direkt nach Weihnachtswaffenruhe: Tote und Verletzte in der Ukraine",
+     "url": "https://www.tagesschau.de/video/video-1706998.html",
+     "teaser": "Direkt nach Weihnachtswaffenruhe: Tote und Verletzte in der Ukraine"
+    },
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "Kurze Waffenruhe im Ukraine-Krieg vorbei - Kyjiw unter Beschuss",
+     "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Kaum ist die zwischen Russland und der Ukraine vereinbarte Weihnachtswaffenruhe beendet, nimmt Moskau wieder Kyjiw ins Visier. Die Feuerpause war ohnehin von Verstößen geprägt."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
+     "url": "https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862#ref=rss",
+     "teaser": "Die von den USA vermittelte Waffenruhe hat den Menschen in der Ukraine nur vorübergehend Erleichterung gebracht. Rund eine Stunde nach dem offiziellen Ende der Feuerpause meldet Kyjiws Bürgermeister Klitschko Angriffe mit ballistischen Rake"
+    },
+    {
+     "sender": "Clarín",
+     "land": "Argentinien",
+     "titel": "Krieg in der Ukraine: Mindestens 3.000 Gebäude wurden nach Beendigung des Waffenstillstands durch russische Angriffe ausgeschaltet",
+     "url": "https://www.clarin.com/mundo/guerra-ucrania-3000-edificios-quedaron-calefaccion-ataques-rusos-fin-alto-fuego_0_REEoRO0kkS.html",
+     "original": "Guerra en Ucrania: al menos 3.000 edificios quedaron sin calefacción en pleno invierno por ataques rusos tras el fin del alto el fuego"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Russische Angriffe töten mindestens 5, verletzen 20 in der Ukraine, wenn die Weihnachtswaffenruhe ausläuft",
+     "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+     "original": "Russian strikes kill at least 5, injure 20 in Ukraine as Christmas ceasefire expires"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Krieg in der Ukraine: Kiew von russischen Raketen getroffen, 3.000 Wohngebäude ohne Heizung",
+     "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+     "original": "Guerre en Ukraine : Kiev frappée par des missiles russes, 3.000 immeubles résidentiels privés de chauffage"
+    },
+    {
+     "sender": "Asahi Shimbun",
+     "land": "Japan",
+     "titel": "Ukraine, der Weihnachtsplatz beendet Angriff auf die Hauptstadt Keew in Prag",
+     "url": "http://www.asahi.com/articles/ASVDV35BLVDVUHBI014M.html?ref=rss",
+     "original": "ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Kiew von russischen Raketen am Ende des Weihnachtsruhe getroffen",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl",
+     "original": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Russische Streiks lassen 3.000 Kiewer Wohngebäude ohne Heizung zurück",
+     "url": "https://www.dailysabah.com/world/europe/russian-strikes-leave-3000-kyiv-apartment-buildings-without-heating",
+     "original": "Russian strikes leave 3,000 Kyiv apartment buildings without heating",
+     "hinweis": "regierungsnah"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "Kiew nach Waffenruhe von Russland getroffen, Finnland untersucht Verdacht auf Verletzung des russischen Luftraums",
+     "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss",
+     "original": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach"
+    },
+    {
+     "sender": "Agência Brasil",
+     "land": "Brasilien",
+     "titel": "Hauptstadt São Paulo hat Weihnachten wärmer seit 1943",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
+     "original": "Capital paulista tem Natal mais quente desde 1943",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Russischer Angriff auf Kiew eine Stunde nach dem Ende des Waffenstillstands",
+     "url": "https://video.corriere.it/esteri/attacco-russo-su-kiev-un-ora-dopo-la-fine-della-tregua/d3dab44b-74fb-44c6-9fbf-d1732e076xlk",
+     "original": "Attacco russo su Kiev un'ora dopo la fine della tregua"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Russische Streiks verunglimpfen die Ukraine, da der Waffenstillstand an Weihnachten ausläuft",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+     "original": "Russian strikes pummel Ukraine as Christmas ceasefire expires"
+    }
+   ]
+  },
+  {
+   "laender": 14,
+   "sender": 28,
+   "zuletzt": "2026-12-26 19:27 UTC",
+   "meldungen": [
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Kriegsschiff vor Kuba: USA halten sich bedeckt",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-kuba-militaer-schiff-100.html",
+     "teaser": "Planen die USA militärisch gegen Kuba vorzugehen? Aufnahmen eines Kriegsschiffs in der Karibik mehren die Sorge. Doch die US-Verantwortlichen winken ab."
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
+     "teaser": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F."
+    },
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "US-Kriegsschiff vor Kubas Küste gesichtet",
+     "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "US-Präsident Trump will in den kommenden Wochen über einen Militäreinsatz gegen den Karibikstaat entscheiden. Während Havanna seine Verteidigungsvorbereitungen intensiviert, warnt China die USA vor einer Eskalation."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Kuba und USA im Konflikt: Touristen sichten US-Kriegsschiff vor Inselstaat",
+     "url": "https://www.spiegel.de/ausland/kuba-und-usa-im-konflikt-touristen-sichten-us-kriegsschiff-vor-inselstaat-a-c6206d16-99d7-4de9-9936-f830d27f3fda#ref=rss",
+     "teaser": "»Wow, das ist verrückt«: Kreuzfahrtpassagiere haben ein US-Kriegsschiff vor Kuba gefilmt. Die Spannungen zwischen Washington und Havanna nehmen zu."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Angriff auf karibische Insel?: US-Kriegsschiff vor Kuba gesichtet",
+     "url": "https://www.n-tv.de/politik/US-Invasion-auf-Kuba-Kriegsschiff-vor-der-Kueste-gesichtet-id31679584.html"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Kriegsschiff der US-Marine in der Nähe von Kuba entdeckt",
+     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+     "original": "US Navy warship spotted near Cuba"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "US-Militär schmallippig, nachdem Kriegsschiff vor Kubas Küste entdeckt wurde",
+     "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+     "original": "US military tight-lipped after warship spotted off Cuba’s coast"
+    },
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Trump geht nach Kuba? US-Kriegsschiff parkt 12 km von der Insel",
+     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/26/trump-va-por-cuba-buque-de-guerra-de-eu-se-estaciona-a-12-kilometros-de-la-isla/",
+     "original": "¿Trump va por Cuba? Buque de guerra de EU se estaciona a 12 kilómetros de la isla"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "US-Kriegsschiff in der Nähe von Kuba entdeckt, während Trump militärische Maßnahmen wiegt",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+     "original": "U.S. warship spotted near Cuba as Trump weighs military action"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Kuba, auf dem US-Kriegsschiff 12 Kilometer von der Küste des Blitzhubschraubers für Maduro",
+     "url": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_sulla_nave_guerra_usa_elicotteri_blitz_maduro_arresto_venezuela-425826974/",
+     "original": "Cuba, sulla nave da guerra Usa a 12 chilometri dalla costa gli elicotteri del blitz per Maduro"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "US-Militärschiff 12 km von Kuba entfernt, Alarm auf der karibischen Insel. Trump prognostiziert drastisches Ereignis",
+     "url": "https://www.rainews.it/video/2026/12/nave-militare-usa-a-12-km-di-mare-da-cuba-allerta-nellisola-caraibica-trump-prospetta-evento-drastico-b4ffae92-617d-48de-ad54-77868905662c.html",
+     "original": "Nave militare USA a 12 km da Cuba, allerta nell'isola caraibica. Trump prospetta evento drastico",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "US-Kriegsschiff wird an der Küste von Kuba inmitten der Angst vor militärischen Aktionen gesichtet",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/navio-de-guerra-dos-eua-e-avistado-na-costa-de-cuba-em-meio-a-temor-de-acao-militar.shtml",
+     "original": "Navio de guerra dos EUA é avistado na costa de Cuba em meio a temor de ação militar"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "US-Kriegsschiff entdeckte Kuba, als die Angst vor einer militärischen Intervention zunahm",
+     "url": "https://www.dailysabah.com/world/americas/us-warship-spotted-off-cuba-as-fears-of-military-intervention-grow",
+     "original": "US warship spotted off Cuba as fears of military intervention grow",
+     "hinweis": "regierungsnah"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "US Navy Kriegsschiff entdeckt Kuba am Heiligabend als Invasionsängste steigen",
+     "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+     "original": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount"
+    }
+   ]
+  },
+  {
+   "laender": 13,
+   "sender": 22,
+   "zuletzt": "2026-12-26 15:58 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+     "teaser": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Nach Ende der Waffenruhe: Klitschko meldet neue Raketenangriffe auf Kiew",
+     "url": "https://www.n-tv.de/politik/Klitschko-meldet-neue-Raketenangriffe-auf-Kiew-id31679585.html",
+     "teaser": "Die zweitägige Waffenruhe bringt den Menschen in der Ukraine um Weihnachten nur eine kurze Atempause. Knapp eine Stunde nach dem Ablauf der Frist wird die ukrainische Hauptstadt wieder von Explosionen erschüttert."
+    },
+    {
+     "sender": "Global News",
+     "land": "Kanada",
+     "titel": "Russland trifft Kiew mit Raketen nach dem Ende des Weihnachtsfriedens und tötet 1",
+     "url": "https://globalnews.ca/news/12207240/russia-ukraine-christmas-truce-ends/",
+     "original": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+     "teaser": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said."
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Kiew traf mit Raketen kurz nach Weihnachten Waffenstillstand endet, sagt Bürgermeister",
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "original": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "teaser": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire e"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Ende des 48-stündigen Weihnachtsfriedens zwischen Russland und der Ukraine",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine",
+     "original": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Russland startet tödlichen ballistischen Raketenangriff auf die Ukraine unmittelbar nach dem Ende der Weihnachtspause",
+     "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+     "original": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Russische Luftangriffe in der Ukraine markieren das tödliche Ende des Weihnachts-Waffenstillstands",
+     "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
+     "original": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Russland nimmt Angriffe auf Kiew Stunden nach dem Ende des Weihnachtswaffenruhe wieder auf",
+     "url": "https://www.dailysabah.com/world/europe/russia-resumes-attacks-on-kyiv-hours-after-christmas-cease-fire-ends",
+     "original": "Russia resumes attacks on Kyiv hours after Christmas cease-fire ends",
+     "hinweis": "regierungsnah"
+    },
+    {
+     "sender": "Meduza",
+     "land": "Russland",
+     "titel": "Russland greift Kiew unmittelbar nach dem ersten Weihnachtswaffenstillstand an",
+     "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+     "original": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+     "hinweis": "unabhängig, Redaktion im Exil"
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "Russland greift Kiew nach dem Weihnachtswaffenstillstand mit Raketen an und lässt 1 Tote und 13 Verwundete zurück",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/26/russia-ataca-kiev-com-misseis-apos-fim-de-tregua-de-natal.ghtml",
+     "original": "Rússia ataca Kiev com mísseis após fim de trégua de Natal e deixa 1 morto e 13 feridos"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Die erste Weihnachtspause zwischen Russland und der Ukraine ist vorbei, was passiert jetzt?",
+     "url": "https://www.corriere.it/esteri/26_dicembre_26/tregua-natale-russia-ucraina-cosa-succede-ora-88827332-9ef4-4768-9ca9-a5aa14054xlk.shtml",
+     "original": "La prima tregua di Natale tra Russia e Ucraina è finita, cosa succede ora?"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Ukraine Kiew getroffen von Raketen nach Weihnachten Waffenstillstand endet, sagt Bürgermeister",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+     "original": "Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says"
+    },
+    {
+     "sender": "Clarín",
+     "land": "Argentinien",
+     "titel": "Russland startete einen Raketenangriff auf Kiew nach der Weihnachtspause",
+     "url": "https://www.clarin.com/mundo/rusia-lanzo-ataque-misiles-kiev-tregua-navidad_0_f9c4WQ6lCL.html",
+     "original": "Rusia lanzó un ataque con misiles sobre Kiev tras la tregua de Navidad"
+    },
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Krieg in der Ukraine: Russland startete einen mächtigen Angriff auf Kiew nach dem Ende des Feuers zu Weihnachten",
+     "url": "https://www.lanacion.com.ar/el-mundo/guerra-en-ucrania-rusia-lanzo-un-poderoso-ataque-contra-kiev-tras-el-alto-al-fuego-por-navidad-nid25122026/",
+     "original": "Guerra en Ucrania: Rusia lanzó un poderoso ataque contra Kiev tras el alto al fuego por Navidad"
+    }
+   ]
+  },
+  {
+   "laender": 13,
+   "sender": 18,
+   "zuletzt": "2026-12-26 16:08 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+     "teaser": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Vo"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Russische Rakete auf Finnland, EU und NATO sicher: \"Vorsätzlicher Akt zur Destabilisierung Europas\"",
+     "url": "https://www.repubblica.it/esteri/2026/12/26/news/missile_russo_putin_finlandia_abbattuto_ue_nato_europa_intenzionale_elezioni-425826954/",
+     "original": "Missile russo sulla Finlandia, Ue e Nato certe: “Atto intenzionale per destabilizzare l’Europa”",
+     "teaser": "Die Rückschau: die Führer der Union und des Atlantischen Bündnisses studieren die Episode vom 23. Dezember.Die Szenarien: Moskau wollte in Helsinki und im Baltikum eine Warnung geben, zielt darauf ab, Wahlen zu beeinflussen."
+    },
+    {
+     "sender": "La Jornada",
+     "land": "Mexiko",
+     "titel": "Finnland und militärische Bedrohung nach russischem Raketenstrom",
+     "url": "https://www.jornada.com.mx/2026/12/26/mundo/019n4mun?partner=rss",
+     "original": "Finlandia descarta amenaza militar tras derribar misil ruso",
+     "teaser": "Finnland vermutete, dass das Gerät, das sie am Mittwoch getötet hatten, eine russische Khyp101-Marschflugkörper war, die mit Sprengstoff beladen war, sagte Präsident Alexander Stubb gestern und betonte, dass nichts darauf hindeutet, dass es"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Das Außenministerium sagte, dass die Russische Föderation alle geeigneten Maßnahmen für militärisch-technische Reaktion im strategischen Bereich ergreifen wird",
+     "url": "https://www.interfax.ru/russia/1139067",
+     "original": "В МИД заявили, что РФ предпримет все адекватные действия по военно-техническому реагированию в стратегической сфере",
+     "hinweis": "Nachrichtenagentur in Russland",
+     "teaser": "Wenn nötig, werde Russland alle geeigneten Maßnahmen für eine militärisch-technische Reaktion im strategischen Bereich ergreifen, sagte der stellvertretende Außenminister Sergej Rjabkow."
+    },
+    {
+     "sender": "SBS News",
+     "land": "Australien",
+     "titel": "\"Rücksichtslos und gefährlich\": Abgeschossenes Objekt ist höchstwahrscheinlich eine russische Rakete, sagt Finnland",
+     "url": "https://www.sbs.com.au/news/article/reckless-and-dangerous-shot-down-object-highly-likely-to-be-russian-missile-finland-says/fqohvrtc5",
+     "original": "'Reckless and dangerous': Shot-down object 'highly likely' to be Russian missile, Finland says"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Russischer Raketenvorfall versetzt Finnland und die NATO in Alarmbereitschaft",
+     "url": "https://timesofindia.indiatimes.com/defence/international/russian-missile-incident-puts-finland-and-nato-on-alert/articleshow/137056165.cms",
+     "original": "Russian missile incident puts Finland and NATO on alert"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Abgeschossene russische Rakete in Finnland: Der Zorn der EU und der NATO",
+     "url": "https://www.rainews.it/articoli/2026/12/missile-russo-abbattuto-in-finlandia-lira-di-ue-e-nato-alta-tensione-0c62667c-0b1a-4f8d-9499-8bf699190982.html",
+     "original": "Missile russo abbattuto in Finlandia: l'ira di Ue e Nato",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Objekt abgeschossen wahrscheinlich eine russische Marschflugkörper, sagt Finnland",
+     "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
+     "original": "Object shot down likely a Russian cruise missile, Finland says"
+    },
+    {
+     "sender": "Chosun Ilbo",
+     "land": "Südkorea",
+     "titel": "Finnland, ru-Rakete geschätzte Flyerparade ... \"Schwere und proportionale Ereignisse\"",
+     "url": "https://www.chosun.com/international/international_general/2026/12/26/H6S5D2JEONER3EDGGMO6RL4XSU/",
+     "original": "핀란드, 러 미사일 추정 비행체 격추...“매우 심각하고 이례적인 사건”"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Finnland warnt vor Verdacht auf russische Übergriffe in seinen Luftraum, NATO und EU verurteilen Vorfälle",
+     "url": "https://www.eluniversal.com.mx/mundo/finlandia-alerta-por-sospechas-de-incursiones-rusas-en-su-espacio-aereo-otan-y-ue-condenan-los-incidentes/",
+     "original": "Finlandia alerta por sospechas de incursiones rusas en su espacio aéreo; OTAN y UE condenan los incidentes"
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "Finnland sagt, dass es \"wahrscheinlich\" russische Marschflugkörper abgeschossen hat, berichtet neue Verletzung des Luftraums",
+     "url": "https://www.smh.com.au/world/europe/downed-object-was-likely-russian-cruise-missile-finnish-president-says-20261226-p61osq.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "Finland says it shot down ‘likely’ Russian cruise missile, reports new airspace violation"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Kanada verurteilt Moskau, nachdem Finnland vermutete russische Marschflugkörper abgeschossen hat",
+     "url": "https://www.aa.com.tr/en/americas/canada-condemns-moscow-after-finland-shoots-down-suspected-russian-cruise-missile/4171458",
+     "original": "Canada condemns Moscow after Finland shoots down suspected Russian cruise missile",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Putin befiehlt massiven Militärentwurf für 2027 in der zweitgrößten russischen Einberufung seit einem Jahrzehnt: Bericht",
+     "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+     "original": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "NATO will Verteidigung stärken, nachdem vermutete russische Rakete über Finnland abgeschossen wurde",
+     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+     "original": "Nato to bolster defences after suspected Russian missile shot down over Finland"
+    }
+   ]
+  },
+  {
+   "laender": 11,
+   "sender": 16,
+   "zuletzt": "2026-12-26 19:26 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Doppelte Tragödie in Nigeria: Mindestens 40 Menschen sterben bei weihnachtlichen Essensausgaben",
+     "url": "https://www.n-tv.de/panorama/Nigeria-Massenpanik-bei-Essensausgabe-an-Weihnachten-fordert-40-Tote-id31680464.html",
+     "teaser": "In Nigeria sind rund 35 Millionen Menschen von Ernährungsunsicherheit betroffen. Entsprechend groß ist der Andrang bei den an Weihnachten üblichen Essensausgaben. Weil dabei Panik ausbricht, kommen mehrere Dutzend Menschen zu Tode."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Nigeria: Etwa 40 Menschen sterben bei Gedränge um Spendenausgabe",
+     "url": "https://www.spiegel.de/ausland/nigeria-etwa-40-menschen-sterben-bei-gedraenge-um-spendenausgabe-a-45371ed9-07e2-47ce-8bd5-b64463a18aff#ref=rss",
+     "teaser": "Sie haben verzweifelt versucht, an Lebensmittel zu kommen. In Nigeria sind innerhalb von zwei Tagen mehrere Dutzend Menschen bei einem Massenandrang zu Tode gekommen."
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Erdrutsche in Ecuador: Behörden melden mindestens 17 Tote",
+     "url": "https://www.zdfheute.de/panorama/el-nino-ecuador-erdrutsche-suedamerika-wetterphaenomen-extremwetter-100.html",
+     "teaser": "Nach heftigen Regenfällen kamen in Ecuador mehrere Menschen ums Leben. Auch Peru, Bolivien und Paraguay melden schwere Unwetter. Welche Rolle spielt El Niño bei den Katastrophen?"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Mindestens 20 Tote bei Weihnachtsfeier im Nordosten Nigerias",
+     "url": "https://www.aa.com.tr/en/africa/at-least-20-killed-in-stampede-at-christmas-gathering-in-northeastern-nigeria/4171957",
+     "original": "At least 20 killed in stampede at Christmas gathering in northeastern Nigeria",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Bauchi governor suspends program as police announce investigation"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Ecuador: mindestens 17 Tote bei Erdrutschen",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-%C3%A9quateur-au-moins-17-morts-dans-des-glissements-de-terrain",
+     "original": "Équateur : au moins 17 morts dans des glissements de terrain"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Ecuador Überschwemmungen und Erdrutsche im Zusammenhang mit El Niño verlassen mindestens 17 Tote",
+     "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+     "original": "Ecuador floods and landslides linked to El Niño leave at least 17 dead"
+    },
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "El Niño-verbundene Überschwemmungen, Erdrutsche töten 17 in Ecuador",
+     "url": "https://www.enca.com/news/el-nino-linked-flooding-landslides-kill-17-ecuador",
+     "original": "El Niño-linked flooding, landslides kill 17 in Ecuador"
+    },
+    {
+     "sender": "Sky News",
+     "land": "Großbritannien",
+     "titel": "Erdrutsche in Südamerika töten Dutzende",
+     "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
+     "original": "Landslides in South America kill dozens"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "El Niño-verbundene Überschwemmungen, Erdrutsche töten 17 in Ecuador",
+     "url": "https://english.aawsat.com/node/5357021",
+     "original": "El Nino-linked Flooding, Landslides Kill 17 in Ecuador"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Ecuadors Erdrutsche töten mindestens 17, während die Zahl der Todesopfer in Peru über 70 steigt",
+     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+     "original": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "Überschwemmungen und Erdrutsche im Zusammenhang mit El Niño hinterlassen 17 Tote in Ecuador",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/inundacoes-e-deslizamentos-ligados-ao-el-nino-deixam-17-mortos-no-equador.shtml",
+     "original": "Inundações e deslizamentos ligados ao El Niño deixam 17 mortos no Equador"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Ecuador Überschwemmungen und Erdrutsche töten mindestens 17",
+     "url": "https://en.tempo.co/read/2126358/ecuador-floods-and-landslides-kill-at-least-17",
+     "original": "Ecuador Floods and Landslides Kill at Least 17"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Mindestens 17 Tote in Ecuador, ausgelöst durch starke Regenfälle",
+     "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+     "original": "At least 17 dead in Ecuador landslides triggered by heavy rains"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Retter suchen nach Überlebenden nach tödlichen Erdrutschen in Ecuador",
+     "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+     "original": "Rescuers search for survivors after deadly Ecuador landslides"
+    }
+   ]
+  },
+  {
+   "laender": 11,
+   "sender": 14,
+   "zuletzt": "2026-12-26 15:13 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Wintersport in Nordkorea: Kim Jong Un und seine Tochter eröffnen Skiresort",
+     "url": "https://www.n-tv.de/politik/Kim-Jong-Un-und-seine-Tochter-eroeffnen-Skiresort-id31679659.html",
+     "teaser": "Maßgeblich durch Handel mit Russland wächst die nordkoreanische Wirtschaft. Machthaber Kim eröffnet nun ein Skiresort und lässt es vom Staatssender hochpreisen. Ausgerechnet Tourismus soll dem isolierten Land als wichtige Einnahmequelle die"
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Kim Jong Un zeigt sich mit seiner Tochter in Skiresort",
+     "url": "https://www.spiegel.de/ausland/kim-jong-un-zeigt-sich-mit-seiner-tochter-in-ski-resort-a-5d4ad4a4-8a86-493c-a52d-df47d67acc43#ref=rss",
+     "teaser": "Nordkoreanische Staatsmedien verbreiten neue Bilder von Diktator Kim Jong Un und seiner Tochter. Die Jugendliche wird sportlich inszeniert, hochrangige Funktionäre applaudieren brav."
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "Kim Jong-un eröffnet neben ihrer Tochter das Touristenskigebiet in Nordkorea",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/26/kim-jong-un-inaugura-estacao-de-esqui-turistica-na-coreia-do-norte-ao-lado-da-filha.ghtml",
+     "original": "Kim Jong-un inaugura estação de esqui turística na Coreia do Norte ao lado da filha",
+     "teaser": "Der nordkoreanische Führer Kim Jong-un schneidet das Band bei der Eröffnungszeremonie eines Skigebiets in der Gegend von Mount Pukpho-tae, in Samjiyon Stadt, Ryanggang Provinz. AFP / KCNA VIA KNS Nordkoreanischer Führer kim Jong- un wurde a"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Nordkoreas Kim eröffnet Skigebiet im Tourismus Drive",
+     "url": "https://en.tempo.co/read/2126382/north-koreas-kim-opens-ski-resort-in-tourism-drive",
+     "original": "North Korea's Kim Opens Ski Resort in Tourism Drive",
+     "teaser": "Under international sanctions, North Korea is courting Chinese and Russian tourists for foreign currency as it deepens ties with Beijing and Moscow."
+    },
+    {
+     "sender": "The Korea Herald",
+     "land": "Südkorea",
+     "titel": "Kim Jong-un eröffnet neues Skigebiet nahe der chinesischen Grenze",
+     "url": "https://www.koreaherald.com/article/10980531",
+     "original": "Kim Jong-un opens new ski resort near Chinese border"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Nordkorea, Kim Jong Un eröffnet ein neues Skigebiet",
+     "url": "https://video.corriere.it/esteri/corea-del-nord-kim-jong-un-inaugura-una-nuova-stazione-sciistica/caca1cfb-1783-4128-85de-6e3af23e0xlk",
+     "original": "Corea del Nord, Kim Jong Un inaugura una nuova stazione sciistica"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Nordkoreas Kim eröffnet Skigebiet als Tochter trifft Hänge",
+     "url": "https://english.aawsat.com/node/5357014",
+     "original": "North Korea's Kim Opens Ski Resort as Daughter Hits Slopes"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "In Nordkorea eröffnen Kim und seine Tochter ein Skigebiet",
+     "url": "https://www.lefigaro.fr/flash-actu/en-coree-du-nord-kim-et-sa-fille-inaugurent-une-station-de-ski-20261226",
+     "original": "En Corée du Nord, Kim et sa fille inaugurent une station de ski"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Kim Jong Un weiht ein Skigebiet ein, ihre Tochter Kim Ju-ae steigt auf die Strecke",
+     "url": "https://www.rainews.it/video/2026/12/kim-jong-un-inaugura-un-resort-sciistico-la-figlia-kim-ju-ae-scende-in-pista-3245530f-99cd-478c-9c7f-41db15708008.html",
+     "original": "Kim Jong Un inaugura un resort sciistico, la figlia Kim Ju-ae scende in pista",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Kim Jong Uns Tochter Skier im neuen Resort nahe der chinesischen Grenze",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-kim-jong-uns-daughter-skis-at-new-resort-near-china-border/articleshow/137053020.cms",
+     "original": "Watch: Kim Jong Un's daughter skis at new resort near China border"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Kim Jong Un wirbt für \"zivilisiertes Leben\" bei der Eröffnung eines neuen Skigebiets nahe der chinesischen Grenze",
+     "url": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
+     "original": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Nordkoreas Kim eröffnet Skigebiet als Tochter trifft Pisten",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
+     "original": "North Korea’s Kim opens ski resort as daughter hits slopes"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Nordkoreas Kim eröffnet Skigebiet, hagelt es als Zeichen des \"zivilisierten Lebens\"",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
+     "original": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’"
+    },
+    {
+     "sender": "Yonhap",
+     "land": "Südkorea",
+     "titel": "Koreanischer Führer nimmt an der Eröffnungsfeier des neuen Skigebiets teil",
+     "url": "https://en.yna.co.kr/view/AEN20261226000200315",
+     "original": "N. Korean leader attends opening ceremony of new ski resort"
+    }
+   ]
+  },
+  {
+   "laender": 11,
+   "sender": 12,
+   "zuletzt": "2026-12-26 18:14 UTC",
+   "meldungen": [
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Ein Feuer in einer Geriatrie in Brasilien tötete 14 und verletzte 8 Menschen während Weihnachten.",
+     "url": "https://www.lanacion.com.ar/el-mundo/un-incendio-en-un-geriatrico-de-brasil-dejo-al-menos-14-muertos-y-8-heridos-en-plena-navidad-nid26122026/",
+     "original": "Un incendio en un geriátrico de Brasil dejó al menos 14 muertos y 8 heridos en plena Navidad",
+     "teaser": "Die Verwundeten wurden mit ihrem Leben gerettet und in ein örtliches Krankenhaus gebracht."
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Feuer in einem brasilianischen Altersheim tötet 14 Menschen",
+     "url": "https://www.ctvnews.ca/world/article/fire-in-a-brazilian-retirement-home-kills-14-people/",
+     "original": "Fire in a Brazilian retirement home kills 14 people",
+     "teaser": "A fire which broke out in a retirement home in southern Brazil killed 14 people, officials said Saturday."
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Brasiliens Altersheim Feuer tötet 14, lässt acht in Santa Catarina verletzt",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/brazil-retirement-home-fire-kills-14-leaves-eight-injured-in-santa-catarina/articleshow/137066241.cms",
+     "original": "Brazil retirement home fire kills 14, leaves eight injured in Santa Catarina",
+     "teaser": "A fire killed 14 people and injured eight at a retirement home in southern Brazil. The fire broke out Friday evening at Lírio do Campo in Porto Belo, Santa Catarina. Officials said many residents had limited mobility, while seven survivors "
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Feuer im brasilianischen Altersheim tötet mindestens 14 am Weihnachtstag",
+     "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+     "original": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+     "teaser": "A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fire was reported at 7.24pm local time, according to the state’"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Mindestens 14 Tote bei Feuer in Pflegeheimen im Süden Brasiliens",
+     "url": "https://www.aa.com.tr/en/americas/at-least-14-killed-in-nursing-home-fire-in-southern-brazil/4171937",
+     "original": "At least 14 killed in nursing home fire in southern Brazil",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Feuer in der Residenz eines alten Mannes hinterlässt 14 Tote in Brasilien und rettet 10 Menschen mit ihrem Leben",
+     "url": "https://www.eluniversal.com.mx/mundo/incendio-en-residencia-de-ancianos-deja-14-muertos-en-brasil-rescatan-a-10-personas-con-vida/",
+     "original": "Incendio en residencia de ancianos deja 14 muertos en Brasil; rescatan a 10 personas con vida"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Israelisches Feuer tötet mindestens vier Menschen in Gaza",
+     "url": "https://english.aawsat.com/node/5357070",
+     "original": "Israeli Fire Kills at Least Four People in Gaza"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "In Brasilien, mindestens 14 Tote im Feuer eines Altersheims",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html",
+     "original": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite"
+    },
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "Brasilien schwülst unter intensiver Weihnachtshitzewelle",
+     "url": "https://www.enca.com/lifestyle/brazil-swelters-under-intense-christmas-day-heatwave",
+     "original": "Brazil swelters under intense Christmas Day heatwave"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Mindestens 14 sterben bei Feuer im Ruhestand in Brasilien",
+     "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+     "original": "At least 14 die in retirement home fire in Brazil"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Brasilien, Feuer im Pflegeheim: mindestens 13 Tote",
+     "url": "https://www.rainews.it/articoli/2026/12/brasile-incendio-in-casa-di-riposo-almeno-13-morti-fe7ca486-efa1-42cc-8728-4c4240b74f50.html",
+     "original": "Brasile, incendio in casa di riposo: almeno 13 morti",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "The Hindu",
+     "land": "Indien",
+     "titel": "Acht Assam-Arbeiter bei Explosion in illegalem Kohlebergwerk Meghalaya getötet",
+     "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+     "original": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine"
+    }
+   ]
+  },
+  {
+   "laender": 11,
+   "sender": 11,
+   "zuletzt": "2026-12-26 18:27 UTC",
+   "meldungen": [
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "Neue Regierung in Nordzypern setzt auf Wiedervereinigung",
+     "url": "https://www.dw.com/de/neue-regierung-in-nordzypern-setzt-auf-wiedervereinigung/a-80297162?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Nach der vorgezogenen Parlamentswahl in Nordzypern koalieren dort bisherige Oppositionskräfte. Dadurch könnte Bewegung in den jahrzehntelangen Konflikt um die geteilte Mittelmeerinsel kommen."
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Hisbollah-Proteste treffen Flughafen erneut nach Weihnachtspause in Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "original": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+     "teaser": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years."
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Hisbollah blockiert Beirut Flughafen nach Weihnachten Waffenstillstand und die Website der Fluggesellschaft erleidet Cyber-Angriff",
+     "url": "https://www.eluniversal.com.mx/mundo/hezbola-bloquea-aeropuerto-de-beirut-tras-tregua-por-navidad-sitio-web-de-la-terminal-aerea-sufre-ciberataque/",
+     "original": "Hezbolá bloquea aeropuerto de Beirut tras tregua por Navidad; sitio web de la terminal aérea sufre ciberataque",
+     "teaser": "Die libanesische pro-iranische Bewegung Hisbollah blockierte die Zufahrtsstraßen zum Flughafen Beirut und nahm nach einer kurzen Weihnachtspause ihre Anti-Regierungs-Mobilisierungen wieder auf."
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Hisbollah-Stufen längste Sit-in noch außerhalb Beirut Flughafen, stören den Zugang der Reisenden",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+     "original": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
+     "teaser": "Hezbollah on ⁠Saturday ⁠staged its longest sit-in ⁠yet outside Lebanon’s main airport, blocking travellers’ access for hours. The Iran-backed group has been protesting for ‌weeks in a bid to reverse government decisions banning its military"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Hisbollah-Unterstützer blockieren Straßen zum Flughafen Beirut",
+     "url": "https://video.corriere.it/esteri/i-sostenitori-di-hezbollah-bloccano-le-strade-per-l-aeroporto-di-beirut/bf48ac5f-f5ef-42ca-a0fd-c8a39da56xlk",
+     "original": "I sostenitori di Hezbollah bloccano le strade per l’aeroporto di Beirut"
+    },
+    {
+     "sender": "IOL",
+     "land": "Südafrika",
+     "titel": "Drei verhaftet in Kapstadt Weihnachtsfeiertag Waffen- und Drogenbüsten",
+     "url": "https://iol.co.za/news/crime-and-courts/2026-12-26-three-arrested-in-cape-town-christmas-day-gun-and-drug-busts/",
+     "original": "Three arrested in Cape Town Christmas Day gun and drug busts"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Hisbollah immer noch im Libanon mobilisiert: Straßen blockiert und Zusammenstöße",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-le-hezbollah-toujours-mobilis%C3%A9-au-liban-axes-routiers-bloqu%C3%A9s-et-affrontements",
+     "original": "Le Hezbollah toujours mobilisé au Liban : axes routiers bloqués et affrontements"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Hisbollah-Unterstützer blockieren Beirut Flughafen als Anti-Regierungsproteste wieder aufnehmen",
+     "url": "https://english.aawsat.com/node/5357086",
+     "original": "Hezbollah Supporters Block Beirut Airport as Anti-Govt Protests Resume"
+    },
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Sie verhafteten einen bonaeranischen Kassierer, der Waffen an Kriminelle verkaufte und Mitglieder ihrer Banden waren.",
+     "url": "https://www.lanacion.com.ar/seguridad/detuvieron-a-un-efectivo-bonaerense-en-disponibilidad-que-vendia-armas-a-delincuentes-e-integraba-nid25122026/",
+     "original": "Detuvieron a un efectivo bonaerense en disponibilidad que vendía armas a delincuentes e integraba una banda de asaltantes"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Illegale Waffeneinheit in Uttarakhand gesprengt, berüchtigter Krimineller verhaftet: Cops",
+     "url": "https://www.ndtv.com/india-news/illegal-arms-unit-busted-in-uttarakhand-notorious-criminal-arrested-cops-12513569#publisher=newsstand",
+     "original": "Illegal Arms Unit Busted In Uttarakhand, Notorious Criminal Arrested: Cops"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Live: Play wird nach Verzögerung wieder aufgenommen, als der Doppelschlag von NZ Aussies unter Druck setzt",
+     "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
+     "original": "Live: Play resumes after delay as NZ's double strike puts Aussies under pressure"
+    }
+   ]
+  },
+  {
+   "laender": 9,
+   "sender": 12,
+   "zuletzt": "2026-12-26 18:52 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Mehr als 7.000 Ebola-Tote in der DR Kongo",
+     "url": "https://www.tagesschau.de/video/video-1707068.html",
+     "teaser": "Mehr als 7.000 Ebola-Tote in der DR Kongo"
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Jeder zweite Infizierte stirbt: Ebola-Epidemie im Kongo tötet 7000 Menschen",
+     "url": "https://www.n-tv.de/panorama/Ebola-Epidemie-im-Kongo-toetet-7000-Menschen-id31679836.html",
+     "teaser": "Die derzeitige Ebola-Epidemie kursiert im Kongo schon seit mehr als einem halben Jahr. Die Zahl der dokumentierten Infektionen erreicht mittlerweile den Wert von rund 14.000. Jeder Zweite davon überlebt dies nicht. Nur ein Ausbruch war bish"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Ebola-Todesopfer in der Demokratischen Republik Kongo übersteigt 7.000",
+     "url": "https://www.aa.com.tr/en/africa/ebola-death-toll-in-dr-congo-exceeds-7-000/4172038",
+     "original": "Ebola death toll in DR Congo exceeds 7,000",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Case fatality rate stands at 50.3% as authorities continue to report transmission, Africa CDC says"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Mehr als 7.000 Tote wegen Ebola-Epidemie in der Demokratischen Republik Kongo",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/oltre-7mila-morti-per-lepidemia-di-ebola-nella-repubblica-democratica-del_9e594cf7-8b62-495e-a491-588a6b0cf0ee.html",
+     "original": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
+     "teaser": "Der Konflikt im Osten des Landes behindert Rettung"
+    },
+    {
+     "sender": "Africanews",
+     "land": "Afrikanische Union",
+     "titel": "Ebola-Todesfälle Top 7.000 in der Demokratischen Republik Kongo, da Gewalt die Reaktion behindert",
+     "url": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/",
+     "original": "Ebola deaths top 7,000 in DR Congo as violence hinders response"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Zahl der Todesopfer im Kongo Ebola-Ausbruch übersteigt 7.000 Menschen",
+     "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
+     "original": "Death toll in Congo's Ebola outbreak surpasses 7,000 people"
+    },
+    {
+     "sender": "IOL",
+     "land": "Südafrika",
+     "titel": "Überschwemmungen in der Demokratischen Republik Kongo fordern 115 Menschenleben, als Ramaphosa um die Opfer der Katastrophe von Kinshasa trauert",
+     "url": "https://iol.co.za/news/africa/2026-12-26-drc-floods-claim-115-lives-as-ramaphosa-mourns-victims-of-kinshasa-disaster/",
+     "original": "DRC floods claim 115 lives as Ramaphosa mourns victims of Kinshasa disaster"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "\"Die Menschen schrien, indem sie ihre Kinder mit Wasser weggenommen riefen\": in der Demokratischen Republik Kongo, Verwüstung in Kinshasa, von tödlichen Regenfällen hinweggefegt",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+     "original": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières"
+    },
+    {
+     "sender": "Sky News",
+     "land": "Großbritannien",
+     "titel": "Mehr als 7.000 Tote in der DR Kongo Ebola-Ausbruch, Regierung Daten zeigt",
+     "url": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
+     "original": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows"
+    },
+    {
+     "sender": "The Citizen",
+     "land": "Südafrika",
+     "titel": "Ramaphosa trauert um 115 Tote, als verheerende Überschwemmungen in der Demokratischen Republik Kongo Verwüstungen anrichten",
+     "url": "https://www.citizen.co.za/news/south-africa/ramaphosa-mourns-killed-devastating-floods-wreak-havoc-drc/",
+     "original": "Ramaphosa mourns 115 killed as devastating floods wreak havoc in DRC"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Kongo sagt Ebola Ausbruch Todesopfer Tops 7.000",
+     "url": "https://english.aawsat.com/node/5357050",
+     "original": "Congo Says Ebola Outbreak Death Toll Tops 7,000"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Türkiye spricht DR Kongo nach tödlichen Überschwemmungen in Kinshasa sein Beileid aus",
+     "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-offers-condolences-to-dr-congo-after-deadly-kinshasa-floods",
+     "original": "Türkiye offers condolences to DR Congo after deadly Kinshasa floods",
+     "hinweis": "regierungsnah"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 12,
+   "zuletzt": "2026-12-26 17:26 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Erneute Luftraumverletzung: Finnland: Abgeschossene Rakete steuerte auf Munitionsdepot zu",
+     "url": "https://www.n-tv.de/politik/Finnland-Abgeschossene-Rakete-steuerte-auf-Munitionsdepot-zu-id31680383.html",
+     "teaser": "Vor wenigen Tagen schießt Finnland einen russischen Marschflugkörper ab. Helsinki zufolge war der Flugkörper in Richtung eines Munitionslagers unterwegs. Nun melden die Behörden einen weiteren Luftraumverstoß durch Russland."
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Finnland meldet Luftraumverletzung durch Russland",
+     "url": "https://www.tagesschau.de/video/video-1706962.html",
+     "teaser": "Finnland meldet Luftraumverletzung durch Russland"
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Finnland: Weitere Luftraumverletzung nach Raketenabschuss",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html",
+     "teaser": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers meldet Finnland einen weiteren Zwischenfall: Ein russisches Militärflugzeug soll in den Luftraum eingedrungen sein."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
+     "url": "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss",
+     "teaser": "Erneut sorgt ein russisches Flugobjekt für Unruhe in Finnland: Nach dem Abschuss eines mutmaßlichen Marschflugkörpers hat Helsinki nun eine mögliche Luftraumverletzung durch ein russisches Militärflugzeug bekannt gegeben."
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Finnland wirft Russland neue Verletzung des Luftraums vor, wenige Tage nach dem Abschuss einer mutmaßlichen Rakete",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "original": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Raketengefahr in Jamal abgeschafft",
+     "url": "https://www.interfax.ru/russia/1139060",
+     "original": "Ракетная опасность отменена на Ямале",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "Finnland meldet neue mutmaßliche russische Flugzeugverletzung nach Protest gegen abgeschossene Rakete",
+     "url": "https://www.enca.com/opinion/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+     "original": "Finland reports new suspected Russian plane violation after protest over downed missile"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Finnland meldet neue mutmaßliche russische Flugzeugverletzung nach Protest gegen abgeschossene Rakete",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
+     "original": "Finland reports new suspected Russian plane violation after protest over downed missile"
+    },
+    {
+     "sender": "Asahi Shimbun",
+     "land": "Japan",
+     "titel": "Finnland撃s Flugobjekte, \"Potenzial der russischen Flüchtlinge\"",
+     "url": "http://www.asahi.com/articles/ASVDT7GRSVDTUHBI001M.html?ref=rss",
+     "original": "フィンランドが飛行物体を迎撃、「ロシアのミサイルの可能性高い」"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Finnland meldet neue mutmaßliche russische Flugzeugverletzung nach Protest gegen abgeschossene Rakete",
+     "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/",
+     "original": "Finland reports new suspected Russian plane violation after protest over downed missile"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Finnland meldet Verdacht auf Verletzung des Luftraums durch russische Militärflugzeuge",
+     "url": "https://www.dailysabah.com/world/europe/finland-reports-suspected-airspace-breach-by-russian-military-plane",
+     "original": "Finland reports suspected airspace breach by Russian military plane",
+     "hinweis": "regierungsnah"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Finnland: Eine russische Rakete wurde abgeschossen, man dachte es wäre eine Drohne",
+     "url": "https://www.rainews.it/video/2026/12/finlandia-abbattuto-un-missile-russo-si-pensava-fosse-un-drone-6d708ad2-f482-4432-bb59-dde83db1a438.html",
+     "original": "Finlandia: abbattuto un missile russo, si pensava fosse un drone",
+     "hinweis": "öffentlich-rechtlich"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 10,
+   "zuletzt": "2026-12-26 17:50 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Starke Schneefälle in den Alpen: Straßensperrungen und Lawinengefahr",
+     "url": "https://www.tagesschau.de/video/video-1707012.html",
+     "teaser": "Starke Schneefälle in den Alpen: Straßensperrungen und Lawinengefahr"
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Lawinengefahr: Mehrere Straßen in Tirol gesperrt",
+     "url": "https://www.zdfheute.de/panorama/lawinengefahr-oesterreich-tirol-strassen-gesperrt-100.html",
+     "teaser": "In Österreich haben extreme Schneefälle die Gemeinde Prägraten in Tirol von der Außenwelt abgeschnitten. Vielerorts gelten Warnstufen wegen Lawinengefahr."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Österreich: Starker Schneefall und Lawinengefahr – mehrere Regionen sperren Straßen",
+     "url": "https://www.spiegel.de/ausland/oesterreich-starker-schneefall-und-lawinengefahr-mehrere-regionen-sperren-strassen-a-97574f26-3281-425c-bc50-0e406558a0f6#ref=rss",
+     "teaser": "Große Mengen Neuschnee erhöhen in Teilen Österreichs die Lawinengefahr. Mehrere Straßen wurden gesperrt. Betroffen sind unter anderem Strecken im Zillertal."
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Schnee, starker Regen stören Reise in Srinagar. 40 Flüge, 16 Züge abgesagt",
+     "url": "https://www.ndtv.com/india-news/snow-heavy-rain-disrupt-travel-in-srinagar-cancel-40-flights-and-16-trains-12516228#publisher=newsstand",
+     "original": "Snow, Heavy Rain Disrupt Travel in Srinagar. 40 Flights, 16 Trains Cancelled",
+     "teaser": "The flight cancellations, due to prevailing adverse weather conditions, included those operated by Air India, IndiGo, Air India and Akasa Air."
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Starker Regen und starke Winde fegen am Boxing Day ein",
+     "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+     "original": "Heavy rain and strong winds sweep in on Boxing Day"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Starker Schneefall, Lawine tötet Sieben im indischen Kaschmir",
+     "url": "https://english.aawsat.com/node/5357043",
+     "original": "Heavy Snowfall, Avalanche Kill Seven in Indian Kashmir"
+    },
+    {
+     "sender": "Asahi Shimbun",
+     "land": "Japan",
+     "titel": "Der Schatz der Welt, die Krise der einheimischen Arten und die Zukunft von Echizen Soba tranken in starkem Regen",
+     "url": "http://www.asahi.com/articles/ASVDN1HMCVDNPTIL005M.html?ref=rss",
+     "original": "「世界の宝物」在来種の危機 大雨に飲まれた畑、越前そばの未来は"
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "Der Fall von Bäumen und Kanälen verbietet Alleen in Ribeirão Preto, SP, nach starkem Regen",
+     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/25/queda-de-arvores-e-vias-interdita-avenidas-em-ribeirao-preto-sp-apos-chuva-forte.ghtml",
+     "original": "Queda de árvores e vias interdita avenidas em Ribeirão Preto, SP, após chuva forte"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Mehr schädliche Winde, starke Regenprognose für Boxing Day in Teilen von NSW",
+     "url": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548",
+     "original": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW"
+    },
+    {
+     "sender": "The Citizen",
+     "land": "Südafrika",
+     "titel": "Vermisster Dreijähriger lebt nach zwei Nächten bei starkem Regen",
+     "url": "https://www.citizen.co.za/news/missing-three-year-old-found-alive-after-two-nights-in-heavy-rain/",
+     "original": "Missing three-year-old found alive after two nights in heavy rain"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 9,
+   "zuletzt": "2026-12-26 16:14 UTC",
+   "meldungen": [
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "Proteste vor Rückkehr von Ex-Regierungschefin Hasina nach Bangladesch",
+     "url": "https://www.dw.com/de/proteste-vor-rückkehr-von-ex-regierungschefin-hasina-nach-bangladesch/a-80298168?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Trotz eines Todesurteils will Bangladeschs gestürzte Regierungschefin Sheikh Hasina aus dem indischen Exil zurückkehren. Tausende ihrer Anhänger demonstrieren. Die Behörden verstärken die Sicherheitsvorkehrungen."
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Die Unruhen in der Grenzstadt Bangladeschs wachsen vor der geplanten Rückkehr von Sheikh Hasina",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "original": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "teaser": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Meinung: Sheikh Hasinas Rückkehr bringt Bangladeschs politische Zukunft auf Messerrand",
+     "url": "https://www.ndtv.com/opinion/sheikh-hasinas-return-puts-bangladeshs-political-future-on-a-knife-edge-12514810#publisher=newsstand",
+     "original": "Opinion: Sheikh Hasina's Return Puts Bangladesh's Political Future On Knife's Edge",
+     "teaser": "Sheikh Hasina resurrected her political relevance through extensive, untiring and hugely successful efforts to remain in direct (virtual) contact with Awami League workers at the district and grassroots levels across Bangladesh."
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Gewalt in Bangladesch vor der hypothetischen Rückkehr von Hasina",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+     "original": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+     "teaser": "Tausende Unterstützer von Sheikh Hasina, teilweise mit Macheten bewaffnet, demonstrierten am Samstag in Bangladesch zwei Tage nach der hypothetischen Rückkehr in das Land nach zwei Jahren Exil in Indien vom stürzenden ehemaligen Premiermini"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Bangladesch bereitet sich auf Hasinas Rückkehr vor, als Unterstützer auf die Straße gehen",
+     "url": "https://www.dailysabah.com/world/asia-pacific/bangladesh-braces-for-hasinas-return-as-supporters-take-to-streets",
+     "original": "Bangladesh braces for Hasina's return as supporters take to streets",
+     "hinweis": "regierungsnah"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Bangladesch, Alarm an der Grenze zu Indien für die angekündigte Rückkehr des ehemaligen Premierministers Hasina",
+     "url": "https://www.rainews.it/articoli/2026/12/bangladesh-allerta-al-confine-con-lindia-per-il-ritorno-dellex-premier-sheikh-hasina-40b98c02-fe38-4d9a-9a48-3fa2da7cb6c3.html",
+     "original": "Bangladesh, allerta al confine con l'India per l'annunciato ritorno dell'ex premier Hasina",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Bangladeschs verstümmelter Führer Hasina kehrt am Montag nach Hause zurück, als die Spannungen im Land zunehmen",
+     "url": "https://english.aawsat.com/node/5357002",
+     "original": "Bangladesh's Ousted Leader Hasina to Return Home Monday as Tensions Rise in the Country"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Bangladesch verfolgt vor der geplanten Rückkehr von Hasina einen dreigleisigen Sicherheitsansatz: Bericht",
+     "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-adopts-three-pronged-security-approach-ahead-of-sheikh-hasinas-planned-return-report/articleshow/137053223.cms",
+     "original": "Bangladesh adopts three-pronged security approach ahead of Hasina’s planned return: Report"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Bangladesch spannt sich für eine mögliche Rückkehr von Ex-PM Sheikh Hasina",
+     "url": "https://en.tempo.co/read/2126347/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina",
+     "original": "Bangladesh Braces for Possible Return of Ex-PM Sheikh Hasina"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 8,
+   "zuletzt": "2026-12-26 09:51 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Papst Leo XIV. hält seine Weihnachtsbotschaft und spendet den Segen \"Urbi et Orbi\"",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706880.html",
+     "teaser": "Papst Leo XIV. hält seine Weihnachtsbotschaft und spendet den Segen \"Urbi et Orbi\""
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Papst Leo beklagt globales Leid, fordert moralisches Erwachen zu Weihnachten",
+     "url": "https://www.dailysabah.com/world/europe/pope-leo-decries-global-suffering-calls-for-moral-awakening-at-christmas",
+     "original": "Pope Leo decries global suffering, calls for moral awakening at Christmas",
+     "hinweis": "regierungsnah",
+     "teaser": "Pope Leo XIV urged the world to awaken its conscience in his traditional Christmas Day address, drawing attention to the suffering of children in Ukraine, Gaza and Sudan and lament..."
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Papst Leo fordert die Welt auf, in der Weihnachtsbotschaft \"aufzuwachen\"",
+     "url": "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106",
+     "original": "Pope Leo urges world to 'wake up' in Christmas message",
+     "teaser": "Pope Leo laments the \"darkness\" of the world's wars, urges people to \"wake up\" to human suffering and sounds the alarm about AI in his Christmas Day addresses."
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Papst Leo drängt in Weihnachtsbotschaft auf das Bewusstsein der Welt",
+     "url": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
+     "original": "Pope Leo urges awakening of the world’s conscience in Christmas message",
+     "teaser": "Pope Leo called for an awakening of the world’s conscience in his traditional Christmas Day message, lamenting “the darkness and cold” suffered by children in Ukraine, Gaza and Sudan. “Let us wake up, let us rise and let us recover our awar"
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "In der Weihnachtsbotschaft spricht Papst Leo XIV. Von den Herausforderungen der KI und der Bedeutung der menschlichen Aufwertung",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/na-mensagem-de-natal-papa-leao-xiv-fala-dos-desafios-da-ia-e-da-importancia-da-valorizacao-do-ser-humano.ghtml",
+     "original": "Na mensagem de Natal, Papa Leão XIV fala dos desafios da IA e da importância da valorização do ser humano"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Schlittschuhe, Schwimmen und Gebete: Weihnachten auf der ganzen Welt",
+     "url": "https://www.ctvnews.ca/canada/article/bringing-people-together-how-christmas-was-celebrated-around-the-world/",
+     "original": "Skates, swims and prayers: Christmas around the world"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "König Karl III. Drängt auf \"Vergebung\" in der Weihnachtsrede, während die geteilte königliche Familie ihre Ferien auseinander verbringt",
+     "url": "https://www.foxnews.com/entertainment/king-charles-iii-urges-forgiveness-christmas-speech-divided-royal-family-spends-holidays",
+     "original": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "König Karl III. bei der Weihnachtsmesse mit der Familie: Die königliche Familie feiert in Sandringham",
+     "url": "https://video.corriere.it/esteri/video-verticali/re-carlo-iii-alla-messa-di-natale-con-la-famiglia-la-royal-family-festeggia-a-sandringham/87e4b478-a477-4c3b-a958-33aeba13exlk",
+     "original": "Re Carlo III alla messa di Natale con la famiglia: la Royal Family festeggia a Sandringham"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 11,
+   "zuletzt": "2026-12-26 18:39 UTC",
+   "meldungen": [
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "Islamisten-Miliz Boko Haram tötet viele Soldaten im Tschad",
+     "url": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Bei einem Angriff der Terrorgruppe Boko Haram im Tschad sind zahlreiche Soldaten getötet worden. Auch auf Seiten der Dschihadisten kamen viele Kämpfer ums Leben."
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+     "url": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
+     "teaser": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Boko Haram: Terrormiliz tötet im Tschad Dutzende Soldaten",
+     "url": "https://www.spiegel.de/ausland/boko-haram-terrormiliz-toetet-im-tschad-dutzende-soldaten-a-72c45050-d9e4-4373-b83e-1bae15e69360#ref=rss",
+     "teaser": "Die Terrormiliz Boko Haram hat im Tschad eine Militärpatrouille angegriffen, ersten Berichten zufolge wurden mindestens 56 Soldaten getötet. Nach Angaben der Armee dauerten die Gefechte mehrere Stunden."
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "56 tschadische Soldaten getötet, 145 verwundet bei Boko Haram-Angriff nahe der Grenze zu Niger",
+     "url": "https://www.aa.com.tr/en/africa/56-chadian-soldiers-killed-145-wounded-in-boko-haram-attack-near-niger-border/4172027",
+     "original": "56 Chadian soldiers killed, 145 wounded in Boko Haram attack near Niger border",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Chad's army says more than 200 terrorists were killed as security forces pursued group beyond country's borders with support from airstrikes"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Tschad: 56 Soldaten getötet und 145 verletzt im Kampf mit Boko Haram",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
+     "original": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Boko Haram tötet 56 Tschad-Soldaten in der Nähe von Niger Grenze, sagt Armee",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "original": "Boko Haram kills 56 Chad soldiers near Niger border, army says"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Angriff von Boko Haram tötete 56 tschadische Soldaten, verletzt 145",
+     "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "original": "Boko Haram attack killed 56 Chadian soldiers, wounded 145"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "Boko Haram Militante flohen nach Niger, nachdem sie 56 Soldaten getötet hatten, sagt der tschadische Präsident",
+     "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969?cmp=rss",
+     "original": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Boko Haram tötet 56 tschadische Soldaten inmitten der Zunahme dschihadistischer Gewalt",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "original": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence"
+    },
+    {
+     "sender": "IOL",
+     "land": "Südafrika",
+     "titel": "Boko Haram Angriff auf Tschad Militärpatrouillen lässt 56 Soldaten tot, 145 verwundet",
+     "url": "https://iol.co.za/news/africa/2026-12-26-boko-haram-attack-on-chad-military-patrol-leaves-56-soldiers-dead-145-wounded/",
+     "original": "Boko Haram attack on Chad military patrol leaves 56 soldiers dead, 145 wounded"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Tschad: 56 Soldaten bei einem Angriff auf Boko Haram getötet, Emmanuel Macron verurteilt einen neuen Akt des \"Terrorismus\"",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+     "original": "Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 9,
+   "zuletzt": "2026-12-26 16:38 UTC",
+   "meldungen": [
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "JK Rowling lobt die Serie von \"Harry Potter\" und Paapa Essiedu als Snape: ♪ Wir haben dieses Mal gut abgeschnitten",
+     "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/26/j-k-rowling-elogia-la-serie-de-harry-potter-y-a-paapa-essiedu-como-snape/",
+     "original": "J.K. Rowling elogia la serie de ‘Harry Potter’ y a Paapa Essiedu como Snape: ‘Esta vez lo hicimos bien’",
+     "teaser": "JK Rowling reagierte auf seine Social-Media-Herausforderungen über Paapa Essiedu, wo er erklärte, dass es dem Schauspieler gelungen sei, mit Severus Snape neue Nuancen zu geben."
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "J.K. Rowling kritisiert Harry-Potter-Filme und lobt neue HBO Max Adaption",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/jk-rowling-critica-filmes-de-harry-potter-e-elogia-nova-adaptacao-pela-hbo-max.shtml",
+     "original": "J.K. Rowling critica filmes de 'Harry Potter' e elogia nova adaptação pela HBO Max",
+     "teaser": "Die Autorin J.K. Rowling, Schöpferin der Saga \"Harry Potter\", kritisierte indirekt Filme aufgrund ihrer Bücher, indem sie auf einen Zuschauer reagierte, der die neue Adaption von HBO Max als \"Meisterwerk\" klassifizierte."
+    },
+    {
+     "sender": "Clarín",
+     "land": "Argentinien",
+     "titel": "JK Rowling verteidigte Harry Potters neue Serie nach seinen ersten Herausforderungen:",
+     "url": "https://www.clarin.com/espectaculos/jk-rowling-defendio-nueva-serie-harry-potter-primeras-criticas-vez-hicimos-bien_0_zsSvST2RF0.html",
+     "original": "J.K. Rowling defendió la nueva serie de Harry Potter tras las primeras críticas: \"Esta vez lo hicimos bien\"",
+     "teaser": "Der Autor begrüßte die Einführung einer neuen Adaption bei HBO und lobte begeistert seine führenden Kinderdarsteller. Ihre Unterstützung für die Produktion kommt inmitten geteilter Kritiken aus der britischen Presse mit historischen Spannun"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Was JK Rowling und Kritiker über HBOs \"Harry Potter\" sagen",
+     "url": "https://en.tempo.co/read/2126374/what-j-k-rowling-and-critics-say-about-hbos-harry-potter",
+     "original": "What J.K. Rowling and Critics Say About HBO's 'Harry Potter'",
+     "teaser": "HBO's new \"Harry Potter\" series drew mixed reviews after its Christmas Day debut. What did J.K. Rowling say about it?"
+    },
+    {
+     "sender": "La Jornada",
+     "land": "Mexiko",
+     "titel": "Die ersten beiden Episoden von Harry Potters Premiere provozieren geteilte Kritiken",
+     "url": "https://www.jornada.com.mx/2026/12/26/espectaculos/a06n1esp?partner=rss",
+     "original": "Estreno de los primeros dos episodios de Harry Potter provoca críticas divididas"
+    },
+    {
+     "sender": "Chosun Ilbo",
+     "land": "Südkorea",
+     "titel": "JK Rolling, \"Harry Potter\" Drama Edition ..\"Sneif Failure to smoke\" [Oh!llywood]",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/26/HFSDCZDGGIZTGMRQHEYDMNZXME/",
+     "original": "JK 롤링, '해리포터' 드라마판 극찬..\"스네이프 연기 경이롭다\" [Oh!llywood]"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Harry Potter: Die Tracks aus den ersten Episoden versteckt und wer spielt Voldemort",
+     "url": "https://www.eluniversal.com.mx/espectaculos/harry-potter-las-pistas-ocultas-en-los-primeros-episodios-y-quien-interpreta-a-voldemort/",
+     "original": "Harry Potter: las pistas ocultas en los primeros episodios y quién interpreta a Voldemort"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Harry Potter kehrt nach Hogwarts zurück: Hier ist, was Fans über die HBO-Show sagen",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
+     "original": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Harry Potter Fans und Kritiker geben ihre Urteile in der neuen TV-Show",
+     "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+     "original": "Harry Potter fans and critics give their verdicts on new TV show"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 8,
+   "zuletzt": "2026-12-26 18:19 UTC",
+   "meldungen": [
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "Saudi-Arabiens Musikszene boomt: Wer profitiert wirklich?",
+     "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Saudi-Arabien fördert im Rahmen seiner Vision 2030 Indie, Pop und Hip-Hop mit Milliarden. Für viele Musiker eröffnen sich neue Möglichkeiten. Doch wie sehr stützt ihr Erfolg die autoritäre Herrschaft im Königreich?"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "2 Frauen, die in Saudi-Arabien bei Huthi-Angriffen durch Raketenablagerungen getötet wurden",
+     "url": "https://www.ndtv.com/world-news/2-women-killed-by-missile-debris-in-saudi-arabia-amid-houthi-attacks-12516279#publisher=newsstand",
+     "original": "2 Women Killed By Missile Debris In Saudi Arabia Amid Houthi Attacks",
+     "teaser": "The Saudi Civil Defense said the dead were an Egyptian and a Syrian national. It said civilian facilities in Riyadh were damaged and 24 other people were hurt, including eight Saudis and the rest from Yemen, Syria, Egypt, Bangladesh, the Ph"
+    },
+    {
+     "sender": "Saudi Gazette",
+     "land": "Saudi-Arabien",
+     "titel": "Saudi-Arabien deportiert 9.085 illegale Einwohner in einer Woche",
+     "url": "https://saudigazette.com.sa/article/667240/saudi-arabia/saudi-arabia-deports-9085-illegal-residents-in-a-week",
+     "original": "Saudi Arabia deports 9,085 illegal residents in a week",
+     "teaser": "RIYADH — Saudi security authorities arrested a total of 9,085 illegal residents in a week. The arrests were made in the joint inspections, carried out by the security forces in collaboration with the relevant government agencies, during the"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Zuvor deportierter illegaler Migrant gesucht in tödlichem Hit-and-Run, der Vater von vier Kindern in Texas getötet hat",
+     "url": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas",
+     "original": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+     "teaser": "A deported migrant faces a warrant in the fatal Spring, Texas hit-and-run that killed a father of four, and his wife and daughter face charges."
+    },
+    {
+     "sender": "ANTARA",
+     "land": "Indonesien",
+     "titel": "Bali verteilt 2,3 Mrd. Rp Hilfe für die Katastrophenhilfe von Tabanan",
+     "url": "https://en.antaranews.com/news/451493/bali-distributes-rp23-billion-in-aid-for-tabanan-disaster-response",
+     "original": "Bali distributes Rp2.3 billion in aid for Tabanan disaster response",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Ein starkes Erdbeben ereignete sich in Indonesien",
+     "url": "https://www.interfax.ru/world/1139019",
+     "original": "Сильное землетрясение произошло в Индонезии",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "5,5 Magnitude Erdbeben trifft Indonesien",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/5-5-magnitude-earthquake-strikes-indonesias-sulawesi-island/articleshow/137050863.cms",
+     "original": "5.5-magnitude earthquake strikes Indonesia"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Erdbeben der Stärke 5,5 trifft Indonesiens Insel Sulawesi",
+     "url": "https://www.aa.com.tr/en/asia-pacific/55-magnitude-earthquake-strikes-indonesias-sulawesi-island/4171453",
+     "original": "5.5 magnitude earthquake strikes Indonesia's Sulawesi island",
+     "hinweis": "staatliche Nachrichtenagentur"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 8,
+   "zuletzt": "2026-12-26 14:46 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "NBA-Historie im Duell: LeBron James wird an Weihnachten vom Sohn gestoppt",
+     "url": "https://www.n-tv.de/sport/LeBron-James-wird-an-Weihnachten-vom-Sohn-gestoppt-id31679642.html",
+     "teaser": "Der nächste Rekord für LeBron James: Der NBA-Superstar und sein Sohn Bronny sind das erste Vater-Sohn-Duo, das gegeneinander spielt. Ausgerechnet an Weihnachten ist es so weit. Aus dem historischen Duell gehen beide als Sieger hervor."
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "LeBron, Bronny James werden erstes Vater-Sohn-Duo in der NBA-Geschichte",
+     "url": "https://www.aa.com.tr/en/sports/lebron-bronny-james-become-first-father-son-duo-to-face-off-in-nba-history/4171902",
+     "original": "LeBron, Bronny James become first father-son duo to face off in NBA history",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Father, son guard each other in final minutes of Philadelphia 76ers' 126-104 Christmas Day victory over Los Angeles Lakers"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "LeBron, Bronny Machen NBA Vater-Sohn Geschichte auf Weihnachten",
+     "url": "https://en.tempo.co/read/2126370/lebron-bronny-make-nba-father-son-history-on-christmas",
+     "original": "LeBron, Bronny Make NBA Father-Son History on Christmas",
+     "teaser": "LeBron and Bronny James became the first father and son to play against each other in an NBA game during the 76ers' 126-104 win over the Lakers."
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Vater und Sohn am Weihnachtstag aus Strandschlamm gerettet",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss",
+     "original": "Dad and son rescued from beach mud on Christmas Day",
+     "teaser": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset."
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Weihnachtsfamilienzeit: LeBron und Bronny James bewachen sich zuerst in einer anderen NBA",
+     "url": "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173",
+     "original": "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Julio César Chavez setzt Weihnachten mit seiner Familie voraus, aber ohne Omar, Sohn, der darum gebeten hat, ihren Namen zu löschen",
+     "url": "https://www.infobae.com/mexico/deportes/2026/12/26/julio-cesar-chavez-presume-navidad-con-su-familia-pero-sin-omar-hijo-que-pidio-quitarse-el-apellido/",
+     "original": "Julio César Chávez presume Navidad con su familia pero sin Omar, hijo que pidió quitarse el apellido"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "LeBron James Gesichter Sohn am Weihnachtstag in der NBA zuerst",
+     "url": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
+     "original": "LeBron James faces son on Christmas Day in NBA first"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "LeBron und Bronny James schreiben Geschichte als erstes Vater-Sohn-Duo am Weihnachtstag",
+     "url": "https://www.foxnews.com/outkick-sports/lebron-bronny-james-make-history-first-father-son-duo-face-each-other-christmas-day",
+     "original": "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 7,
+   "zuletzt": "2026-12-26 11:30 UTC",
+   "meldungen": [
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Vier Tanker schlagen Minen in der Nähe von Hormuz",
+     "url": "https://english.aawsat.com/node/5357073",
+     "original": "Four Tankers Hit Mines near Strait of Hormuz"
+    },
+    {
+     "sender": "Africanews",
+     "land": "Afrikanische Union",
+     "titel": "Iran sagt, dass mehr Tanker Feuer fingen, nachdem sie Minen in der Straße von Hormuz getroffen hatten",
+     "url": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
+     "original": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
+     "teaser": "Two more oil tankers caught fire on Friday night after hitting mines in the waters west of the Strait of Hormuz, according to the navy of Iran's revolutionary guards."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Pasdaran: \"Still noch Feuertanker in der Straße von Hormuz\"",
+     "url": "https://www.rainews.it/video/2026/12/iran-petroliere-in-fiamme-stretto-hormuz-mine-video-4a4afb92-33e8-4f0a-a8cd-858e8543e839.html",
+     "original": "Pasdaran: \"Ancora petroliere in fiamme nello Stretto di Hormuz\"",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Iran behauptet, zwei weitere Öltanker explodierten in der Straße von Hormuz",
+     "url": "https://www.ndtv.com/world-news/iran-claims-2-more-oil-tankers-explode-in-strait-of-hormuz-12513534#publisher=newsstand",
+     "original": "Iran Claims 2 More Oil Tankers Explode In Strait Of Hormuz",
+     "teaser": "In a statement cited by Iran's official news agency IRNA, the IRGC Navy said both tankers had been involved in smuggling oil through Ship-to-Ship (STS) transfers."
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Die iranische Marine sagte über die Explosion von zwei weiteren Tankern in der Straße von Hormuz",
+     "url": "https://www.interfax.ru/world/1139010",
+     "original": "ВМС Ирана заявили о подрыве еще двух танкеров в Ормузском проливе",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Iran sagt, dass zwei Tanker Minen getroffen haben und westlich der Straße von Hormuz Feuer fangen",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-tankers-hit-mines-catch-fire-west-of-strait-of-hormuz/4171412",
+     "original": "Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Iran Live-Updates: Tanker vor der saudischen Küste getroffen, UKMTO sagt",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "original": "Iran live updates: Tanker hit off Saudi coast, UKMTO says"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 9,
+   "zuletzt": "2026-12-26 15:41 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Über Harry sagt er nichts: König Charles warnt in Weihnachtsansprache vor Risiken neuer Technik",
+     "url": "https://www.n-tv.de/leute/Koenig-Charles-warnt-in-Weihnachtsansprache-vor-Risiken-neuer-Technik-id31679429.html",
+     "teaser": "Zum fünften Mal hat sich König Charles als Monarch an Weihnachten an die Öffentlichkeit gewandt. Es ging um eine Entwicklung, die viele Menschen verunsichert, und um einen Satz aus dem Jahr 1932. Die Spannungen in seiner Familie spricht er "
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
+     "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
+     "teaser": "Bei seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit - und über Entfremdung. Auffallend: In den begleitenden Videoschnipseln von Familienmitgliedern kam Prinz Harry nicht vor. Von F. Hoppen."
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "König Charles gewinnt Weihnachtstag TV Ratings Schlacht",
+     "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
+     "original": "King Charles wins Christmas Day TV ratings battle",
+     "teaser": "Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot King Charles has narrowly won the Christmas Day TV ratings battle, though Michael McIntyre and Emma Willis came close to taking the festi"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "König Charles warnt vor dem \"großen Schaden\" der KI in der Weihnachtsrede",
+     "url": "https://en.tempo.co/read/2126371/king-charles-warns-of-ais-great-harm-in-christmas-speech",
+     "original": "King Charles Warns of AI's 'Great Harm' in Christmas Speech",
+     "teaser": "In his annual Christmas broadcast from Highgrove, King Charles III warned that AI holds the power for both \"tremendous good\" and \"great harm.\""
+    },
+    {
+     "sender": "IOL",
+     "land": "Südafrika",
+     "titel": "König Charles warnt davor, die Menschheit in der Weihnachtsbotschaft \"in den Schatten stellen\" zu lassen",
+     "url": "https://iol.co.za/news/world/2026-12-26-king-charles-warns-against-letting-technology-eclipse-humanity-in-christmas-message/",
+     "original": "King Charles warns against letting technology ‘eclipse’ humanity in Christmas message"
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "King Charles warnt vor KI-Aufstieg in Weihnachtsbotschaft",
+     "url": "https://www.smh.com.au/national/king-charles-warns-of-ai-rise-in-christmas-message-20261226-p61osy.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "King Charles warns of AI rise in Christmas message"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "König Charles fordert die Menschheit inmitten des Wachstums der KI in der Weihnachtsbotschaft",
+     "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
+     "original": "King Charles calls for humanity amid the growth of AI in Christmas message"
+    },
+    {
+     "sender": "SBS News",
+     "land": "Australien",
+     "titel": "King Charles über AI-Ängste in der jährlichen Weihnachtsrede",
+     "url": "https://www.sbs.com.au/news/article/king-charles-kings-speech-christmas-message-2026/49ecn0eqd",
+     "original": "King Charles homes in on AI anxieties in annual Christmas speech"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "King Charles, William, Kate und Kinder treten zum Weihnachtsgottesdienst aus",
+     "url": "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490",
+     "original": "King Charles, William, Kate and kids step out for Christmas service"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 8,
+   "zuletzt": "2026-12-26 17:22 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "\"Wärmster Tag jemals\": Tel Aviv erlebt Hitzerekord an Weihnachten",
+     "url": "https://www.n-tv.de/panorama/Tel-Aviv-erlebt-Hitzerekord-an-Weihnachten-id31679617.html",
+     "teaser": "Der Dezember lässt Israel schwitzen: In den Metropolen Tel Aviv und Jerusalem ist es so warm wie seit 20 Jahren nicht mehr. Die ungewöhnliche Hitze hat einen Grund."
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Fox Hunts sind eine umstrittene post-Weihnachtliche Tradition in Großbritannien",
+     "url": "https://english.aawsat.com/node/5357169",
+     "original": "Fox Hunts Are a Contentious Post-Christmas Tradition in Britain"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Hochwasserwarnungen nach einem der wärmsten Weihnachtstage in Großbritannien angekündigt",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+     "original": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+     "teaser": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditi"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Harry Potter streamte am ersten Tag um 2,7 Millionen, als die Weihnachtsbeobachtung in Großbritannien auf TV-Sender fiel",
+     "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+     "original": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
+     "teaser": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels."
+    },
+    {
+     "sender": "Sky News",
+     "land": "Großbritannien",
+     "titel": "Hochwasserwarnungen und starker Regen folgen milden Weihnachtstag Temperaturen",
+     "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539",
+     "original": "Flood warnings and heavy rain follow mild Christmas Day temperatures"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "20 Millionen Euro für den Hauptgewinner des Weihnachtslottos",
+     "url": "https://www.lefigaro.fr/flash-actu/20-millions-d-euros-pour-le-principal-gagnant-du-loto-de-noel-20261226",
+     "original": "20 millions d’euros pour le principal gagnant du loto de Noël"
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "BH hat das heißeste Weihnachten der letzten 11 Jahre im Jahr 2026 mit einer Temperatur von 34,9 ° C",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/bh-tem-natal-mais-quente-dos-ultimos-11-anos-em-2026-com-temperatura-de-349c.ghtml",
+     "original": "BH tem Natal mais quente dos últimos 11 anos em 2026, com temperatura de 34,9 °C"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Berlin Eisschwimmer nehmen traditionellen Weihnachtstag Bad in 3,5°C See",
+     "url": "https://www.euronews.com/video/2026/12/25/berlin-ice-swimmers-take-traditional-christmas-day-dip-in-35c-lake",
+     "original": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 7,
+   "zuletzt": "2026-12-26 19:15 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "teaser": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an."
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Selenskyj hält Großangriff Russlands vor Neujahr für möglich",
+     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+     "teaser": "Russland hat die Ukraine unmittelbar nach Ablauf der Weihnachtsfeuerpause wieder angegriffen. Präsident Selenskyj warnt vor einem Angriff in den letzten Tagen des Jahres."
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Selenskyj warnt Russland könnte \"massiven Angriff ein paar Tage vor Neujahr\" starten",
+     "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+     "original": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+     "teaser": "Volodymyr Zelenskyy warns Russia could launch a massive attack days before New Year's, as strikes on Kyiv leave 3,000 apartment buildings without heating."
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Zelensky warnt vor möglichen \"massiven\" russischen Streiks vor Neujahr",
+     "url": "https://www.ndtv.com/world-news/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-12516314#publisher=newsstand",
+     "original": "Zelensky Warns Of Possible \"Massive\" Russian Strikes Before New Year",
+     "teaser": "Kyiv's intelligence \"have have obtained clear information about Russia's preparations for new strikes\"."
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Selenskyj warnt Russland, bis Ende dieses Jahres einen massiven Angriff vorzubereiten",
+     "url": "https://www.infobae.com/america/agencias/2026/12/26/zelenski-advierte-de-que-rusia-prepara-un-ataque-masivo-para-finales-de-este-ano/",
+     "original": "Zelenski advierte de que Rusia prepara un ataque masivo para finales de este año"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "6 Haarschnitte Bob, um dieses Ende des Jahres 2026 zu tragen, von klassisch und asymmetrisch",
+     "url": "https://www.eluniversal.com.mx/de-ultima/6-cortes-de-cabello-bob-para-lucir-este-fin-de-ano-2026/",
+     "original": "6 cortes de cabello bob para lucir este fin de año 2026; del clásico al asimétrico"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Selenskyj warnt vor möglichen \"massiven\" russischen Streiks vor dem nächsten Waffenstillstand",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "original": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 7,
+   "zuletzt": "2026-12-26 18:40 UTC",
+   "meldungen": [
+    {
+     "sender": "The Citizen",
+     "land": "Südafrika",
+     "titel": "Tägliche Lottoergebnisse: Samstag, 26. Dezember 2026",
+     "url": "https://www.citizen.co.za/lotto/daily-lotto-results-saturday-26-december-2026/",
+     "original": "Daily Lotto results: Saturday, 26 December 2026",
+     "teaser": "A R500 000 jackpot is up for grabs tonight! Here are your winning Daily Lotto results for 26 December 2026."
+    },
+    {
+     "sender": "Clarín",
+     "land": "Argentinien",
+     "titel": "Quiniela de la Provincia: Das Ergebnis der heutigen Auslosung von Matutina, Samstag, 26. Dezember",
+     "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-matutina-hoy-sabado-26-diciembre_0_vKYDxJJjL2.html",
+     "original": "Quiniela de la Provincia: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre",
+     "teaser": "Ich wusste, welche Zahlen heute auftauchten und alles, was Sie wissen müssen, drücken Sie die Daumen."
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Was geschah während des Tages: Samstag, 26. Dezember",
+     "url": "https://www.interfax.ru/russia/1139117",
+     "original": "Что произошло за день: суббота, 26 декабря",
+     "hinweis": "Nachrichtenagentur in Russland",
+     "teaser": "Ernennung des amtierenden Gouverneurs der Region Murmansk, Lage in Dudinka, Stellungnahme des Fischereiverbandes zu den Kaviarpreisen"
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "VIDEOS: Anhanguera 1. Ausgabe von Samstag, 26. Dezember 2026",
+     "url": "https://g1.globo.com/go/goias/edicao/2026/12/26/videos-jornal-anhanguera-1-edicao-de-sabado-26-de-dezembro-de-2026.ghtml",
+     "original": "VÍDEOS: Jornal Anhanguera 1ª Edição de sábado, 26 de dezembro de 2026",
+     "teaser": "Schauen Sie sich alle Videos in den Nachrichten an."
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "NFL: Stunden und Kanäle, um die Spiele an diesem Samstag, 26. Dezember zu sehen",
+     "url": "https://www.eluniversal.com.mx/deportes/nfl-horarios-y-canales-para-ver-en-vivo-los-partidos-de-este-sabado-26-de-diciembre/",
+     "original": "NFL: Horarios y canales para ver EN VIVO los partidos de este sábado 26 de diciembre"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Premier League, ist Boxing Day: sieben Spiele, wo sie und die Geschichte der englischen Tradition zu sehen",
+     "url": "https://www.repubblica.it/sport/calcio/2026/12/26/news/boxing_day_premier_league_dove_vedere_tv-425826529/",
+     "original": "Premier League, è il Boxing Day: sette partite, dove vederle e la storia della tradizione inglese"
+    },
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Nicht so weiße Weihnachten: schlechte Luftqualität bei CDMX und Edomex diesen Dezember 25 EN VIVO",
+     "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/25/no-tan-blanca-navidad-calidad-del-aire-en-cdmx-y-edomex-para-el-25-de-diciembre-en-vivo/",
+     "original": "No tan blanca Navidad: Mala calidad del aire en CDMX y Edomex este 25 de diciembre EN VIVO"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 7,
+   "zuletzt": "2026-12-26 16:15 UTC",
+   "meldungen": [
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Zivilschutz: 2 Frauen getötet, 24 verletzt durch Trümmer von abgefangenen Houthi-Raketen in Riad",
+     "url": "https://english.aawsat.com/node/5357151",
+     "original": "Civil Defense: 2 Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "2 Frauen getötet, 24 verletzt, darunter Inder, als Raketentrümmer Häuser in Riad treffen",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/two-women-killed-24-injured-as-debris-from-intercepted-missile-falls-in-riyadh/articleshow/137065523.cms",
+     "original": "2 women killed, 24 injured, including Indians, as missile debris hits Riyadh homes"
+    },
+    {
+     "sender": "Saudi Gazette",
+     "land": "Saudi-Arabien",
+     "titel": "Houthi-Raketentrümmer töten 2 Frauen und verletzen 24 in Riad",
+     "url": "https://saudigazette.com.sa/article/667238/saudi-arabia/houthi-missile-debris-kills-2-women-injures-24-in-riyadh",
+     "original": "Houthi missile debris kills 2 women, injures 24 in Riyadh",
+     "teaser": "RIYADH — Two women were killed and 24 people injured after debris from a cruise missile launched by the Houthi militia and intercepted by Saudi air defenses fell in Riyadh city on Saturday, the General Directorate of Civil Defense said in a"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "2 Frauen getötet, 24 Menschen durch Trümmer von abgefangenen Houthi-Raketen in Riad verletzt",
+     "url": "https://www.aa.com.tr/en/middle-east/2-women-killed-24-people-injured-by-debris-from-intercepted-houthi-missile-in-riyadh/4171927",
+     "original": "2 women killed, 24 people injured by debris from intercepted Houthi missile in Riyadh",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Egyptian, Syrian women killed, ‘limited’ damage reported to civilian properties in Riyadh city"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Saudi-Arabien: Zwei Frauen getötet und 24 verletzt in Riad nach dem Abfangen einer Houthi-Rakete",
+     "url": "https://www.lefigaro.fr/flash-actu/arabie-saoudite-deux-femmes-tuees-et-24-personnes-blessees-a-riyad-suite-a-l-interception-d-un-missile-houthi-20261226",
+     "original": "Arabie saoudite : deux femmes tuées et 24 personnes blessées à Riyad suite à l’interception d’un missile houthi"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Saudische Behörden, 2 Tote und 24 Verletzte in Riad nach dem Abfangen der Huthi-Rakete",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_5e078224-7374-4df2-8d33-944474c21fd7.html",
+     "original": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "2 Frauen, die in der saudischen Hauptstadt durch Trümmer von einer abgefangenen Rakete getötet wurden, die den Houthis zur Last gelegt wird",
+     "url": "https://www.ctvnews.ca/world/article/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis/",
+     "original": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 7,
+   "zuletzt": "2026-12-26 15:26 UTC",
+   "meldungen": [
+    {
+     "sender": "NHK",
+     "land": "Japan",
+     "titel": "Schneefall auf dem Meer von Japan: Erwartet Schneefall am 27.",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
+     "original": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
+     "hinweis": "öffentlich-rechtlich",
+     "teaser": "Winter Luftdruck Anordnung und die stärkste Kälte dieses Winters fließt, wird Schnee immer stärker auf der japanischen Meeresseite von Kinki gegen 26 Uhr. Am 27. wurde es ein großer Schnee vor allem auf Ost-Japan und West Japan Sea..."
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Schwerer Schnee erwartet, dass die Woche beginnt",
+     "url": "https://www.ctvnews.ca/montreal/article/heavy-snow-expected-to-start-the-week/",
+     "original": "Heavy snow expected to start the week",
+     "teaser": "Environment Canada has issued a heavy snowfall alert with white stuff expected to fall starting Monday afternoon and continuing through Tuesday."
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Hong Kong Touristen erleben Reisestörungen als \"einmal in einem Jahrzehnt\" Schneeböcke Japan",
+     "url": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan",
+     "original": "Hong Kong tourists face travel disruption as ‘once-in-a-decade’ snow batters Japan",
+     "teaser": "Severe blizzards and heavy snow in Japan have disrupted the travel plans of some Hong Kong holidaymakers, with flights delayed and diverted. More than 100 flights in Japan were cancelled on Saturday as the country braced for “once-in-a-deca"
+    },
+    {
+     "sender": "Asahi Shimbun",
+     "land": "Japan",
+     "titel": "Returning Rush Japan Co., Ltd ist auch eine wichtige Schneeprognose von Nordjapan nach Westjapan",
+     "url": "http://www.asahi.com/articles/ASVDV1HWDVDVPTIL006M.html?ref=rss",
+     "original": "帰省ラッシュに影響も 空の欠航相次ぐ 北日本から西日本で大雪予報"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Schnee intensiv in Japan: bei Hokkaido erwartet 60 cm in 24 Stunden",
+     "url": "https://www.rainews.it/video/2026/12/intense-nevicate-in-giappone-a-hokkaido-attesi-60-cm-in-24-ore-2820b0fa-4b7c-4e15-9320-f2c32871bb8b.html",
+     "original": "Intense nevicate in Giappone: a Hokkaido attesi 60 cm in 24 ore",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "The Mainichi",
+     "land": "Japan",
+     "titel": "Wetterbehörde warnt vor schwerem Schnee an der Küste des Japanischen Meeres",
+     "url": "https://mainichi.jp/english/articles/20261226/p2g/00m/0na/008000c",
+     "original": "Weather agency warns of heavy snow on Sea of Japan coast"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Red Alert für schweren Schneefall in Himachals Lahaul-Spiti, Kinnaur ausgestellt",
+     "url": "https://www.ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423#publisher=newsstand",
+     "original": "Red Alert Issued For Heavy Snowfall In Himachal's Lahaul-Spiti, Kinnaur"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 6,
+   "zuletzt": "2026-12-26 19:28 UTC",
+   "meldungen": [
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Florida, 3 Kinder und eine Frau erstochen in einer Wohnung in St. Petersburg. Der 911-Aufruf: «Ich habe meine Familie getötet»",
+     "url": "https://www.corriere.it/esteri/26_dicembre_26/florida-bambini-donna-morti-accoltellati-68d757c7-23c4-42de-89ec-7c38a09fdxlk.shtml",
+     "original": "Florida, 3 bambini e una donna accoltellati a morte in un appartamento a St. Petersburg. La chiamata al 911: «Ho ucciso la mia famiglia»",
+     "teaser": "Der angebliche Aggressor (der auch derjenige ist, der die Polizei gerufen hat) wurde verwundet."
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Vier Tote, darunter drei Kinder, bei Messerstecherei in Florida Wohnung",
+     "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
+     "original": "Four killed, including three children, in stabbing in Florida apartment",
+     "teaser": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Vier Tote, nachdem Florida-Mann 911 gesagt hatte, dass er \"seine Familie getötet\" hat, als er über das Weihnachtswochenende gestochen hat, sagt die Polizei",
+     "url": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+     "original": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say",
+     "teaser": "Three children and a woman were stabbed to death at an apartment complex in St."
+    },
+    {
+     "sender": "Asahi Shimbun",
+     "land": "Japan",
+     "titel": "Was ist eine Kindercafeteria?",
+     "url": "http://www.asahi.com/articles/ASVDT30WYVDTULFA03FM.html?ref=rss",
+     "original": "【そもそも解説】子ども食堂とは？ 寄付だけで成り立つの？"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "NFL-Spieler sagt, dass Familie Todesdrohungen nach \"schmutzigem\" Weihnachtsakt erhält",
+     "url": "https://www.abc.net.au/news/2026-12-26/nfl-player-zaire-franklin-says-family-receiving-death-threat/107537694",
+     "original": "NFL player says family receiving death threats after 'dirty' Christmas act"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Mann erliegt Schusswunden in B.C. frühen Weihnachtsmorgen, sagt die Polizei",
+     "url": "https://www.ctvnews.ca/vancouver/article/man-succumbs-to-gunshot-wounds-in-bc-early-christmas-morning-police-say/",
+     "original": "Man succumbs to gunshot wounds in B.C. early Christmas morning, police say"
+    }
+   ]
+  }
+ ],
+ "deutschland_weitere": [
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Entdecken Sie das ZDF-Nachrichtenstudio",
+   "url": "https://3d.zdf.de/nachrichten-studio-design/",
+   "teaser": "Nach 12 Jahren erscheinen die ZDF-Nachrichten im neuen Look. Werfen Sie einen Blick hinter die Kulissen – und entdecken das neue Studio in unserer 3D-Story."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Aktuelle Pressemitteilungen des ZDF",
+   "url": "https://presseportal.zdf.de/pressemitteilungen/",
+   "teaser": "Aktuelle Pressemitteilungen des ZDF"
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "tagesschau mit Gebärdensprache",
+   "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12450.html",
+   "teaser": "tagesschau mit Gebärdensprache"
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "tagesschau",
+   "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82776.html",
+   "teaser": "tagesschau"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "DFB-Star angeschlagen: Wirtz schmort 70 Minuten auf der Bank, Liverpool stolpert über Aufsteiger",
+   "url": "https://www.n-tv.de/sport/fussball/Wirtz-schmort-70-Minuten-auf-der-Bank-Liverpool-stolpert-ueber-Aufsteiger-id31680505.html",
+   "teaser": "Am Boxing Day lässt der FC Liverpool bei Hull City in der ersten Hälfte viele Chancen liegen. Dann schlägt der immer stärker werdende Aufsteiger zurück - und der angeschlagene Florian Wirtz darf erst spät sein Glück versuchen."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Schlagzeilen",
+   "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+   "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Mexiko: 1,2 Tonnen Kokain im Pazifik entdeckt – Wert 15 Millionen Euro",
+   "url": "https://www.spiegel.de/ausland/mexiko-1-2-tonnen-kokain-im-pazifik-entdeckt-wert-15-millionen-euro-a-db6a3a90-80f6-4c48-9bdc-541b7e359fd7#ref=rss",
+   "teaser": "Mexikanische Sicherheitskräfte haben auf einer Schmuggelroute Richtung USA 1,2 Tonnen Kokain im Pazifik entdeckt. Geschätzter Wert: rund 15 Millionen Euro."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Südsudan: 15 Tote bei Absturz von Armeehubschrauber im Südsudan",
+   "url": "https://www.spiegel.de/ausland/suedsudan-15-tote-bei-absturz-von-armeehubschrauber-im-suedsudan-a-cb901b25-547b-4f49-a039-c7a3c68cecac#ref=rss",
+   "teaser": "Er explodierte in der Luft: Im Südsudan ist ein Hubschrauber abgestürzt, in dem verwundete Militärangehörige transportiert wurden. Grund war offenbar ein technischer Defekt."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Britische Falle am Nordkap 1943: Die \"Scharnhorst\" jagte einen Konvoi, doch die Beute war sie selbst",
+   "url": "https://www.n-tv.de/politik/Hitlers-Schlachtschiff-Scharnhorst-Untergang-im-Nordmeer-1943-id31569138.html",
+   "teaser": "Am zweiten Weihnachtstag 1943 greift die \"Scharnhorst\" einen alliierten Nordmeer-Konvoi an. Doch die Briten haben den deutschen Funkverkehr entschlüsselt und eine Falle vorbereitet. Von fast 2000 Mann Besatzung an Bord des Schlachtschiffs k"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Finnland: Nahm Russland gezielt ein Munitionsdepot ins Visier?",
+   "url": "https://www.spiegel.de/ausland/finnland-nahm-russland-gezielt-ein-munitionsdepot-ins-visier-a-8f47c84b-7140-431d-a116-9d7ee573d111#ref=rss",
+   "teaser": "Ein russischer Marschflugkörper wird mitten in Finnland in der Nähe eines Munitionsdepots abgeschossen. Kann es sich um einen Irrflug gehandelt haben – oder testet der Kreml bewusst die Nerven der Europäer?"
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+   "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+   "teaser": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "\"Null vorbereitet\": Jürgen Klopp erlebt etwas, womit er nicht gerechnet hatte",
+   "url": "https://www.n-tv.de/sport/fussball/Juergen-Klopp-erlebt-etwas-womit-er-nicht-gerechnet-hatte-id31627583.html",
+   "teaser": "Die deutsche Fußball-Nationalmannschaft beginnt ihr Jahr mit Julian Nagelsmann und beendet es mit Jürgen Klopp. Und auch sonst hat sich viel geändert. Die Aussichten auf die nächsten Länderspiele sind gar nicht so schlecht."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Seit 50 Jahren auf der Rennbahn: Ein Renntag vor dem Umbruch",
+   "url": "https://www.n-tv.de/panorama/Ein-Renntag-vor-dem-Umbruch-id31679874.html",
+   "teaser": "Die Trabrennbahn in Hamburg-Bahrenfeld steht vor dem Aus - nach fast 140 Jahren. Das Gelände soll dem Bauprojekt Science City weichen. Rennsportfan Torsten Richter hofft, dass der Abschied noch auf sich warten lässt."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+   "url": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
+   "teaser": "Am Sonntag tagsüber im Südosten zunächst Regen, ansonsten viele Wolken, etwas Sonne, ein paar Schauer, im norddeutschen Tiefland ist es meist trocken."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Wie sich die sexuelle Freiheit wandelte",
+   "url": "https://www.zdfheute.de/wissen/sexualitaet-geschichte-selbstbestimmung-sexuelle-freiheit-100.html",
+   "teaser": "Kondome, Pille, Pride: Seit mehr als 100 Jahren kämpfen Menschen für mehr sexuelle Freiheit. Doch Selbstbestimmung ist bis heute keine Selbstverständlichkeit."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Aufstoßen und Sodbrennen: Was ist die Refluxkrankheit und wann muss sie behandelt werden?",
+   "url": "https://www.n-tv.de/wissen/Was-ist-die-Refluxkrankheit-und-wann-muss-sie-behandelt-werden-id31675662.html",
+   "teaser": "Zwischen dem Magen und der Speiseröhre gibt es eine Art Ventil. Das soll verhindern, dass Mageninhalt und Magensäure wieder nach oben kommen können. Doch nicht immer funktioniert das. Rund 20 Prozent der Menschen in Deutschland leiden unter"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Lebensmittel und Energiepreise: Verbraucherzentralen rechnen mit teurem Jahr 2027",
+   "url": "https://www.n-tv.de/wirtschaft/Verbraucherzentralen-rechnen-mit-teurem-Jahr-2027-id31680361.html",
+   "teaser": "Hoffnung auf Preissenkungen für das kommende Jahr macht Ramona Pop nicht. Die Vorsitzende des Bundesverbands der Verbraucherzentralen fordert deshalb unter anderem, die Stromsteuern längerfristig zu senken."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "tagesschau",
+   "url": "https://www.tagesschau.de/tagesschau/ts-82784.html",
+   "teaser": "tagesschau"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "An Heiligabend in Jülich: Vermisster nach Hausexplosion ist 18-jähriger Sohn der Familie",
+   "url": "https://www.n-tv.de/panorama/Vermisster-nach-Hausexplosion-ist-18-jaehriger-Sohn-der-Familie-id31680387.html",
+   "teaser": "Die Familie kann noch gar nicht fassen, in welcher Situation sie sich befinden. Ihr Haus ist am 24. Dezember explodiert und seither stark einsturzgefährdet. Noch immer wird der Sohn der Familie vermisst."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Syrerin mit Kind nach längerem Transit in München zurückgeführt",
+   "url": "https://www.tagesschau.de/video/video-1707066.html",
+   "teaser": "Syrerin mit Kind nach längerem Transit in München zurückgeführt"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Sachsen-Anhalt nach Siegmund-Wahl: Tote Bäume, geschlossene Fabriken, wachsende Angst",
+   "url": "https://www.spiegel.de/panorama/gesellschaft/sachsen-anhalt-nach-siegmund-wahl-tote-baeume-geschlossene-fabriken-wachsende-angst-a-47c26068-4c60-4d65-9f5b-0eebd61be42e#ref=rss",
+   "teaser": "Helmut Engelmann ist der bekannteste lebende Wanderer im Harz. Auf seinen Touren sieht er tote Bäume, geschlossene Fabriken und ein Land, das nach rechts gekippt ist. Wie behält er seinen Mut?"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Seit Jahrzehnten auf Sendung: Diese TV-Formate feierten 2026 Jubiläum",
+   "url": "https://www.n-tv.de/leute/Diese-TV-Formate-feierten-2026-Jubilaeum-id31672054.html",
+   "teaser": "Manche Fernsehformate scheinen einfach für die Ewigkeit gemacht zu sein. Einige von ihnen feierten 2026 etwa ihr 10., 20. oder sogar 70. Jubiläum. Die Sender würdigten sie vielfach mit großen Shows, prominenten Gästen und nostalgischen Rück"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Unglück in Österreich: Einsatzkräfte retten Autofahrerin aus reißendem Fluss",
+   "url": "https://www.n-tv.de/panorama/Einsatzkraefte-retten-Autofahrerin-aus-reissendem-Fluss-id31680411.html",
+   "teaser": "In der Nacht stürzt in Österreich eine junge Autofahrerin in einen Nebenfluss der Donau. Auf dem Fahrzeugdach harrt sie aus, bis Helfer eintreffen. Einsatzkräfte sprechen von einem \"Weihnachtswunder\"."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Serbien wählt am Sonntag neuen Präsidenten",
+   "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
+   "teaser": "Im Oktober 2026 gewann die Studentenbewegung die Parlamentswahl in Serbien. Der Machtapparat des Dauerregenten Vučić war gestürzt. Am Sonntag wählt Serbien nun einen Präsidenten."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Uran aus den USA: Südkorea startet Bau von Atom-U-Booten",
+   "url": "https://www.n-tv.de/politik/Suedkorea-startet-Bau-von-Atom-U-Booten-id31680212.html",
+   "teaser": "Südkorea verfügt bislang nur über dieselbetriebene U-Boote. Nun kündigt das Land den Bau atomgetriebener Modelle mit heimischer Technologie an. Für den nötigen Brennstoff laufen Gespräche mit Washington."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Warum heute kein Fernsehgarten?: Was Google-Nutzer im Jahr 2026 bewegte",
+   "url": "https://www.n-tv.de/panorama/Was-Google-Nutzer-im-Jahr-2026-bewegte-id31627859.html",
+   "teaser": "Anhand von Suchanfragen lässt sich erkennen, was Menschen in einem Land besonders interessiert. Google hat das für Deutschland über das Jahr hinweg ausgewertet. Dabei kommt auch Überraschendes zutage."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Jahresrückblick SPIEGEL TV: Das Beben von Magdeburg, Kinder als Killer und die ukrainischen Drohnenjäger",
+   "url": "https://www.spiegel.de/panorama/jahresrueckblick-spiegel-tv-das-beben-von-magdeburg-kinder-als-killer-und-die-ukrainischen-drohnenjaeger-a-3cba2156-503c-451b-8206-8c5cc20284c3#ref=rss",
+   "teaser": "Extremisten von rechts und links, ein Kanzler am Limit und Putins Vernichtungsfeldzug in der Ukraine. Worüber SPIEGEL-TV-Reporter in diesem Jahr berichtet haben – und wo sie in größte Gefahr gerieten."
+  },
+  {
+   "sender": "Deutsche Welle",
+   "land": "Deutschland",
+   "titel": "Die AfD in Deutschland und die rechte Welle in Europa",
+   "url": "https://www.dw.com/de/die-afd-in-deutschland-und-die-rechte-welle-in-europa/a-80242827?maca=de-rss-de-all-1119-xml-mrss",
+   "teaser": "Die AfD in Deutschland ist nicht allein: In zahlreichen europäischen Ländern sind Parteien am rechten Rand auf dem Vormarsch oder regieren sogar. Was erklärt ihren Erfolg und wie unterscheiden sie sich?"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Polen fängt russischen Aufklärungsflieger über der Ostsee ab",
+   "url": "https://www.spiegel.de/ausland/polen-faengt-russischen-aufklaerungsflieger-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad#ref=rss",
+   "teaser": "Die polnische Luftwaffe hat ein russisches Aufklärungsflugzeug im Ostseeraum abgefangen. Der Verteidigungsminister spricht von einer Provokation."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Kuba-Krise: US-Militär verlegt offenbar Tankflugzeuge nach Florida",
+   "url": "https://www.spiegel.de/ausland/kuba-krise-us-militaer-verlegt-offenbar-tankflugzeuge-nach-florida-a-58001b51-fdbc-4731-b2e9-c299f063a4d2#ref=rss",
+   "teaser": "Die Krise zwischen Washington und Havanna spitzt sich zu. Ein Kriegsschiff wird gesichtet, Tankflugzeuge landen in Florida. Offenbar zieht Donald Trump in der Region Militär zusammen."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Boxing Day in Premier League: Seitfallzieher und Flipper-Tor: Brighton klettert fulminant, Spurs atmen auf",
+   "url": "https://www.n-tv.de/sport/fussball/Seitfallzieher-und-Flipper-Tor-Brighton-klettert-fulminant-Spurs-atmen-auf-id31680382.html",
+   "teaser": "Fabian Hürzeler frohlockt am Festtag: Brighton & Hove Albion springt mit einem Kantersieg auf Platz zwei in der Premier League. Tottenham Hotspur kann doch noch gewinnen und ärgert Bournemouth und den deutschen Trainer Marco Rose."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Wetterbilanz: Hitzesommer 2026 und die Folgen",
+   "url": "https://www.tagesschau.de/video/video-1707060.html",
+   "teaser": "Wetterbilanz: Hitzesommer 2026 und die Folgen"
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+   "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+   "teaser": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Gelsenkirchen: Viele offene Fragen und Warten auf Entschädigung",
+   "url": "https://www.zdfheute.de/video/panorama-gelsenkirchen-bank-ueberfall-100.html",
+   "teaser": "Ein Jahr nach dem Millioneneinbruch in Gelsenkirchen-Buer warten die Opfer auf Entschädigung. Die Ermittlungen laufen weiter. Auch die Sicherheit des Tresorraums steht vor Gericht infrage."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+   "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+   "teaser": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg"
+  }
+ ]
+}
