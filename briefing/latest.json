@@ -1,179 +1,186 @@
 {
- "datum": "2026-12-25",
- "titel": "Brüchige Feiertagsruhe: Waffenpause in der Ukraine, Atempause im Handelsstreit",
- "einleitung": "Der erste Weihnachtstag beginnt mit einer Waffenruhe in der Ukraine, die weitgehend hält, obwohl beide Seiten einander Verstöße vorwerfen – Europa drängt auf eine Verlängerung bis zum 8. Januar. Zwischen Washington und Peking zeigt sich ein doppeltes Bild: Die Zollpause wird verlängert, zugleich verschärfen die USA den Zugang Chinas zu KI-Chips. Und in Bethlehem wird nach Jahren des Krieges wieder sichtbar Weihnachten gefeiert.",
+ "datum": "2026-12-26",
+ "titel": "Waffenruhe vorbei, Alarm im Norden",
+ "einleitung": "Kaum ist die Weihnachts-Waffenruhe in der Ukraine ausgelaufen, heulen in Kiew wieder die Sirenen – und an der Nato-Nordflanke sorgt ein mutmaßlich russischer Marschflugkörper über Finnland für Alarm. Zugleich wachsen die Spannungen zwischen den USA und Kuba, während Papst und König ihre Festtagsbotschaften dem Frieden und den Risiken der künstlichen Intelligenz widmen.",
  "lesezeit": 10,
- "basis": "2.800 Meldungen von 65 Sendern aus 22 Ländern und Regionen",
- "erstellt": "2026-12-25T06:14:20+01:00",
+ "basis": "2.311 Meldungen von 63 Sendern aus 22 Ländern",
+ "erstellt": "2026-12-26T06:08:52+01:00",
  "top": [
   {
-   "ueberschrift": "Weihnachtswaffenruhe in der Ukraine hält weitgehend – Streit um Verstöße und Verlängerung",
+   "ueberschrift": "Weihnachts-Waffenruhe in der Ukraine ausgelaufen – kurz darauf Raketenalarm in Kiew",
    "absaetze": [
-    "Zwischen Russland und der Ukraine ist eine Waffenruhe über die Weihnachtstage in Kraft getreten. Sie ist die erste von drei kurzen Feuerpausen, die über Weihnachten und den Jahreswechsel vereinbart wurden; internationale Medien bezeichnen sie als von den USA vermittelt. Unmittelbar vor Beginn hatte es noch schwere Angriffe gegeben: Laut CBC kamen bei russischen Schlägen am Vortag rund 20 Menschen ums Leben, die mexikanische La Jornada berichtet von fast 24 Stunden Bombardement.",
-    "Seit Beginn der Ruhe werfen sich beide Seiten Verstöße vor. Moskau meldete 346 angebliche ukrainische Verletzungen. Der Leiter der Militärverwaltung von Kramatorsk, Oleksandr Hontscharenko, erklärte laut Meduza, russische Truppen hätten am ersten Tag kritische Infrastruktur getroffen und die gesamte Stadt vom Strom abgeschnitten. Präsident Selenskyj räumte Verstöße ein, betonte aber, die meisten Frontabschnitte seien ruhig; die Tagesschau berichtet, die Waffenruhe scheine weitgehend zu halten.",
-    "Politisch dreht sich alles um die Frage, ob aus der kurzen Pause mehr werden kann. Selenskyj und mehrere europäische Regierungschefs – darunter Bundeskanzler Merz – fordern eine durchgehende Waffenruhe vom 24. Dezember bis zum 8. Januar. Kremlsprecher Peskow ließ dagegen laut Interfax wissen, Russland gehe von den vereinbarten drei Zeitfenstern aus. US-Präsident Trump kündigte zugleich an, die Ukraine werde dringend benötigte Patriot-Raketen erhalten.",
-    "Für die Ukrainer ist es das fünfte Weihnachtsfest im Krieg. Am Rande zeigt sich, wie international der Konflikt geworden ist: Russland weihte ein Denkmal für nordkoreanische Soldaten ein, die beim Kampf um die Region Kursk geholfen hatten, und Thailand bittet Moskau um Hilfe bei der Suche nach 39 Staatsbürgern, die angeblich in den Krieg gelockt wurden."
+    "Die befristete Feuerpause zwischen Russland und der Ukraine über die Weihnachtstage ist am Freitagabend offiziell zu Ende gegangen. Rund eine Stunde später meldete Kiews Bürgermeister Vitali Klitschko nach Angaben mehrerer Medien neue Angriffe mit ballistischen Raketen auf die Hauptstadt; italienische Sender berichteten von Explosionen und einer zweiten Angriffswelle. Andere Berichte, etwa von n-tv, hielten zunächst fest, dass größere russische Angriffe vorerst ausblieben – das Lagebild war in der Nacht noch unübersichtlich.",
+    "Die Waffenruhe war von den USA vermittelt worden. Sie brachte vor allem dem ukrainischen Hinterland zwei vergleichsweise ruhige Tage: Viele Menschen erlebten das Fest ohne Luftalarm. An der Front kam es dagegen immer wieder zu Gefechten. Der ukrainische Generalstab zählte 101 Angriffsversuche binnen 24 Stunden, Moskau warf Kiew seinerseits mehr als 3.200 Verstöße vor. Im Gebiet Saporischschja wurden laut France 24 trotz der Feuerpause mindestens vier Menschen verletzt.",
+    "Präsident Selenskyj und mehrere europäische Regierungen hatten im Vorfeld eine Verlängerung auf zwei Wochen gefordert. Der Kreml lehnte das ab; Wladimir Putin will nach Angaben von Le Monde nicht über die drei für Weihnachten und Neujahr ausgehandelten Feuerpausen hinausgehen. Damit bleibt offen, ob die kurzen Unterbrechungen zu einem Einstieg in längere Verhandlungen werden – oder nur Atempausen in einem Krieg, der weitergeht. Nebenbei meldete der Spiegel, dass die Krim-Brücke wieder teilweise für den Autoverkehr freigegeben sei."
    ],
-   "perspektiven": "Westliche und lateinamerikanische Medien betonen, dass die Ruhe trotz Vorwürfen hält; die russische Agentur Interfax stellt Peskows Festhalten an den drei Pausen in den Vordergrund, während die türkische Staatsagentur Anadolu vor allem die russischen Vorwürfe aufgreift. Das unabhängige Exilmedium Meduza fragt spöttisch, warum man nicht gleich für immer aufhört.",
+   "perspektiven": "Westliche Medien betonen das schnelle Ende der Ruhe und die Raketen auf Kiew; die Exil-Redaktion der Moscow Times rückt dagegen Moskaus Vorwürfe von 3.210 ukrainischen Verstößen in den Mittelpunkt. In Indien und Japan wird die Waffenruhe ausdrücklich als von Trump vermittelt beschrieben.",
    "quellen": [
     {
      "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
-    },
-    {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
-    },
-    {
-     "name": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says"
-    },
-    {
-     "name": "Interfax",
-     "url": "https://www.interfax.ru/russia/1138688"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "USA und China: Zollpause verlängert, Chip-Exporte verschärft",
-   "absaetze": [
-    "Die beiden größten Volkswirtschaften der Welt senden widersprüchliche Signale. Einerseits verlängern die USA und China ihre Pause im Zoll- und Handelsstreit um sechs Monate bis zum 10. Juli 2027; die bisherige Frist wäre im Januar ausgelaufen. Verkündet wurde die Einigung von US-Präsident Trump und Finanzminister Bessent. Der Konflikt war im April 2025 eskaliert, als sich beide Länder gegenseitig mit Zusatzzöllen überzogen.",
-    "Andererseits kündigte Trump an, ein Gesetz zu unterzeichnen, das Chinas Zugang zu leistungsstarken Computerchips für Künstliche Intelligenz weiter einschränkt. Der Kongress hatte das Gesetz laut ABC News einstimmig verabschiedet. Nach AP-Angaben will Trump dabei den Ermessensspielraum nutzen, den das Gesetz dem Präsidenten lässt. Laut n-tv wären von den strengeren Ausfuhrregeln auch Verbündete der USA betroffen. Peking droht mit „entschlossenen Gegenmaßnahmen“.",
-    "Die Märkte reagierten vor allem auf die Entspannung: Die Wall Street ging mit Gewinnen in die Feiertage, auch in Seoul schlossen die Börsen höher. Die Deutsche Welle erwartet für 2027 dennoch einen härteren Kurs Washingtons gegenüber China, nachdem sich die Machtverhältnisse im Kongress verschoben haben."
-   ],
-   "perspektiven": "Die australische ABC hebt hervor, dass zunächst nur Washington die Verlängerung verkündete und Peking schwieg; die South China Morning Post aus Hongkong stellt Chinas Vergeltungsdrohung neben die Chip-Pläne.",
-   "quellen": [
-    {
-     "name": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/usa-trump-handelsstreit-pause-china-verlaengert-100.html"
-    },
-    {
-     "name": "ABC News (Australien)",
-     "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346"
-    },
-    {
-     "name": "n-tv",
-     "url": "https://www.n-tv.de/politik/Trump-will-trotz-Bedenken-Ausfuhrregeln-fuer-KI-Chips-verschaerfen-id31678167.html"
-    },
-    {
-     "name": "The Korea Herald (AP)",
-     "url": "https://www.koreaherald.com/article/10980280"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Bethlehem feiert wieder Weihnachten – Papst wünscht sich Frieden für die Welt",
-   "absaetze": [
-    "In Bethlehem, dem Ort der Weihnachtsgeschichte, ist nach mehreren Kriegsjahren ein Stück Normalität zurückgekehrt. Tausende versammelten sich auf dem Krippenplatz, Pfadfinder zogen trommelnd durch die Straßen, und der Lateinische Patriarch von Jerusalem, Pierbattista Pizzaballa, kam zur Mitternachtsmesse. Auch Pilger und erste Touristen sind wieder da.",
-    "Die Feier steht dennoch im Schatten der katastrophalen Lage im Gazastreifen, der Siedlergewalt im Westjordanland und der wirtschaftlichen Kriegsfolgen. Die christlichen Gemeinden in der Region schrumpfen, berichtet die Tagesschau. Der Spiegel porträtiert eine israelische Reiseführerin, die zunehmende Übergriffe jüdischer Extremisten auf Christen dokumentiert.",
-    "Im Petersdom feierte Papst Leo XIV. die Christmette. Er äußerte die Hoffnung, dass sich der Frieden der Weihnacht auf der ganzen Welt ausbreiten möge. Politische Appelle formulierte er laut Tagesschau nicht direkt, zog aber Parallelen zur Gegenwart."
-   ],
-   "perspektiven": "Die türkische Staatsagentur Anadolu rahmt die Feiern ausdrücklich mit dem „israelischen Krieg“, während etwa Japan Times und Korea Herald die vorsichtige Hoffnung auf eine Nachkriegszukunft betonen.",
-   "quellen": [
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html"
-    },
-    {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bethlehem-empfängt-den-patriarchen-zu-weihnachten/a-80292504?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html"
-    },
-    {
-     "name": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/en/middle-east/bethlehem-brings-back-christmas-cheer-despite-israeli-war/4170257"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Gericht in Amsterdam verbietet Verkauf von Metas KI-Brillen",
-   "absaetze": [
-    "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf seiner sogenannten Smart Glasses in den Niederlanden untersagt. Die Brillen sind mit Kamera und Mikrofon ausgestattet und können unbemerkt Fotos und Videos aufnehmen. Die Richter folgten der Argumentation von Verbraucherschützern und werteten die Geräte als unzumutbare Bedrohung der Privatsphäre.",
-    "Bei Verstößen drohen Meta laut Spiegel 100.000 Euro Zwangsgeld pro Tag. Der Konzern kündigte an, in Berufung zu gehen. Weltweit stehen die Brillen seit Längerem wegen Datenschutzbedenken in der Kritik; Kritiker sprechen von einem Überwachungsstaat „durch die Hintertür“.",
-    "Das Verbot gilt zunächst nur für den niederländischen Markt. Bis über die angekündigte Berufung entschieden ist, darf Meta die Brillen dort nicht mehr verkaufen."
-   ],
-   "perspektiven": "Das Urteil wurde in 13 Ländern aufgegriffen und weitgehend gleichlautend dargestellt; australische und britische Medien stellen besonders die Überwachungsfrage heraus.",
-   "quellen": [
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
     },
     {
      "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://www.sbs.com.au/news/article/dutch-court-orders-meta-to-stop-selling-smart-glasses/b2rm04t8m"
+     "url": "https://www.spiegel.de/ausland/ukraine-krieg-kyjiw-meldet-zahlreiche-angriffe-zu-weihnachten-a-33ca19f4-d42b-4aef-be8f-f9fdb621f0b9#ref=rss"
     },
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html"
+    },
+    {
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613"
     }
    ]
   },
   {
-   "ueberschrift": "Selbstmordanschlag auf Trauerfeier in Pakistan: mindestens 27 Tote",
+   "ueberschrift": "Finnland schießt mutmaßlich russischen Marschflugkörper ab – und meldet neue Luftraumverletzung",
    "absaetze": [
-    "In der nordwestpakistanischen Provinz Khyber Pakhtunkhwa hat ein Selbstmordattentäter eine Trauergesellschaft angegriffen. Nach jüngsten Angaben kamen mindestens 27 Menschen ums Leben, Dutzende wurden verletzt. Die Opferzahl stieg im Laufe des Tages mehrfach: Erste Meldungen sprachen von 13, dann von 14 und 19 Toten. Videos in sozialen Medien zeigen weinende und flüchtende Menschen.",
-    "Zu der Tat bekannte sich zunächst niemand. Die Provinz grenzt an Afghanistan und ist seit Jahren Schauplatz militanter Gewalt. Laut n-tv wirft die Zentralregierung in Islamabad der Provinz vor, zu wenig gegen Unterstützer der Taliban zu unternehmen, und hat ihr deshalb politische Befugnisse entzogen.",
-    "Der Streit um den Umgang mit militanten Gruppen belastet auch das Verhältnis zwischen Pakistan und dem benachbarten Afghanistan; n-tv nennt den Konflikt mit Kabul als Hintergrund der Spannungen."
+    "Das Flugobjekt, das Finnlands Streitkräfte am Mittwoch über eigenem Territorium abgeschossen haben, war nach Einschätzung von Präsident Alexander Stubb sehr wahrscheinlich ein russischer Marschflugkörper. Zunächst war von einer Drohne die Rede gewesen. Der finnische Grenzschutz legte sich inzwischen fest, es handle sich um einen russischen Marschflugkörper. Stubb nannte den Vorfall ernst, eine direkte militärische Bedrohung für sein Land sieht er derzeit aber nicht.",
+    "Helsinki bestellte den russischen Botschafter ein und sprach von einer schweren Verletzung des Luftraums. Am späten Freitagabend folgte der nächste Zwischenfall: Ein russisches Militärflugzeug soll über dem Finnischen Meerbusen vor Porvoo, unweit von Helsinki, in finnischen Luftraum eingedrungen sein, teilte das Verteidigungsministerium mit.",
+    "Finnland ist seit 2023 Nato-Mitglied und teilt mit Russland eine rund 1.300 Kilometer lange Grenze. Nato und EU verurteilten die Vorfälle; die Allianz kündigte nach Angaben des Guardian an, ihre Verteidigung in der Region zu verstärken. Auch Kanadas Premier Mark Carney verurteilte Moskau. Der Fall reiht sich in eine Serie von Luftraumverletzungen an der Nato-Ostflanke ein und dürfte die Debatte über Luftverteidigung in Nordeuropa weiter anheizen."
+   ],
+   "perspektiven": "Die türkische Staatsagentur Anadolu stellt die Verurteilung durch Kanada in den Vordergrund, während japanische und südkoreanische Medien vor allem die neue Flugzeug-Verletzung aufgreifen. Russische Reaktionen finden sich im Material nicht.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+    },
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+    },
+    {
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/world/europe/finland-reports-suspected-airspace-breach-by-russian-military-plane"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/en/americas/canada-condemns-moscow-after-finland-shoots-down-suspected-russian-cruise-missile/4171458"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "USA erhöhen Druck auf Kuba – Trump schließt Militäraktion nicht aus",
+   "absaetze": [
+    "Zwischen Washington und Havanna wachsen die Spannungen. Präsident Donald Trump sagte, die USA würden in den kommenden Wochen militärische Optionen gegen Kuba prüfen, und schloss einen Einsatz ausdrücklich nicht aus. Kuba dürfe keine Waffen besitzen, die die USA auch nur minimal bedrohen könnten, wurde er von der italienischen Agentur ANSA zitiert. Nach Medienberichten übernimmt ein US-Sondergesandter die Federführung in der Kuba-Politik.",
+    "Laut Times of India und Japan Times wurde ein US-Kriegsschiff vor der kubanischen Küste gesichtet, zudem seien Bewegungen von Tankflugzeugen beobachtet worden. Fox News berichtet, Kuba halte Luftschutzübungen ab, auch an Schulen, und verlege Truppen. Trinidad und Tobago zog wegen der Sorge vor einer US-Intervention seine Diplomaten aus Havanna ab.",
+    "Für die Kubaner endet damit eines der schwierigsten Jahre seit Jahrzehnten. Africanews beschreibt ein besonders trauriges Weihnachtsfest unter einer umfassenden US-Energieblockade, die nahezu jeden Lebensbereich betrifft. Ob die Drohungen in einen Militärschlag münden oder vor allem Verhandlungsdruck erzeugen sollen, ist offen – eine Eskalation hätte aber Folgen für die ganze Karibik."
+   ],
+   "perspektiven": "Der chinesische Staatssender CGTN beschränkt sich auf Trumps Ankündigung einer Prüfung; das regierungsnahe türkische Daily Sabah und die Staatsagentur Anadolu betonen den wachsenden Druck. US-Sender wie Fox News schildern vor allem Kubas Kriegsvorbereitungen, die Afrikanische-Union-nahe Africanews die humanitäre Lage.",
+   "quellen": [
+    {
+     "name": "CGTN",
+     "url": "https://news.cgtn.com/news/2026-12-25/Trump-says-US-to-review-military-action-against-Cuba-in-coming-weeks-1T9Fi7IEGoE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
+    },
+    {
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/12/25/cuba-marks-saddest-christmas-amid-threat-of-us-invasion/"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Papst und König im Gleichklang: Weihnachtsbotschaften warnen vor Krieg und vor den Schattenseiten der KI",
+   "absaetze": [
+    "Papst Leo XIV. hat am ersten Weihnachtstag den Segen „Urbi et Orbi“ gespendet und dabei vor allem an Kinder erinnert, die in Kriegsgebieten aufwachsen. Er sprach von der Finsternis der Konflikte und rief zu Menschlichkeit auf. Schon in der Christmette hatte er Kriege, Ungerechtigkeit und Technologien angeprangert, die das menschliche Antlitz missachten. Die Wurzel von Kriegen sei die Verachtung des Menschen, sagte er laut Infobae.",
+    "Bemerkenswert war, wie stark die künstliche Intelligenz die Festtagsansprachen prägte. Auch Großbritanniens König Charles III. widmete seine fünfte Weihnachtsbotschaft dem rasanten technischen Fortschritt: Neue Technologie dürfe das Licht der Menschlichkeit niemals verdunkeln. Er rief zu selbstloser Menschlichkeit auf und knüpfte an einen Satz aus der ersten royalen Weihnachtsansprache von 1932 an. Erstmals sprach er aus seinem Privathaus Highgrove.",
+    "Bei Charles fiel zudem auf, was fehlte: In den eingespielten Familienszenen kam Prinz Harry nicht vor. Königin Camilla verpasste wegen einer Grippe den traditionellen Gottesdienst in Sandringham. Weitere Staatsoberhäupter nutzten das Fest für Botschaften der Einheit, darunter Kanadas Premier Mark Carney und Südkoreas Präsident Lee Jae-myung."
+   ],
+   "perspektiven": "Italienische und lateinamerikanische Medien stellen beim Papst die Kritik an Technologie heraus, deutsche Sender eher das Leid der Kinder. Bei Charles konzentrieren sich deutsche Boulevard- und Nachrichtenportale auf die Leerstelle Harry, internationale Medien auf die KI-Warnung.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html"
+    },
+    {
+     "name": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/il-papa-guerre-ingiustizie-e-tecnologie-disprezzano-il-volto-umano_7a8f070d-aec4-4595-875a-239a5460121c.html"
+    },
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276"
+    },
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa – Behörden fürchten Cholera",
+   "absaetze": [
+    "Sintflutartige Regenfälle haben in der kongolesischen Hauptstadt Kinshasa schwere Überschwemmungen und Erdrutsche ausgelöst. Seit Montag sind mindestens 115 Menschen ums Leben gekommen, zwölf weitere werden vermisst. Nach Angaben von NDTV sind mehr als 5.600 Menschen betroffen, die Deutsche Welle spricht von Tausenden Haushalten.",
+    "Die Gesundheitsbehörden warnen vor einem Cholera-Ausbruch, weil verschmutztes Wasser in vielen Vierteln steht. Für die Demokratische Republik Kongo kommt die Katastrophe zur Unzeit: Das Land kämpft im Osten mit einem Bürgerkrieg, die italienische Zeitung Corriere della Sera verweist außerdem auf die Belastung durch Ebola.",
+    "Kinshasa ist mit vielen Millionen Einwohnern eine der größten Städte Afrikas; ungeplante Siedlungen an Hängen und Flussufern machen sie bei Starkregen besonders verwundbar. Die Türkei sprach ihr Beileid aus – international fand das Unglück am Weihnachtstag jedoch vergleichsweise wenig Beachtung."
    ],
    "perspektiven": "",
    "quellen": [
     {
-     "name": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/pakistan-anschlag-tote-verletzte-100.html"
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss"
     },
     {
      "name": "n-tv",
-     "url": "https://www.n-tv.de/politik/Mindestens-27-Tote-bei-Anschlag-auf-Trauergesellschaft-in-Pakistan-id31677651.html"
+     "url": "https://www.n-tv.de/panorama/Ueberschwemmungen-fordern-mindestens-115-Leben-in-der-DR-Kongo-id31679050.html"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/12/25/drc-at-least-115-killed-in-four-days-of-flooding-in-kinshasa/"
     },
     {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+     "name": "NDTV",
+     "url": "https://www.ndtv.com/world-news/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-12510547#publisher=newsstand"
     }
    ]
   },
   {
-   "ueberschrift": "Erstmals eine Frau an der UN-Spitze – vorerst nur für zwei Monate",
+   "ueberschrift": "Explosionen in serbischer Rüstungsfabrik: Trump zweifelt an russischer Sabotage",
    "absaetze": [
-    "Die UN-Vollversammlung hat die Diplomatin Catherine Pollard aus Guyana als kommissarische Generalsekretärin der Vereinten Nationen bestätigt, inzwischen wurde sie vereidigt. Ab dem 1. Januar führt sie die Organisation für zwei Monate. Damit steht erstmals eine Frau an der Spitze der UN.",
-    "Notwendig wurde die Übergangslösung, weil sich der Sicherheitsrat nicht rechtzeitig auf einen Nachfolger von António Guterres einigen konnte. Wer die Vereinten Nationen ab März 2027 führt, ist offen.",
-    "Die Afrikanische Union begrüßte die Ernennung als Durchbruch für Frauen in Führungspositionen. Indien unterstützte Pollard ebenfalls, kritisierte aber offen, dass der Sicherheitsrat die Nachfolge nicht fristgerecht geregelt hat."
+    "Nach den tödlichen Explosionen im Sprengstoffwerk Prva Iskra bei Belgrad Anfang des Monats wird über die Urheberschaft gestritten. US-Medien berichten, amerikanische und verbündete Geheimdienste hätten Hinweise auf russische Sabotage gefunden. Präsident Trump stellte das öffentlich infrage und fragte, warum es Russland gewesen sein sollte; man werde die Ursache herausfinden.",
+    "Auch in Serbien selbst stößt die These auf Widerstand. Radomir Saičić, Favorit bei der anstehenden Präsidentenwahl, nannte Spekulationen über eine russische Schuld unverantwortlich und oberflächlich und warnte vor Schäden für die Beziehungen zu Moskau.",
+    "Der Fall ist politisch heikel: Serbien strebt in die EU, pflegt aber traditionell enge Beziehungen zu Russland. Sollte sich der Sabotageverdacht erhärten, würde er in die Reihe mutmaßlicher russischer Anschläge auf europäische Infrastruktur passen – und Belgrad vor eine schwierige Positionierung stellen."
    ],
-   "perspektiven": "Während die Afrikanische Union und indonesische Medien den historischen Aspekt hervorheben, betonen Indien und die South China Morning Post die Blockade im Sicherheitsrat.",
+   "perspektiven": "Die russische Agentur Interfax meldet knapp, Trump habe eine Beteiligung Russlands nicht bestätigt; das Exilmedium Meduza betont dagegen, dass Trump damit den eigenen Geheimdiensten widerspreche.",
    "quellen": [
     {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391"
     },
     {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/de/un-bestätigen-catherine-pollard-als-übergangschefin/a-80291294?maca=de-rss-de-all-1119-xml-mrss"
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/serbien-praesidentschaftskandidat-radomir-saicic-warnt-nach-explosion-in-sprengstoffwerk-nahe-belgrad-vor-vorwuerfen-gegen-russland-a-add44133-81be-4ab3-84f9-0c650d062142#ref=rss"
     },
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece"
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/25/why-would-it-be-russia-trump-questions-moscow-s-involvement-in-deadly-serbia-factory-explosions-despite-u-s-intelligence-pointing-to-russian-sabotage"
     },
     {
-     "name": "Infobae (EFE)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/24/la-ua-aplaude-que-pollard-rompa-el-techo-de-cristal-para-el-liderazgo-femenino-de-la-onu/"
+     "name": "Interfax",
+     "url": "https://www.interfax.ru/world/1138824"
     }
    ]
   }
@@ -183,46 +190,42 @@
    "rubrik": "Deutschland",
    "meldungen": [
     {
-     "ueberschrift": "Richterbund kritisiert Personalie im AfD-geführten Justizministerium",
-     "text": "Sachsen-Anhalts neuer Justizminister Brämer (AfD) hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Der Richterbund spricht von einem Alarmsignal und hält notfalls Schritte der Bundesregierung für nötig.",
+     "ueberschrift": "Steinmeier wirbt für Dankbarkeit",
+     "text": "Bundespräsident Frank-Walter Steinmeier hat in seiner Weihnachtsansprache zu mehr Dankbarkeit aufgerufen.",
      "quellen": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
+       "url": "https://www.tagesschau.de/video/video-1706906.html"
       }
      ]
     },
     {
-     "ueberschrift": "Steinmeier würdigt Vielfalt der Gesellschaft",
-     "text": "In seiner Weihnachtsansprache hebt Bundespräsident Steinmeier die Vielfalt der Gesellschaft hervor. Auch die großen Kirchen wandten sich an Heiligabend gegen Hass und Spaltung.",
+     "ueberschrift": "Digitalminister rät wegen KI zu Handwerk und Pflege",
+     "text": "Karsten Wildberger erwartet, dass künstliche Intelligenz den Arbeitsmarkt stark verändert. Jungen Menschen empfiehlt er Handwerk, Pflege oder kreative Berufe.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706638.html"
-      },
-      {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/video/heute-nachrichten/kirchen-gegen-hass-spaltung-video-100.html"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html"
       }
      ]
     },
     {
-     "ueberschrift": "Vorsorglich verweigern: Andrang bei Beratungsstellen",
-     "text": "Viele junge Männer lassen sich beraten, wie sie den Kriegsdienst aus Gewissensgründen verweigern können – für den Fall, dass die bisherige Freiwilligkeit bei der Bundeswehr endet.",
+     "ueberschrift": "DIHK gegen Vergesellschaftung von Wohnungen",
+     "text": "Die Industrie- und Handelskammern halten Enteignungen nicht für ein Mittel gegen Wohnungsnot. Sie drängen auf ein Bundesgesetz mit höheren Hürden, weil die Berliner Pläne Investoren abschreckten.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/bundeswehr-viele-junge-maenner-wollen-vorsorglich-den-kriegsdienst-verweigern-wie-das-geht-a-41368635-91a8-4c2d-ad06-3de7a1644c38#ref=rss"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/wirtschaft/DIHK-haelt-nichts-von-Vergesellschaftungen-id31679395.html"
       }
      ]
     },
     {
-     "ueberschrift": "Seit fünf Wochen am Münchner Flughafen",
-     "text": "Eine Syrerin und ihre vierjährige Tochter sitzen am Flughafen München fest, weil sie nicht zum Vater nach Deutschland einreisen durften. Ein UN-Gremium fordert, die Abschiebung vorerst auszusetzen.",
+     "ueberschrift": "Melnyk greift AfD scharf an",
+     "text": "Der ukrainische UN-Botschafter Andrij Melnyk bezeichnet die AfD als verlängerten Arm Moskaus und warnt vor einem Machtgewinn der Partei.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/panorama/muenchen-mutter-und-vierjaehrige-tochter-sitzen-seit-rund-fuenf-wochen-am-flughafen-fest-a-596ab4d9-6922-442f-b166-25c8cd1a6da2#ref=rss"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Melnyk-AfD-wuerde-Putins-Truppen-in-Berlin-mit-Blumen-empfangen-id31679277.html"
       }
      ]
     }
@@ -232,50 +235,50 @@
    "rubrik": "Politik international",
    "meldungen": [
     {
-     "ueberschrift": "Trump will über Militäraktion gegen Kuba entscheiden",
-     "text": "US-Präsident Trump sagte, seine Regierung werde „in den kommenden Wochen“ entscheiden, ob sie militärisch gegen Kuba vorgeht. Washington erhöht seit Längerem den Druck auf die kommunistisch regierte Insel.",
+     "ueberschrift": "Bangladesch in Alarmbereitschaft vor Hasinas Rückkehr",
+     "text": "Die gestürzte Ex-Regierungschefin Sheikh Hasina will nach Angaben ihrer Awami-Liga am Montag, 28. Dezember, aus Indien zurückkehren. Sie wurde in Abwesenheit zum Tode verurteilt; die Behörden verschärfen die Sicherheitsvorkehrungen.",
      "quellen": [
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
-      },
       {
        "name": "NDTV",
-       "url": "https://www.ndtv.com/world-news/trump-says-hell-decide-on-cuba-military-action-in-next-couple-of-weeks-12510436#publisher=newsstand"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "USA schließen Kanadas Militär von Übungen aus",
-     "text": "Die Beziehungen zwischen Washington und Ottawa bleiben angespannt: Die USA haben kanadische Streitkräfte von zwei Militärübungen ausgeschlossen. Die Zusammenarbeit bei der Aufklärung sei aber nicht gefährdet.",
-     "quellen": [
-      {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus-a-a616e2bb-daf6-4496-831c-f155267e53a8#ref=rss"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Hisbollah pausiert Proteste über Weihnachten",
-     "text": "Im Libanon setzt die Hisbollah ihre Straßenproteste gegen die Regierung im Streit um ihre Entwaffnung für die Feiertage aus. In Beirut wurde ein zuvor in Brand gesteckter Weihnachtsbaum auf dem Märtyrerplatz ersetzt.",
-     "quellen": [
-      {
-       "name": "Anadolu Ajansı",
-       "url": "https://www.aa.com.tr/en/middle-east/hezbollah-suspends-street-protests-in-lebanon-for-christmas-holiday/4169744"
+       "url": "https://www.ndtv.com/world-news/bangladesh-tightens-security-ahead-of-ousted-pm-hasinas-new-return-date-12513495#publisher=newsstand"
       },
       {
-       "name": "Fox News",
-       "url": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff"
+       "name": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261225-bangladesh-sous-tension-avant-retour-samedi-ex-premi%C3%A8re-ministre-sheikh-hasina-condamn%C3%A9e-mort-contumace"
       }
      ]
     },
     {
-     "ueberschrift": "Britischer Premier bekräftigt Haltung zu den Falklandinseln",
-     "text": "In einer Weihnachtsbotschaft an die Bewohner der Falklandinseln betonte Premierminister Andy Burnham deren Selbstbestimmungsrecht: Die Inseln blieben britisch, solange sie es wünschten. Argentinien beansprucht die Inseln als Malwinen.",
+     "ueberschrift": "Israel: Eisenkot sucht Austausch mit Netanjahu",
+     "text": "Der neue Ministerpräsident Gadi Eisenkot will sich regelmäßig mit Oppositionsführer Benjamin Netanjahu treffen. Netanjahu spricht der Regierung die Legitimität ab.",
      "quellen": [
       {
-       "name": "Clarín",
-       "url": "https://www.clarin.com/politica/mensaje-navidad-primer-ministro-andy-burnham-reivindico-autodeterminacion-islenos-malvinas-islas-seguiran-britanicas-tiempo-ustedes-quieran_0_QTSrYPgcCw.html"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "EU blickt sorgenvoll auf das Wahljahr 2027",
+     "text": "In Frankreich, Italien und Polen wird 2027 gewählt. In Brüssel rechnet man damit, dass EU-kritische Kräfte gestärkt werden könnten.",
+     "quellen": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Libyen öffnet Flughafen Tripolis wieder",
+     "text": "Der internationale Flughafen der Hauptstadt ist nach rund zwölf Jahren Schließung wieder in Betrieb. Er war 2014 in den Kämpfen nach Gaddafis Sturz zerstört worden; bislang fliegen ihn nur wenige Airlines an.",
+     "quellen": [
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/libyens-hauptstadt-flughafen-nach-einem-jahrzehnt-wieder-offen/a-80294327?maca=de-rss-de-all-1119-xml-mrss"
+      },
+      {
+       "name": "Africanews",
+       "url": "http://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/"
       }
      ]
     }
@@ -285,36 +288,36 @@
    "rubrik": "Konflikte & Krieg",
    "meldungen": [
     {
-     "ueberschrift": "Huthis greifen Saudi-Arabien an",
-     "text": "Die saudisch geführte Koalition fing nach eigenen Angaben eine ballistische Rakete und vier Drohnen der jemenitischen Huthis ab, die auf den Osten des Landes zielten. Die Huthis selbst behaupten, unter anderem eine Raffinerie in Riad getroffen zu haben.",
+     "ueberschrift": "Russland ehrt nordkoreanische Soldaten mit Denkmal",
+     "text": "In Russland wurde ein Denkmal enthüllt, das an den Einsatz nordkoreanischer Truppen im Krieg gegen die Ukraine erinnert.",
      "quellen": [
       {
-       "name": "Saudi Gazette",
-       "url": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia"
+       "name": "The Korea Herald",
+       "url": "https://www.koreaherald.com/article/10980293"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Moskau verhängt Einreiseverbote gegen japanische Manager",
+     "text": "Russland hat 16 Führungskräfte japanischer Unternehmen wegen deren Unterstützung für die Ukraine mit Einreisesperren belegt.",
+     "quellen": [
+      {
+       "name": "The Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/russia-entry-bans-japanese-executives/"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Bethlehem feiert mit vorsichtiger Hoffnung",
+     "text": "Tausende kamen zu Weihnachten auf den Krippenplatz im besetzten Westjordanland – trotz israelischer Einschränkungen und mit der Hoffnung auf eine bessere Nachkriegszeit.",
+     "quellen": [
+      {
+       "name": "The Mainichi",
+       "url": "https://mainichi.jp/english/articles/20261225/p2g/00m/0in/018000c"
       },
       {
-       "name": "ANSA",
-       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_688ef0fe-b571-42a7-a483-7aff5f2d9c77.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Dutzende Tote bei Gewalt im Südsudan",
-     "text": "Bei Zusammenstößen zwischen Gemeinschaften im Südsudan sind mindestens 60 Menschen getötet und 43 verletzt worden.",
-     "quellen": [
-      {
-       "name": "Infobae",
-       "url": "https://www.infobae.com/america/agencias/2026/12/24/al-menos-60-muertos-y-43-heridos-en-un-enfrentamiento-intercomunitario-en-sudan-del-sur/"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Luftalarm auf britischer Basis in Zypern",
-     "text": "Wegen eines sich nähernden Flugobjekts wurde auf dem britischen Stützpunkt Akrotiri Alarm ausgelöst und die Bevölkerung per SMS gewarnt. Inzwischen gab die Regierung Entwarnung.",
-     "quellen": [
-      {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/politik/Luftalarm-auf-britischem-Zypern-Stuetzpunkt-Akrotiri-id31678102.html"
+       "name": "Tempo",
+       "url": "https://en.tempo.co/read/2126337/how-palestinians-mark-christmas-in-bethlehem-amid-hardship"
       }
      ]
     }
@@ -324,69 +327,32 @@
    "rubrik": "Wirtschaft & Finanzen",
    "meldungen": [
     {
-     "ueberschrift": "Einzelhandel enttäuscht vom Weihnachtsgeschäft",
-     "text": "Viele deutsche Händler ziehen eine schwache Bilanz des diesjährigen Weihnachtsgeschäfts; die Tagesschau spricht von einem schleppenden Verlauf.",
+     "ueberschrift": "Crowdfunding für Deutschlands ältestes Industrieunternehmen",
+     "text": "Die Hüttenwerke Königsbronn, seit 661 Jahren in Betrieb, brauchen dringend Geld. Nun sollen Menschen aus der Region mit einer Schwarmfinanzierung helfen.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706634.html"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/deutschland/crowdfunding-huettenwerk-koenigsbronn-krise-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Großfusion in der Tabakbranche angestrebt",
-     "text": "Der Marlboro-Hersteller will den Mutterkonzern von Gauloises übernehmen – die Nummer zwei der Branche die Nummer fünf. Das Zielunternehmen hatte die Offerte zuvor mehrfach abgelehnt.",
+     "ueberschrift": "Hongkongs Gastronomie erwartet Festtagsumsatz",
+     "text": "Restaurants in Hongkong sollen an Heiligabend und Weihnachten zusammen rund 670 Millionen HK-Dollar umsetzen, trotz Kälteeinbruchs.",
+     "quellen": [
+      {
+       "name": "South China Morning Post",
+       "url": "https://www.scmp.com/news/hong-kong/society/article/3379364/hong-kongs-catering-sector-set-earn-hk670m-over-christmas-eve-christmas-day"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Abnehmspritzen verändern das Essverhalten",
+     "text": "Der Spiegel plädiert für eine neue Debatte über Mittel wie Ozempic, deren Verbreitung wirtschaftliche und soziale Folgen habe.",
      "quellen": [
       {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46#ref=rss"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Singapur klagt Firma im Nvidia-Chip-Skandal an",
-     "text": "Die Staatsanwaltschaft in Singapur will den Rechenzentrumsbetreiber Megaspeed wegen des Umgangs mit kriminellen Erlösen anklagen. Das Unternehmen steht im Zentrum von Vorwürfen, Nvidia-Chips nach China umgeleitet zu haben.",
-     "quellen": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/24/singapour-la-societe-megaspeed-bientot-inculpee-pour-detournement-de-puces-nvidia-vers-la-chine_6825054_3210.html"
-      },
-      {
-       "name": "Daily Sabah",
-       "url": "https://www.dailysabah.com/business/economy/singapore-set-to-charge-megaspeed-after-nvidia-chips-scandal"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "rubrik": "Wissenschaft & Technik",
-   "meldungen": [
-    {
-     "ueberschrift": "Notfall-Außeneinsatz an der ISS",
-     "text": "Zwei Astronauten stiegen an Heiligabend aus, um eine ausgefallene Pumpe des äußeren Kühlkreislaufs der Raumstation zu ersetzen. Ein festsitzender Schlauch erschwerte die Arbeit; laut NASA ließ sich die defekte Einheit zunächst nicht ausbauen. Beteiligt war der Kanadier Joshua Kutryk bei seinem dritten Außeneinsatz.",
-     "quellen": [
-      {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/sci-tech/article/astronauts-grapple-with-stuck-hose-during-spacewalk-to-fix-station-cooling-system-failure/"
-      },
-      {
-       "name": "CBC News",
-       "url": "https://www.cbc.ca/news/science/canadian-astronaut-spacewalk-9.7474107?cmp=rss"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Größter Supermond des Jahres",
-     "text": "Der letzte und größte Supermond von 2026 erhellte zu Heiligabend weltweit den Himmel – nach brasilianischen Angaben der größte seit 2019.",
-     "quellen": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "G1 (Globo)",
-       "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/24/maior-superlua-desde-2019-ilumina-o-ceu-de-bh-na-vespera-de-natal-fenomeno-podera-se-repetir-em-2034.ghtml"
+       "url": "https://www.spiegel.de/gesundheit/ernaehrung/ozempic-veraendert-ernaehrungsgewohnheiten-mit-wirtschaftlichen-und-sozialen-folgen-a-4e62d0af-1c4b-421a-841b-f933b913897f#ref=rss"
       }
      ]
     }
@@ -396,54 +362,46 @@
    "rubrik": "Unwetter & Klima",
    "meldungen": [
     {
-     "ueberschrift": "Mindestens 115 Tote nach Fluten in Kinshasa",
-     "text": "Heftige Regenfälle und Erdrutsche haben die kongolesische Hauptstadt verwüstet, Tausende Haushalte sind betroffen. Die Behörden warnen vor Cholera.",
-     "quellen": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
-      },
-      {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/demokratische-republik-kongo-mindestens-115-tote-nach-ueberschwemmungen-in-kinshasa-a-66fc7987-4cc2-4318-b0e7-d1aec99c0057#ref=rss"
-      }
-     ]
-    },
-    {
      "ueberschrift": "Wintersturm legt US-Reiseverkehr lahm",
-     "text": "Schnee im Nordwesten und Mittleren Westen, Starkregen im Osten: Ein tödlicher Sturm sorgte für Chaos an Flughäfen. Mehr als 254.000 Haushalte und Betriebe waren zeitweise ohne Strom, New Jersey rief vorsorglich den Notstand aus.",
+     "text": "Ein Sturm vom Nordosten bis ins westliche New York brachte Schnee und Überflutungen. Hunderttausende waren zeitweise ohne Strom, Hunderte Flüge fielen aus, Tausende verspäteten sich.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr-a-395fd4e6-6d54-4b5c-8cee-3de6c13b664d#ref=rss"
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
       },
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html"
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400"
       }
      ]
     },
     {
-     "ueberschrift": "El Niño: Fluten in Südamerika, Rettung in Bolivien",
-     "text": "In mehreren Ländern Südamerikas gibt es zahlreiche Tote durch Überschwemmungen, Paraguay rief den Notstand aus. In Bolivien wurden 26 in einer überfluteten Goldmine eingeschlossene Bergleute gerettet, ein Kumpel starb.",
+     "ueberschrift": "Schlammlawine in Peru: Zahl der Toten steigt auf 73",
+     "text": "In den peruanischen Anden werden nach dem Unglück noch rund 60 Menschen vermisst. Starke Regenfälle erschweren die Suche.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/panorama/Opferzahl-nach-Schlammlawine-in-Peru-steigt-auf-70-id31679321.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Österreich: Meterhoher Neuschnee, Orte abgeschnitten",
+     "text": "Bis zu einem Meter Neuschnee und hohe Lawinengefahr machen einige Orte mit dem Auto unerreichbar. Am Dachstein wurden zwei verschüttete Skifahrer gerettet.",
      "quellen": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html"
-      },
+       "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Stürmisches Fest in Südostaustralien",
+     "text": "Starker Wind, gefährliche Brandung und Überflutungen prägten Weihnachten in Sydney und Umgebung; Behörden warnten vor den Stränden.",
+     "quellen": [
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Nasse Weihnachten in Deutschland",
-     "text": "Statt Schnee bringt das Fest vielerorts Regen; am Alpenrand ist mit ergiebigen Niederschlägen und Unwettern zu rechnen.",
-     "quellen": [
-      {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich-a-27c1425d-5ca2-4621-8558-c637a46c6f39#ref=rss"
+       "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather"
       }
      ]
     }
@@ -453,26 +411,22 @@
    "rubrik": "Justiz & Kriminalität",
    "meldungen": [
     {
-     "ueberschrift": "Südkoreas „Scheidung des Jahrhunderts“ beendet",
-     "text": "Nach neun Jahren Rechtsstreit wies der Oberste Gerichtshof die Berufung von SK-Chef Chey Tae-won zurück. Er muss seiner Ex-Frau rund 706 Millionen US-Dollar zahlen.",
+     "ueberschrift": "Fußfessel-Alarm nahe Berliner Weihnachtsmarkt",
+     "text": "Eine islamistische Gefährderin soll sich einem Weihnachtsmarkt am Potsdamer Platz genähert haben. Die Polizei traf sie in einem Kino an und überprüft den Fall.",
      "quellen": [
       {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "South China Morning Post",
-       "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Islamistin-soll-sich-Berliner-Weihnachtsmarkt-genaehert-haben-id31679407.html"
       }
      ]
     },
     {
-     "ueberschrift": "Großbrand in Kapstadt",
-     "text": "Ein Feuer in der informellen Siedlung Joe Slovo hat Hunderte Hütten zerstört und Familien kurz vor Weihnachten obdachlos gemacht.",
+     "ueberschrift": "Indonesien verkürzt Strafen für 16.236 Häftlinge",
+     "text": "Zu Weihnachten gewährte Indonesien mehr als 16.000 Gefangenen Strafnachlässe, meldet die staatliche Agentur Antara.",
      "quellen": [
       {
-       "name": "Africanews",
-       "url": "http://www.africanews.com/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas/"
+       "name": "ANTARA",
+       "url": "https://en.antaranews.com/news/451427/indonesia-grants-sentence-cuts-to-16236-inmates-for-christmas"
       }
      ]
     }
@@ -482,36 +436,30 @@
    "rubrik": "Sport",
    "meldungen": [
     {
-     "ueberschrift": "Ronaldo nähert sich der 1000-Tore-Marke",
-     "text": "Mit einem Elfmetertor beim Sieg im saudischen Supercup-Finale holte Cristiano Ronaldo mit Al-Nassr seinen 38. Titel. Dem 41-Jährigen fehlen laut France 24 nur noch acht Treffer bis zu 1000 Karrieretoren.",
+     "ueberschrift": "Wembanyama glänzt am NBA-Weihnachtstag",
+     "text": "Victor Wembanyama erzielte 41 Punkte und 13 Rebounds beim Sieg der San Antonio Spurs bei den New York Knicks. Die Spurs haben mit 27:6 die beste Bilanz der Liga.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/sport/fussball/cristiano-ronaldo-supercup-sieg-in-saudi-arabien-jagd-auf-1000-tore-rekord-a-d7525c2f-4b42-4ca1-90fe-b5c894a1a335#ref=rss"
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/outkick-sports/san-antonio-spurs-push-nba-best-record-27-6-christmas-day-win-new-york-knicks"
       },
       {
        "name": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261224-cristiano-ronaldo-encore-un-peu-plus-pr%C3%A8s-des-1-000-buts-en-carri%C3%A8re"
+       "url": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks"
       }
      ]
     },
     {
-     "ueberschrift": "Boris Herrmann startet bald ins nächste Rennen",
-     "text": "Kaum zurück von einem erfolgreichen Solo-Rennen, geht Deutschlands bekanntester Hochseesegler im Januar mit der „Malizia“ ins Teamrennen.",
+     "ueberschrift": "Südafrikas Rekordsprinter Munyai mit 28 gestorben",
+     "text": "Clarence Munyai, Landesrekordhalter über 200 Meter, ist an Heiligabend gestorben. Zuletzt war er bei den umstrittenen Enhanced Games angetreten.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/sport/Die-Welt-ist-nicht-genug-fuer-Ozean-Gigant-Boris-Herrmann-id31677493.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Schumachers Bugatti wird versteigert",
-     "text": "Ein gelber Bugatti aus Michael Schumachers erstem Weltmeisterjahr kommt unter den Hammer; erwartet wird ein zweistelliger Millionenbetrag.",
-     "quellen": [
+       "name": "ABC News (Australien)",
+       "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544"
+      },
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/sport/Ehemaliger-Sportwagen-von-Michael-Schumacher-wird-versteigert-id31678148.html"
+       "url": "https://www.n-tv.de/sport/Suedafrikas-Rekordsprinter-stirbt-an-Heiligabend-id31679067.html"
       }
      ]
     }
@@ -521,22 +469,26 @@
    "rubrik": "Kultur",
    "meldungen": [
     {
-     "ueberschrift": "Kiew ersetzt Tschaikowskys Nussknacker",
-     "text": "Die Kiewer Oper zeigt zu Weihnachten ein ukrainisches Ballett – laut Le Figaro, um die Erinnerung an den als zu russisch empfundenen Tschaikowsky zu verdrängen.",
+     "ueberschrift": "„Harry Potter“ startet als Serie",
+     "text": "HBO hat zu Weihnachten die ersten beiden Folgen der Neuverfilmung veröffentlicht. Erste Kritiken schwanken zwischen Begeisterung und Skepsis gegenüber dem Vergleich mit den Filmen.",
      "quellen": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/musique/a-l-opera-de-kiev-un-ballet-de-noel-ukrainien-pour-effacer-le-souvenir-du-trop-russe-tchaikovski-20261224"
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2026/12/25/sur-hbo-max-harry-potter-s-offre-un-retour-aux-sources_6825283_3246.html"
       }
      ]
     },
     {
-     "ueberschrift": "Ältere Klassiker dominieren die Weihnachtscharts",
-     "text": "Forscher des ifo-Instituts haben die deutschen Weihnachtscharts ausgewertet: Vor allem alte Klassiker landen auf der Playlist, ein Song bringt seiner Sängerin jedes Jahr Millionen.",
+     "ueberschrift": "Saudi-Arabiens Musikboom",
+     "text": "Mit Milliarden fördert das Königreich Pop, Indie und Hip-Hop. Die Deutsche Welle fragt, wem der Erfolg nützt – den Musikern oder der autoritären Führung.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/leute/ifo-Institut-Das-ist-Deutschlands-beliebtester-Weihnachtssong-id31671345.html"
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-all-1119-xml-mrss"
       }
      ]
     }
@@ -546,32 +498,36 @@
    "rubrik": "Panorama",
    "meldungen": [
     {
-     "ueberschrift": "Heiligabend im Hofbräuhaus",
-     "text": "Rund 600 wohnungslose Menschen feierten in München gemeinsam Heiligabend im Hofbräuhaus.",
-     "quellen": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706642.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Das US-Militär verfolgt den Weihnachtsmann",
-     "text": "Der traditionelle „Santa Tracker“ des Kommandos Norad zeigte Kindern weltweit wieder, wo der Weihnachtsmann gerade unterwegs ist.",
+     "ueberschrift": "19 Tote bei Gedränge in Nigeria",
+     "text": "In Calabar starben bei einer Weihnachts-Wohltätigkeitsaktion mindestens 19 Menschen, darunter 15 Frauen. Auslöser war offenbar ein falsches Gerücht über eine Reisverteilung.",
      "quellen": [
       {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar-a-53067efb-64cc-4b29-a582-3d2e3b91f844#ref=rss"
+       "url": "https://www.spiegel.de/ausland/19-tote-bei-gedraenge-in-nigeria-a-3bbed608-3b1d-4579-ab40-e76bc9a1d658#ref=rss"
+      },
+      {
+       "name": "Times of India",
+       "url": "https://timesofindia.indiatimes.com/world/rest-of-world/19-killed-12-injured-in-nigeria-crowd-crush-over-false-christmas-rice-distribution-information/articleshow/137042606.cms"
       }
      ]
     },
     {
-     "ueberschrift": "Weihnachtsgrüße an Seeleute",
-     "text": "Der NDR schickte mit der Sendung „Gruß an Bord“ wieder Weihnachtspost von Angehörigen an Seeleute in aller Welt.",
+     "ueberschrift": "Dem Navi gefolgt: Auto versinkt im Geiseltalsee",
+     "text": "In Sachsen-Anhalt fuhr eine Frau nach eigenen Angaben ihrem Navigationsgerät folgend in einen See. Ihr Vater starb, ihre Mutter musste wiederbelebt werden.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706646.html"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/panorama/justiz/geiseltalsee-auto-landet-im-see-ein-toter-zwei-verletzte-in-sachsen-anhalt-a-3a32b21d-09ab-4325-83c9-b34e5eb647e3#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Lotto-Glück für Michelin-Arbeiter",
+     "text": "Beschäftigte des Michelin-Werks im spanischen Burgos haben bei der Weihnachtslotterie gemeinsam rund 580 Millionen Euro gewonnen.",
+     "quellen": [
+      {
+       "name": "Rai News",
+       "url": "https://www.rainews.it/articoli/2026/12/natale-da-sogno-per-gli-operai-della-michelin-in-spagna-a-burgos-vincono-580-milioni-alla-lotteria-9b9d7897-410a-4277-b869-a19dc673fea7.html"
       }
      ]
     }
@@ -579,13 +535,13 @@
   }
  ],
  "geschichte": {
-  "jahr": 1990,
-  "titel": "Weihnachten 1990: Der erste Browser spricht mit dem ersten Webserver",
-  "text": "Während die meisten Menschen am 25. Dezember 1990 Weihnachten feierten, geschah am Forschungszentrum CERN etwas Unscheinbares mit gewaltigen Folgen: Ein Programm namens WorldWideWeb nahm über das Internet erstmals Kontakt mit einem Webserver auf. Es war der erste Webbrowser der Welt. Damit arbeiteten zum ersten Mal die beiden Bausteine zusammen, auf denen das Web bis heute beruht: ein Programm, das Seiten abruft, und ein Server, der sie bereitstellt.\n\nEntwickelt hatte ihn Tim Berners-Lee am CERN im Herbst desselben Jahres. Er schrieb das Programm in der Sprache Objective-C auf einem Rechner mit dem Betriebssystem NeXTStep. Weil der Name des Programms leicht mit dem gesamten World Wide Web verwechselt wurde, taufte man es später in Nexus um.\n\nAus diesem stillen Feiertagsexperiment ist die Infrastruktur geworden, über die heute Nachrichten, Einkäufe, Behördengänge und Gespräche laufen. Jeder Klick in einem modernen Browser – auch auf dieses Briefing – geht auf die Idee zurück, Dokumente über Links miteinander zu verknüpfen und über das Netz abrufbar zu machen. Was vor 36 Jahren auf einem einzelnen Rechner begann, nutzen inzwischen Milliarden Menschen täglich.",
-  "bild": "https://upload.wikimedia.org/wikipedia/commons/6/66/WorldWideWeb.1.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "jahr": 1898,
+  "titel": "Das Element, das im Dunkeln leuchtete: Die Curies präsentieren das Radium",
+  "text": "Am 26. Dezember 1898 machten Marie und Pierre Curie zusammen mit dem Chemiker Gustave Bémont eine Entdeckung öffentlich, die die Physik umkrempeln sollte. In einem Beitrag für die Pariser Akademie der Wissenschaften beschrieben sie eine neue, stark strahlende Substanz aus Pechblende, einem uranhaltigen Mineral. Gefunden hatten sie sie nur fünf Tage zuvor. Ihre Proben strahlten rund 900-mal stärker als Uran – sie schlugen den Namen Radium vor.\n\nDen Weg dorthin hatte Marie Curie selbst gebahnt. Sie untersuchte die 1896 von Henri Becquerel entdeckte Strahlung von Uranverbindungen und prägte dafür das Wort „radioaktiv“. Wenige Monate vor dem Radium hatte das Paar bereits das Polonium entdeckt. Für ihre Forschung erhielt Marie Curie 1903 einen Anteil am Physik-Nobelpreis und 1911 den Chemie-Nobelpreis – als einzige Person mit Nobelpreisen in zwei Naturwissenschaften.\n\nDer Preis war hoch: Die Strahlung verursachte bei beiden Curies Verbrennungen und Strahlenkrankheit. Marie Curie starb 1934, vermutlich an den Folgen ihrer Strahlenbelastung. Ihre Laborhefte strahlen bis heute und lagern in Bleikisten. Zugleich legte ihre Entdeckung, dass Radium kranke Zellen schneller zerstört als gesunde, einen Grundstein für die Strahlentherapie gegen Krebs.",
+  "bild": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Marie_Curie_%28Nobel-Chem%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "quelle": {
-   "name": "Wikipedia: WorldWideWeb",
-   "url": "https://de.wikipedia.org/wiki/WorldWideWeb"
+   "name": "Wikipedia: Marie Curie",
+   "url": "https://de.wikipedia.org/wiki/Marie_Curie"
   }
  }
 }
