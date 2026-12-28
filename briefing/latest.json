@@ -1,186 +1,187 @@
 {
- "datum": "2026-12-27",
- "titel": "Waffenruhe vorbei, Spannung um Kuba",
- "einleitung": "Kaum ist die Weihnachtswaffenruhe vorbei, schlagen in Kiew wieder Raketen ein – und Russlands Luftraumverletzungen in Finnland und Polen halten die Nato in Atem. In der Karibik verdichten sich die Zeichen für eine mögliche US-Militäraktion gegen Kuba, in Israel eskalieren die Proteste gegen die neue Regierung. Dazu kommen schwere Krisen im Kongo und Extremwetter in Südamerika.",
- "lesezeit": 10,
- "basis": "2.452 Meldungen von 63 Sendern aus 19 Ländern sowie EU und Afrikanischer Union",
- "erstellt": "2026-12-27T06:14:11+01:00",
+ "datum": "2026-12-28",
+ "titel": "Kuba im Visier, Nahost unter Spannung",
+ "einleitung": "Die USA ziehen Tankflugzeuge und Kriegsschiffe rund um Kuba zusammen, während Kongress und Nachbarstaaten vor einem Militärschlag warnen. In Nahost zeigt Israels neue Regierung unter Gadi Eisenkot im Libanon Härte und kämpft zu Hause mit gewaltsamen Protesten von Netanjahu-Anhängern. Dazu ein politischer Umbruch in Serbien und ein US-Chipgesetz, das ohne Unterschrift des Präsidenten in Kraft tritt.",
+ "lesezeit": 11,
+ "basis": "2.452 Meldungen von 63 Sendern aus 22 Ländern und Regionen",
+ "erstellt": "2026-12-28T06:14:36+01:00",
  "top": [
   {
-   "ueberschrift": "Weihnachtswaffenruhe vorbei: Russland greift Kiew wieder an, Selenskyj warnt vor Großangriff",
+   "ueberschrift": "USA erhöhen militärischen Druck auf Kuba – Warnungen aus Kongress und Nachbarstaaten",
    "absaetze": [
-    "Die 48-stündige Waffenruhe zwischen Russland und der Ukraine über Weihnachten ist abgelaufen – und kaum eine Stunde später erschütterten wieder Explosionen die Hauptstadt. Bei russischen Raketenangriffen auf Kiew kam nach ukrainischen Angaben mindestens ein Mensch ums Leben, mindestens zwölf wurden verletzt. Landesweit setzte Russland in der Nacht laut ukrainischen Behörden ballistische Raketen und 73 Drohnen ein; mindestens fünf Menschen starben, rund 20 wurden verletzt. Auch in der Region Saporischschja wurden Zivilisten verletzt, darunter ein zwölfjähriges Kind.",
-    "Die Folgen für die Bevölkerung sind mitten im Winter gravierend: Nach den Angriffen waren in Kiew rund 3.000 Wohngebäude ohne Heizung. Schon während der Feuerpause hatte es nach Angaben der Deutschen Welle Verstöße gegeben, zumindest einige Regionen erlebten aber ein Fest ohne Angriffe.",
-    "Die Waffenruhe war die erste von insgesamt drei ausgehandelten Feiertagspausen. Präsident Selenskyj warnt nun, Russland bereite für die letzten Tage des Jahres einen massiven Angriff vor – noch vor der nächsten vereinbarten Feuerpause. Damit steht die Frage im Raum, ob die kurzen Pausen mehr sind als eine Atempause zwischen zwei Angriffswellen."
+    "Die Spannungen zwischen Washington und Havanna haben am Wochenende spürbar zugenommen. Die US-Streitkräfte haben rund 20 Tankflugzeuge nach Florida verlegt, Angaben einzelner Medien reichen von 19 bis mindestens 22 Maschinen. Bereits am Freitag hatten Passagiere eines Kreuzfahrtschiffs ein US-Kriegsschiff etwa zwölf Kilometer vor der kubanischen Küste entdeckt; das Pentagon spricht von Übungen in der Region. Präsident Donald Trump will nach Angaben der Deutschen Welle in den kommenden Wochen über ein militärisches Eingreifen entscheiden.",
+    "Trump selbst nährte die Spekulationen in einem Interview mit Fox News: Die USA hätten nun eine Gelegenheit, Kuba zu „befreien“. Er warf der Insel vor, Drohnen und Raketen zu bauen und zu stationieren, und zeigte sich darüber unzufrieden. Kubas Präsident Miguel Díaz-Canel wies jede Bedrohung der USA zurück, beanspruchte das Recht auf Selbstverteidigung und warnte, Kuba werde für jeden Angreifer zur „Hölle auf Erden“. Auf der Insel laufen nach Berichten Luftschutzübungen.",
+    "In den USA wächst der Widerstand gegen einen möglichen Einsatz ohne Parlament: Abgeordnete beider Parteien pochen auf ein Mitspracherecht des Kongresses, auch Republikaner warnen vor einem neuen Krieg. International bot die Karibik-Gemeinschaft CARICOM an, zwischen beiden Ländern zu vermitteln. Mexiko lehnt jede militärische Intervention ab und ruft zum Dialog auf, Südafrika verurteilte die Drohungen und mahnte Diplomatie an.",
+    "Die italienische Rai erinnerte an mehr als 60 Jahre Spannungen seit dem Kalten Krieg; der Corriere della Sera berichtet zudem von Uneinigkeit innerhalb der kubanischen Führung."
    ],
-   "perspektiven": "Westliche und lateinamerikanische Sender betonen die zeitliche Nähe des Angriffs zum Ende der Waffenruhe; die türkische, regierungsnahe Daily Sabah stellt die 3.000 Gebäude ohne Heizung in den Vordergrund. Le Monde ergänzt die Nachrichtenlage mit einer Reportage aus einem ukrainischen Nachtzug am Heiligabend.",
+   "perspektiven": "Fox News stellt Trumps Aussage von der Chance zur „Befreiung“ in den Vordergrund, während lateinamerikanische und südafrikanische Medien vor allem die Ablehnung einer Intervention betonen. Die regierungsnahe türkische Daily Sabah und Brasiliens G1 rücken Havannas Abwehrbereitschaft ins Zentrum.",
    "quellen": [
     {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
-    },
-    {
      "name": "Deutsche Welle",
-     "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-xml-mrss"
+     "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-xml-mrss"
     },
     {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html"
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/kuba-us-politiker-warnen-vor-moeglichem-militaereinsatz-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/world/article/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-the-us-and-cuba-escalate/"
+    },
+    {
+     "name": "tagesschau (FAQ)",
+     "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html"
     }
    ]
   },
   {
-   "ueberschrift": "Kuba-Krise spitzt sich zu: US-Kriegsschiff vor der Küste, Tankflugzeuge in Florida",
+   "ueberschrift": "Chip-Exportgesetz tritt ohne Trumps Unterschrift in Kraft",
    "absaetze": [
-    "Vor der Küste Kubas ist ein Kriegsschiff der US-Marine gesichtet worden, nach mexikanischen und italienischen Berichten rund zwölf Kilometer vom Ufer entfernt; Urlauber filmten es. Gleichzeitig landeten nach Angaben von n-tv binnen weniger Stunden rund 20 US-Tankflugzeuge auf Militärstützpunkten in Florida. Das Pentagon äußert sich nicht zu den Hintergründen.",
-    "Die Bewegungen nähren Spekulationen über einen Militäreinsatz. Präsident Trump hat einen Schlag gegen Kuba wiederholt angedeutet und will nach Angaben der Deutschen Welle in den kommenden Wochen darüber entscheiden; auf Nachfrage sagte er sinngemäß, man werde sehen, was passiert. Hintergrund ist der US-Angriff auf Venezuela im Januar, bei dem Präsident Maduro festgenommen wurde – seither droht Washington auch Havanna.",
-    "Kubas Präsident Díaz-Canel nannte einen möglichen Angriff ein Verbrechen gegen die Menschlichkeit; Havanna verstärkt seine Verteidigungsvorbereitungen. China warnte die USA vor einer Eskalation. Die Tagesschau weist zugleich darauf hin, dass viele Menschen auf der Insel ganz andere, alltägliche Sorgen haben."
+    "Das Gesetz zur Verschärfung der US-Exportkontrollen für Hochleistungs- und KI-Chips wird geltendes Recht – obwohl Präsident Trump es ablehnt. Er kündigte an, das vom Kongress beschlossene Gesetz nicht zu unterschreiben, aber auch kein Veto einzulegen. Nach US-Verfassungsrecht tritt es damit dennoch in Kraft. Zuvor hatte Trump noch erklärt, er wolle es unterzeichnen; die South China Morning Post spricht deshalb von einer Kehrtwende.",
+    "Seine Begründung: Trump hält das Gesetz für fehlgeleitet und laut Le Monde für „äußerst schädlich und gefährlich“, weil es die Beziehungen zu Peking schwer belasten könne. Nach einem Bericht der Japan Times soll er republikanische Abgeordnete gewarnt haben, eine Unterschrift könne einen Streit mit China auslösen, der bis zu einer Invasion Taiwans eskalieren könnte. China hat laut SPIEGEL bereits Gegenmaßnahmen angedroht.",
+    "Für die Weltwirtschaft ist das Gesetz relevant, weil fortgeschrittene Halbleiter die Grundlage für Künstliche Intelligenz sind und der Technologiewettlauf zwischen den USA und China maßgeblich über den Zugang zu diesen Chips ausgetragen wird. Ungewöhnlich ist, dass ein Präsident ein Gesetz öffentlich verwirft und es trotzdem passieren lässt."
    ],
-   "perspektiven": "La Repubblica berichtet, auf dem Schiff seien dieselben Hubschrauber stationiert, die beim Zugriff auf Maduro im Einsatz waren. Italiens öffentlich-rechtliche Rai stellt die Stimme aus Havanna in den Vordergrund, US-Sender wie NBC die Abwägungen im Weißen Haus.",
+   "perspektiven": "Die russische Agentur Interfax betont Trumps Weigerung zu unterschreiben, westliche Medien wie BBC und CBC heben hervor, dass das Gesetz dennoch gilt. Die Japan Times rückt die Taiwan-Frage in den Mittelpunkt.",
    "quellen": [
     {
      "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/kuba-krise-us-militaer-verlegt-offenbar-tankflugzeuge-nach-florida-a-58001b51-fdbc-4731-b2e9-c299f063a4d2"
+     "url": "https://www.spiegel.de/ausland/donald-trump-verzichtet-auf-veto-und-unterschrift-us-gesetz-zu-ki-chips-tritt-in-kraft-a-09a8aade-0795-42d5-b2d1-fa74eabf7a33#ref=rss"
     },
     {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-xml-mrss"
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/"
     },
     {
-     "name": "n-tv",
-     "url": "https://www.n-tv.de/politik/USA-ziehen-Tankflugzeuge-nahe-Kuba-zusammen-id31680540.html"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law"
     },
     {
-     "name": "Rai News",
-     "url": "https://www.rainews.it/video/2026/12/nave-militare-usa-al-largo-di-cuba-daz-canel-un-attacco-sarebbe-un-crimine-contro-lumanita-45c55568-ea55-4704-8bc3-cece034c99b1.html"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607"
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html"
     }
    ]
   },
   {
-   "ueberschrift": "Rakete über Finnland, Drohne in Polen: Russische Luftraumverletzungen alarmieren die Nato",
+   "ueberschrift": "Israel tötet Hisbollah-Generalstabschef und bombardiert den Ostlibanon",
    "absaetze": [
-    "Gleich zwei Nato-Staaten melden neue Zwischenfälle. Finnland hatte vor wenigen Tagen ein Flugobjekt abgeschossen, das nach Einschätzung Helsinkis höchstwahrscheinlich ein russischer Marschflugkörper war – laut finnischen Behörden auf Kurs in Richtung eines Munitionslagers. Nun meldet Finnland einen weiteren Verstoß: Ein russisches Militärflugzeug soll in den Luftraum eingedrungen sein.",
-    "In Polen drang nach Angaben der Armee eine Drohne rund 20 Kilometer weit in den Luftraum ein und stürzte bei Hrubieszów im Südosten nahe der ukrainischen Grenze ab. Regierungschef Tusk sprach von einer wahrscheinlich russischen Drohne; das polnische Militär geht davon aus, dass sie eher unabsichtlich vom Kurs abkam.",
-    "Die Vorfälle reihen sich in eine Serie von Luftraumverletzungen ein, zu der laut n-tv auch Rumänien gehört. Finnland schließt nach eigenen Worten kein Szenario aus, die US-Botschaft lobte die Entschlossenheit des Landes. Für das Bündnis stellt sich die Frage, wie es auf wiederholte Grenzverletzungen reagiert, ohne selbst zu eskalieren."
+    "Israel hat bei einem Luftangriff nahe Beirut den Generalstabschef der Hisbollah-Miliz getötet; die Hisbollah bestätigte den Tod ihres Kommandeurs Abu Issa. Es ist der erste derartige Schlag seit Monaten und der erste unter dem neuen Ministerpräsidenten Gadi Eisenkot. Laut Deutscher Welle hatte Israel seit der Waffenruhe im Juni kein Ziel mehr so nahe an der libanesischen Hauptstadt angegriffen. Nach libanesischen Angaben starben bei dem Angriff drei Menschen.",
+    "Einen Tag später flog die israelische Luftwaffe eine Serie von Angriffen auf das Bekaa-Tal im Osten des Landes. Eisenkot sprach von der Neutralisierung unmittelbarer Bedrohungen und kündigte weitere Einsätze an; Israel drohte, „ohne Gnade“ zuzuschlagen. Die Hisbollah warnte vor „gefährlichen Folgen“. In Beirut nahm eine große Menschenmenge an der Beerdigung teil. Le Figaro berichtet, die Hisbollah habe zudem eine Blockade des Beiruter Flughafens aufgehoben.",
+    "Die Angriffe zeigen, dass der Regierungswechsel in Israel an der harten Linie gegenüber der Hisbollah wenig geändert hat – so formuliert es auch die italienische Rai. Damit wächst die Sorge, dass die seit Juni geltende Waffenruhe im Libanon zerbrechen könnte."
    ],
-   "perspektiven": "La Repubblica zitiert EU- und Nato-Vertreter, die von einem vorsätzlichen Akt zur Destabilisierung Europas sprechen; das polnische Militär wählt mit der Annahme eines Irrläufers einen deutlich vorsichtigeren Ton. Die staatliche türkische Agentur Anadolu hebt die Rückendeckung der USA hervor.",
+   "perspektiven": "Die russische Agentur Interfax meldet, US-Präsident Trump habe den Angriff vorab gebilligt; diese Darstellung findet sich in den übrigen Quellen nicht. Die staatliche türkische Agentur Anadolu berichtet zusätzlich von Explosionen in einer Beiruter Hisbollah-Hochburg, von denen Israels Armee nichts wissen will.",
    "quellen": [
     {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+    },
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948"
+    },
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/node/5357290"
+    },
+    {
+     "name": "Interfax",
+     "url": "https://www.interfax.ru/world/1139261"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Gewaltsame Proteste von Netanjahu-Anhängern gegen Israels neue Regierung",
+   "absaetze": [
+    "In Tel Aviv ist eine Kundgebung gegen die neue Regierung von Ministerpräsident Gadi Eisenkot erneut in Gewalt umgeschlagen. Laut ZDF wurden am Samstagabend mehr als 120 Menschen verletzt, darunter über 30 Polizisten; die Polizei meldete rund 100 Festnahmen. Hunderte Demonstranten durchbrachen laut BBC Absperrungen und gelangten auf die wichtigste Stadtautobahn, die Polizei setzte Blendgranaten und berittene Einheiten ein. Die Angaben zur Zahl der Verletzten gehen in den Medien auseinander.",
+    "Zu den Protesten hatte Ex-Premier Benjamin Netanjahu aufgerufen. Er kündigte an, die Demonstrationen bis zum Sturz der Regierung fortzusetzen. Eisenkot versprach ein entschiedenes Vorgehen gegen Gewalttäter und ordnete eine Arbeitsgruppe unter Vizepremier Yoram Cohen an. Laut Interfax schlug der Koalitionschef Roy Volkman dagegen vor, Netanjahu solle der Regierung beitreten.",
+    "Hintergrund ist das Ende einer fast zwei Jahrzehnte währenden Ära: Eisenkots Regierung hatte im Dezember eine Vertrauensabstimmung in der Knesset gewonnen. Die Ausschreitungen zeigen, wie tief die politische Spaltung im Land geblieben ist."
+   ],
+   "perspektiven": "Der SPIEGEL fragt, ob die Welt Israel unter Eisenkot mit anderen Augen sehen werde; ein Meinungsbeitrag in der regierungsnahen türkischen Daily Sabah hält es dagegen für verfehlt, allein Netanjahu die Schuld an Israels Politik zu geben.",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html"
+    },
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/opinion/op-ed/whitewashing-israel-and-only-blaming-netanyahu-wont-work"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Serbien: Chemieprofessor Saičić gewinnt Präsidentenwahl klar",
+   "absaetze": [
+    "Serbien bekommt einen neuen Präsidenten: Der 65-jährige Chemieprofessor Radomir Saičić, Kandidat der aus der Protestbewegung hervorgegangenen Studentenliste, hat die Wahl nach vorläufigen Ergebnissen bereits im ersten Wahlgang gewonnen. Er kam auf mehr als 80 Prozent der Stimmen, Le Figaro nennt 86,6 Prozent. Eine Stichwahl entfällt damit.",
+    "Saičić folgt auf Aleksandar Vučić, der das Land über viele Jahre geprägt hatte. Schon vor zwei Monaten hatte die Studentenliste bei der Parlamentswahl über Vučićs Lager triumphiert. Mit dem Präsidentenamt hält die Bewegung nun beide zentralen Machtpositionen.",
+    "Der britische Guardian beschreibt Saičić als politischen Neuling. Deutsche Medien wie n-tv werfen die Frage auf, ob Serbien nun entschiedener Kurs auf die Europäische Union nimmt – für das Beitrittskandidatenland und die Stabilität auf dem Westbalkan wäre das eine bedeutende Weichenstellung."
+   ],
+   "perspektiven": "Italienische Medien sprechen von einem „Triumph“ der Studenten, die staatliche türkische Agentur Anadolu und internationale Sender berichten zurückhaltender von einer Siegeserklärung auf Basis vorläufiger Ergebnisse.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
+    },
+    {
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5#ref=rss"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/serbie-la-liste-etudiante-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-20261227"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Ukraine-Krieg: Tote bei russischen Angriffen, erste ukrainische Rakete trifft Russland",
+   "absaetze": [
+    "Bei russischen Angriffen auf die Ukraine sind am Wochenende mindestens zwölf Menschen ums Leben gekommen. Russland griff unter anderem Kiew am helllichten Tag an, in Mykolajiw im Süden stieg die Zahl der Toten auf zwei. Präsident Selenskyj zufolge setzte Russland innerhalb einer Woche rund 1.750 Drohnen und 87 Raketen ein; er warnt vor einem möglichen massiven Angriff vor Neujahr.",
+    "Zugleich meldete Selenskyj einen Treffer mit der selbst entwickelten ballistischen Rakete FP-7 auf eine Rüstungsfabrik in der russischen Region Brjansk. Bislang griff Kiew das russische Hinterland vor allem mit Drohnen an. Nach Selenskyjs Worten hat die Ukraine damit ihr Ziel erreicht, eigene ballistische Raketen noch vor Jahresende einsatzfähig zu machen.",
+    "Auch Nato-Staaten spüren den Krieg: Eine mutmaßlich russische Drohne drang rund 20 Kilometer nach Polen ein und stürzte ab; das polnische Militär geht davon aus, dass sie unabsichtlich vom Kurs abkam. Finnland bestätigte, dass der am 23. Dezember abgeschossene Flugkörper ein russischer Marschflugkörper vom Typ Kh-101 war. Kremlchef Putin erklärte sich derweil zu Gesprächen mit Europa bereit und lobte sein Verhältnis zu Trump."
+   ],
+   "perspektiven": "Italienische Zeitungen wie Repubblica und Corriere bezeichnen Putins Friedenssignale als „Bluff“; die russische Agentur Interfax berichtet dagegen vor allem über russische Treffer auf ukrainische Flugplätze und Munitionslager.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+    },
+    {
      "name": "n-tv",
-     "url": "https://www.n-tv.de/politik/Finnland-Abgeschossene-Rakete-steuerte-auf-Munitionsdepot-zu-id31680383.html"
+     "url": "https://www.n-tv.de/politik/Selenskyj-meldet-historischen-Treffer-auf-russischem-Gebiet-id31681571.html"
     },
     {
      "name": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html"
     },
     {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html"
     },
     {
      "name": "la Repubblica",
-     "url": "https://www.repubblica.it/esteri/2026/12/26/news/missile_russo_putin_finlandia_abbattuto_ue_nato_europa_intenzionale_elezioni-425826954/"
-    },
-    {
-     "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Israel: Gewaltsame Proteste gegen Regierung Eisenkot, angefeuert von Netanjahu",
-   "absaetze": [
-    "Zum dritten Samstag in Folge sind in Israel Gegner der neuen Regierung auf die Straße gegangen – und erneut eskalierte die Lage. In Tel Aviv kam es zu schweren Ausschreitungen und Zusammenstößen mit der Polizei. Die Angaben zu Verletzten gehen auseinander: Sky News nennt mindestens 74, der Corriere della Sera 123. Nach Polizeiangaben wurden 29 Demonstranten festgenommen und 31 Beamte verletzt.",
-    "Die Demonstranten stehen dem früheren Premier Benjamin Netanjahu nahe, der nach den Wahlen im Oktober abgelöst wurde und seither gegen die Koalition seines Nachfolgers Gadi Eisenkot wettert. Er hatte erneut zu den Protesten aufgerufen und Medienberichten zufolge behauptet, Israel werde an Araber „verkauft“, zugleich aber formell zum Gewaltverzicht gemahnt.",
-    "Eisenkot warnt vor Aufhetzung. Laut Spiegel planen er und sein Sicherheitsminister eine Dringlichkeitssitzung wegen der steigenden Zahl versuchter Lynchangriffe. Die Proteste zeigen, wie tief die Spaltung des Landes nach dem Machtwechsel ist."
-   ],
-   "perspektiven": "Englischsprachige Medien wie SBS und CBC benennen die Demonstranten ausdrücklich als rechtsgerichtet bzw. Pro-Netanjahu, während manche Schlagzeilen allgemein von „Anti-Regierungs-Protesten“ sprechen. Die russische Agentur Interfax meldet knapp 70 Verletzte.",
-   "quellen": [
-    {
-     "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6"
-    },
-    {
-     "name": "n-tv",
-     "url": "https://www.n-tv.de/politik/Nach-Netanjahu-Aufruf-neue-Ausschreitungen-in-Tel-Aviv-id31680640.html"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://www.sbs.com.au/news/article/israel-right-wing-pro-netanyahu-protest-against-eisenkot/svf9lhtee"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/at-least-74-injured-as-pro-netanyahu-protesters-clash-with-israeli-police-13627765"
-    },
-    {
-     "name": "ANSA",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Ebola im Kongo: Mehr als 7.000 Tote – der größte Ausbruch seit Bekanntwerden der Krankheit",
-   "absaetze": [
-    "Die Ebola-Epidemie in der Demokratischen Republik Kongo hat eine traurige Marke überschritten: Nach Regierungsdaten sind mehr als 7.000 Menschen gestorben, die türkische Daily Sabah nennt 7.021 Todesfälle. Die Zahl der dokumentierten Infektionen liegt laut n-tv bei rund 14.000 – etwa jeder zweite Infizierte stirbt. Die Seuche grassiert bereits seit mehr als einem halben Jahr.",
-    "Erschwert wird die Bekämpfung durch die Gewalt im Osten des Landes, wo bewaffnete Konflikte Helfer behindern. Die Tagesschau spricht vom größten Ebola-Ausbruch in dem Land, Italiens Rai von der tödlichsten Epidemie dieser Krankheit überhaupt.",
-    "Zugleich trifft das Land eine weitere Katastrophe: Bei Überschwemmungen in der Hauptstadt Kinshasa kamen 115 Menschen ums Leben. Südafrikas Präsident Ramaphosa sprach den Opfern sein Beileid aus."
-   ],
-   "perspektiven": "Africanews, der Sender der Afrikanischen Union im Rohmaterial, stellt die Gewalt als Haupthindernis der Seuchenbekämpfung in den Mittelpunkt; europäische Medien betonen die historische Dimension.",
-   "quellen": [
-    {
-     "name": "n-tv",
-     "url": "https://www.n-tv.de/panorama/Ebola-Epidemie-im-Kongo-toetet-7000-Menschen-id31679836.html"
-    },
-    {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/"
-    },
-    {
-     "name": "Sky News",
-     "url": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472"
-    },
-    {
-     "name": "The Citizen",
-     "url": "https://www.citizen.co.za/news/south-africa/ramaphosa-mourns-killed-devastating-floods-wreak-havoc-drc/"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "El Niño trifft Südamerika: Tote durch Erdrutsche in Ecuador und Peru, Hitzerekord in São Paulo",
-   "absaetze": [
-    "Nach heftigen Regenfällen sind im Norden Ecuadors mindestens 17 Menschen bei Erdrutschen ums Leben gekommen, wie die Regierung mitteilte; Rettungskräfte sind im Einsatz. Im Nachbarland Peru ist die Zahl der Todesopfer durch Unwetter laut Guardian auf über 70 gestiegen. Auch Bolivien und Paraguay melden schwere Unwetter.",
-    "Mehrere Sender bringen die Extremwetterlage mit dem Klimaphänomen El Niño in Verbindung, das regelmäßig die Wettermuster im Pazifikraum durcheinanderbringt und an der südamerikanischen Westküste Starkregen begünstigt.",
-    "Am anderen Ende des Spektrums erlebte São Paulo das wärmste Weihnachten seit 1943; für Samstag wurden bis zu 37 Grad erwartet, ein weiterer Rekord in einer Serie besonders heißer Tage."
-   ],
-   "perspektiven": "Brasilianische Medien wie Folha und die staatliche Agência Brasil konzentrieren sich auf die Rekordhitze im eigenen Land, internationale Sender auf die Todesopfer in den Andenstaaten.",
-   "quellen": [
-    {
-     "name": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/el-nino-ecuador-erdrutsche-suedamerika-wetterphaenomen-extremwetter-100.html"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
-    },
-    {
-     "name": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943"
+     "url": "https://www.repubblica.it/esteri/2026/12/27/news/putin_a_europa_pronti_a_ripristinare_rapporti_sintonia_con_trump-425828853/"
     }
    ]
   }
@@ -190,32 +191,40 @@
    "rubrik": "Deutschland",
    "meldungen": [
     {
-     "ueberschrift": "Krankenkassen skeptisch bei Facharzt-Garantie",
-     "text": "Gesundheitsminister Linnemann will Patienten einen Facharzttermin binnen sieben Tagen garantieren. Die Krankenkassen halten das nur in dringenden Fällen für sinnvoll: Ziel müsse eine Versorgung sein, die sich nach der medizinischen Notwendigkeit richtet.",
+     "ueberschrift": "SPD kündigt Kurswechsel in der Außenpolitik an",
+     "text": "Generalsekretär Tim Klüssendorf will, dass die SPD auf ihrem Parteitag im Januar bei Verteidigung, Außenpolitik und Vergesellschaftung neu Position bezieht – mehr Gespräche über Frieden und ein Umdenken bei der Aufrüstung. Für die schwarz-rote Koalition könnte der Januar damit heikel werden.",
      "quellen": [
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/politik/Krankenkassen-zweifeln-an-Linnemanns-7-Tage-Garantie-id31680594.html"
+       "url": "https://www.n-tv.de/politik/Kluessendorf-verkuendet-SPD-Kurswechsel-bei-Verteidigung-und-Aussenpolitik-id31680730.html"
+      },
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435#ref=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Netzagentur rügt Bahn wegen Baustellen",
-     "text": "Bundesnetzagentur-Chef Müller nennt die Kommunikation der Bahn zu ihren Großbaustellen inakzeptabel. Wettbewerber, die schlecht informiert wurden, sollen Entschädigungen erhalten.",
+     "ueberschrift": "Krankenkassen: Klinikreform teuer und wirkungslos",
+     "text": "Der Spitzenverband der gesetzlichen Krankenkassen hält die bisherige Umsetzung der Krankenhausreform für ein „Trauerspiel“. Die angestrebte Spezialisierung der Kliniken komme kaum voran, die Versorgung der Patienten verbessere sich nicht.",
      "quellen": [
       {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6#ref=rss"
+      },
+      {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/wirtschaft/Netzagentur-Chef-wirft-Bahn-Baustellen-Chaos-vor-id31680558.html"
+       "url": "https://www.n-tv.de/politik/Gesetzliche-Krankenkassen-halten-Umsetzung-der-Krankenhausreform-fuer-Trauerspiel-id31681936.html"
       }
      ]
     },
     {
-     "ueberschrift": "Syrerin nach Wochen am Münchner Flughafen zurückgeschickt",
-     "text": "Die Bundespolizei hat eine Syrerin und ihre vierjährige Tochter nach Syrien zurückgeführt. Die beiden hatten sich zuvor wochenlang am Münchner Flughafen aufgehalten.",
+     "ueberschrift": "Ex-Minister Schnieder rätselt weiter über Entlassung",
+     "text": "Der im Juli von Kanzler Merz entlassene Verkehrsminister Schnieder kennt nach eigenen Worten die Gründe für seinen Rauswurf bis heute nicht – auch nach einem Gespräch mit Merz kurz vor Weihnachten. Er nennt den Umgang „unwürdig“.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707102.html"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Schnieder-weiss-noch-immer-nicht-warum-Merz-ihn-entlassen-hat-id31681497.html"
       }
      ]
     }
@@ -225,36 +234,26 @@
    "rubrik": "Politik international",
    "meldungen": [
     {
-     "ueberschrift": "OSZE einigt sich auf Vorsitzstaaten",
-     "text": "Kurz vor Jahresende hat sich die OSZE auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz übernehmen. Die Einigung wäre beinahe am Streit über den Ukraine-Krieg gescheitert.",
+     "ueberschrift": "Bangladesch droht Hasina mit sofortiger Festnahme",
+     "text": "Die 2024 gestürzte Ex-Premierministerin Sheikh Hasina will am Montag über eine Landgrenze aus dem indischen Exil zurückkehren. Der Generalstaatsanwalt kündigte an, sie werde dann umgehend verhaftet; drei zurückgekehrte Mitglieder ihrer Awami-Liga wurden bereits festgenommen.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Hasina kehrt nach Bangladesch zurück",
-     "text": "Die gestürzte frühere Regierungschefin Sheikh Hasina will am Montag in ihre Heimat zurückkehren – zu einer Zeit wachsender Spannungen im Land.",
-     "quellen": [
-      {
-       "name": "Asharq Al-Awsat",
-       "url": "https://english.aawsat.com/node/5357002"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Lula fährt wieder nach Davos",
-     "text": "Brasiliens Präsident Lula will erstmals seit rund 20 Jahren wieder am Weltwirtschaftsforum in Davos teilnehmen und dort für Multilateralismus werben.",
-     "quellen": [
-      {
-       "name": "South China Morning Post",
-       "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
       },
       {
-       "name": "Folha de S.Paulo",
-       "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-diz-que-vai-voltar-a-davos-apos-ausencia-no-terceiro-mandato.shtml"
+       "name": "NDTV",
+       "url": "https://www.ndtv.com/world-news/3-members-of-sheikh-hasinas-awami-league-return-to-bangladesh-arrested-12515948#publisher=newsstand"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Trump will Geldtransfers nach Somalia verbieten",
+     "text": "US-Präsident Trump möchte private Überweisungen aus den USA nach Somalia untersagen und beruft sich dabei auf die nationale Sicherheit. Seine Regierung hatte bereits versucht, den Schutzstatus somalischer Geflüchteter aufzuheben.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Trump-will-Geldtransfers-nach-Somalia-verbieten-id31681797.html"
       }
      ]
     }
@@ -264,62 +263,22 @@
    "rubrik": "Konflikte & Krieg",
    "meldungen": [
     {
-     "ueberschrift": "Israel meldet Tötung des Hisbollah-Stabschefs",
-     "text": "Bei einem Luftangriff nahe Beirut hat Israel nach eigenen Angaben den Hisbollah-Stabschef Bilal Abu Issa getötet – der erste Angriff so nah an der libanesischen Hauptstadt seit Monaten und der schwerste unter dem neuen Premier Eisenkot. In Gaza kamen bei israelischen Angriffen mindestens zehn Menschen ums Leben.",
+     "ueberschrift": "Massaker an Kirchenbesuchern in Mosambik",
+     "text": "Bewaffnete haben in Mosambik kurz vor Weihnachten eine Messe gestürmt, Dutzende Männer verschleppt und 34 von ihnen getötet. 16 Menschen werden noch vermisst.",
      "quellen": [
       {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
-      },
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
-      },
-      {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Bewaffnete-enthaupten-34-Kirchenbesucher-in-Mosambik-id31681798.html"
       }
      ]
     },
     {
-     "ueberschrift": "Boko Haram tötet 56 Soldaten im Tschad",
-     "text": "Bei einem Angriff auf eine Militärpatrouille nahe der Grenze zu Niger wurden nach Armeeangaben 56 Soldaten getötet und 145 verletzt. Die Armee spricht von mehr als 200 getöteten Kämpfern; diese seien nach Niger geflohen.",
+     "ueberschrift": "Tote bei Angriff auf Markt im Jemen",
+     "text": "Bei einem saudischen Angriff auf einen Markt im Südwesten Jemens sind laut Infobae mindestens elf Menschen getötet und 21 verletzt worden.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
-      },
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Huthi-Angriffe im Jemen und in Riad",
-     "text": "Eine Huthi-Drohne traf in Taiz eine Schule, in der Vertriebene Zuflucht suchten: sieben Tote, 60 Verletzte. In Riad töteten Trümmer einer abgefangenen Huthi-Rakete zwei Frauen, 24 Menschen wurden verletzt.",
-     "quellen": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
-      },
-      {
-       "name": "Saudi Gazette",
-       "url": "https://saudigazette.com.sa/article/667238/saudi-arabia/houthi-missile-debris-kills-2-women-injures-24-in-riyadh"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Irak: Miliz droht US-Botschaft",
-     "text": "Die proiranische Kataib Hisbollah ruft Anwohner auf, das Gelände um die US-Botschaft in Bagdad zu meiden. Die irakische Regierung will die Milizen entwaffnen; Außenminister Hussein versicherte Iran, Blutvergießen vermeiden zu wollen.",
-     "quellen": [
-      {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/pro-iranische-miliz-droht-mit-angriff-auf-us-botschaft-in-bagdad-a-f32393e3-4aae-495c-aa49-3b105c12b147"
-      },
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
+       "name": "Infobae",
+       "url": "https://www.infobae.com/america/agencias/2026/12/27/al-menos-11-muertos-y-21-heridos-en-un-ataque-saudi-contra-un-mercado-al-suroeste-de-yemen/"
       }
      ]
     }
@@ -329,26 +288,94 @@
    "rubrik": "Wirtschaft & Finanzen",
    "meldungen": [
     {
-     "ueberschrift": "Weniger Alkohol, teurere Teller",
-     "text": "Viele Deutsche verzichten zunehmend auf Alkohol – für Bars und Restaurants ein Problem. Ein Gastronom rechnet im Spiegel vor, wie stark die Essenspreise steigen müssten, wenn der Getränkeumsatz wegbricht.",
+     "ueberschrift": "Industrie rechnet 2027 mit Stellenabbau",
+     "text": "Laut DIHK will mehr als jedes vierte Industrieunternehmen im kommenden Jahr Personal streichen; genannt werden hohe Energiepreise, Bürokratie und ausbleibende Reformen. Insgesamt überwiegt in vielen Branchen laut einer Verbandsumfrage aber die Zuversicht für die Produktion.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/wirtschaft/Der-Industrie-droht-2027-der-naechste-Stellenschwund-id31681740.html"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Nordkoreas Wirtschaft wächst – dank Russland",
-     "text": "Maßgeblich durch den Handel mit Russland wächst Nordkoreas Wirtschaft. Machthaber Kim Jong Un setzt nun auch auf Tourismus und eröffnete ein neues Skiresort nahe der chinesischen Grenze, begleitet von Ehefrau und Tochter.",
+     "ueberschrift": "Netzagentur erwartet höhere Gaspreise",
+     "text": "Bundesnetzagentur-Chef Müller hält die Gasversorgung trotz niedriger Speicherstände für gesichert, rechnet aber mit kräftigen Preisaufschlägen. Sorgen über die Abhängigkeit von US-Flüssiggas hält er für unbegründet.",
      "quellen": [
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/politik/Kim-Jong-Un-und-seine-Tochter-eroeffnen-Skiresort-id31679659.html"
+       "url": "https://www.n-tv.de/wirtschaft/Netzagentur-Chef-erwartet-kraeftige-Gaspreis-Aufschlaege-id31681761.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Pariser Traditionskaufhaus BHV schließt nach 170 Jahren",
+     "text": "Das Bazar de l'Hôtel de Ville gegenüber dem Pariser Rathaus hat am 27. Dezember endgültig geschlossen. Das vor allem für seine Heimwerkerabteilung bekannte Haus steckte seit Jahren in Schwierigkeiten; Übernahmeversuche scheiterten.",
+     "quellen": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html"
       },
       {
-       "name": "The Korea Herald",
-       "url": "https://www.koreaherald.com/article/10980531"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/wirtschaft/Pariser-Konsum-Tempel-BHV-schliesst-nach-170-Jahren-seine-Pforten-id31681845.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Wissenschaft & Technik",
+   "meldungen": [
+    {
+     "ueberschrift": "Zweiter Außeneinsatz zur Reparatur der ISS",
+     "text": "Die Astronauten Anil Menon und Joshua Kutryk haben bei einem sechsstündigen Weltraumspaziergang eine Ersatzpumpe für das defekte Kühlsystem der Raumstation installiert. Die Reparatur ist nur teilweise gelungen, ein dritter Ausstieg ist frühestens für Dienstag geplant.",
+     "quellen": [
+      {
+       "name": "South China Morning Post",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379473/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk"
+      },
+      {
+       "name": "Anadolu Ajansı",
+       "url": "https://www.aa.com.tr/en/science-technology/astronauts-complete-2nd-6-hour-spacewalk-to-repair-space-station-cooling-system/4172755"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Sicherheitslücke in Gruppenchats",
+     "text": "Forscher zeigen auf dem Chaos Communication Congress, dass Mitglieder einer Chatgruppe einzelnen Teilnehmern unterschiedliche Nachrichten unterschieben können. Die Anbieter wissen laut ZDF seit Monaten von dem Risiko.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/wirtschaft/unternehmen/gruppenchats-luecke-whatsapp-signal-chaos-communication-congress-100.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Cyberangriff auf Vodafone in Großbritannien",
+     "text": "Unbekannte haben auf Daten von weniger als 25.000 Vodafone-Kunden zugegriffen, die Kommunikationsdienste waren nicht betroffen.",
+     "quellen": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rubrik": "Gesundheit",
+   "meldungen": [
+    {
+     "ueberschrift": "Ebola-Ausbruch im Kongo mit über 7.000 Toten",
+     "text": "Die Ebola-Epidemie in der Demokratischen Republik Kongo hat nach Angaben der italienischen Rai mehr als 7.000 Todesopfer gefordert – mehr als jeder Ausbruch zuvor.",
+     "quellen": [
+      {
+       "name": "Rai News",
+       "url": "https://www.rainews.it/video/2026/12/ebola-in-rdc-oltre-7000-morti-perche-e-lepidemia-piu-letale-di-sempre-18f117ae-71e8-4d3a-9ab3-ed7fd341fcaf.html"
       }
      ]
     }
@@ -358,40 +385,20 @@
    "rubrik": "Unwetter & Klima",
    "meldungen": [
     {
-     "ueberschrift": "Schneechaos in den Alpen",
-     "text": "Starker Neuschnee schneidet in Tirol mehrere Orte von der Außenwelt ab, Straßen etwa im Zillertal sind gesperrt. Am Dachstein wurden Vater und Sohn von einer Lawine verschüttet, kamen aber leicht verletzt davon.",
-     "quellen": [
-      {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/panorama/Schneefall-schneidet-Orte-in-Tirol-von-Aussenwelt-ab-id31679520.html"
-      },
-      {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/oesterreich-starker-schneefall-und-lawinengefahr-mehrere-regionen-sperren-strassen-a-97574f26-3281-425c-bc50-0e406558a0f6"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Lawinen in Kaschmir",
-     "text": "Lawinen und Erdrutsche nach starkem Schneefall und Regen haben in Jammu, Kaschmir und Ladakh mindestens neun Menschen getötet, darunter vier Touristen. In Srinagar fielen 40 Flüge und 16 Züge aus.",
-     "quellen": [
-      {
-       "name": "Times of India",
-       "url": "https://timesofindia.indiatimes.com/india/avalanches-landslides-ravage-jk-4-tourists-among-9-dead/articleshow/137070916.cms"
-      },
-      {
-       "name": "NDTV",
-       "url": "https://www.ndtv.com/india-news/snow-heavy-rain-disrupt-travel-in-srinagar-cancel-40-flights-and-16-trains-12516228"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "DWD: Zweitwärmster Sommer seit Messbeginn",
-     "text": "Der Deutsche Wetterdienst zieht Jahresbilanz: Der vergangene Sommer war der zweitwärmste seit Beginn der Aufzeichnungen.",
+     "ueberschrift": "El Niño bringt Südamerika Hitze und Fluten",
+     "text": "In Bolivien starben bei Temperaturen um 40 Grad 13 Menschen, in Ecuador kamen bei einem Erdrutsch mindestens 17 ums Leben. Paraguay evakuierte eine Stadt mit 7.500 Einwohnern, rund 200.000 Menschen sind dort von Hochwasser betroffen.",
      "quellen": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707100.html"
+       "url": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/video/panorama-paraguay-ueberschwemmungen-video-100.html"
       }
      ]
     }
@@ -401,32 +408,22 @@
    "rubrik": "Justiz & Kriminalität",
    "meldungen": [
     {
-     "ueberschrift": "Familientragödie in Florida",
-     "text": "In St. Petersburg hat ein Mann laut Polizei eine Frau und drei Kinder erstochen und anschließend versucht, sich das Leben zu nehmen. Zwei weitere Kinder wurden schwer verletzt; der Mann hatte selbst den Notruf gewählt.",
+     "ueberschrift": "Explosion in Jülich: Ermittler finden selbst hergestellten Stoff",
+     "text": "Nach der Explosion, die an Heiligabend ein Haus in Jülich zerstörte, haben Ermittler in der Ruine eine selbst hergestellte Substanz entdeckt und kontrolliert gesprengt. Geprüft wird, ob der Vermisste Böller bauen wollte.",
      "quellen": [
       {
-       "name": "CTV News",
-       "url": "https://www.ctvnews.ca/world/article/man-kills-woman-3-children-in-stabbing-at-florida-apartment/"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/panorama/juelich-explosion-haus-sprengstoff-100.html"
       }
      ]
     },
     {
-     "ueberschrift": "Rapper Maes in Marokko festgenommen",
-     "text": "Der französische Rapper Maes ist in Marokko verhaftet worden. Ermittler bringen den 31-Jährigen mit Auftragsmorden in Pariser Vororten in Verbindung, bei denen zwei Menschen starben.",
+     "ueberschrift": "Israels Oberstes Gericht bestätigt Verwaltungshaft",
+     "text": "Der 26-jährige palästinensische Student Mahdi Tunsi soll sechs Monate in Haft bleiben, weil er laut Gericht eine Gefahr für Israels Sicherheit darstellt. Menschenrechtsorganisationen halten das für unrechtmäßig.",
      "quellen": [
       {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/panorama/justiz/marokko-rapper-maes-festgenommen-verwicklung-in-auftragsmorde-in-frankreich-a-7e82bab5-db03-4a6b-91c9-0916c95cf562"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Neue Vorwürfe gegen Doppelmörder Levy",
-     "text": "Die Londoner Polizei prüft neun weitere Vorwürfe sexueller Übergriffe in Bussen und Bahnen gegen Simon Levy, der im August zu lebenslanger Haft ohne Aussicht auf Entlassung verurteilt worden war.",
-     "quellen": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po"
+       "url": "https://www.spiegel.de/ausland/oberstes-gericht-bestaetigt-verwaltungshaft-fuer-palaestinensischen-aktivisten-a-efd9c14c-924c-464d-90ca-0c3bed95c798#ref=rss"
       }
      ]
     }
@@ -436,36 +433,30 @@
    "rubrik": "Sport",
    "meldungen": [
     {
-     "ueberschrift": "LeBron gegen Bronny: NBA-Premiere an Weihnachten",
-     "text": "LeBron James und sein Sohn Bronny standen sich als erstes Vater-Sohn-Duo der NBA-Geschichte gegenüber. Die Philadelphia 76ers gewannen gegen die Lakers 126:104.",
+     "ueberschrift": "Schindler wirft ersten deutschen Neun-Darter der WM-Geschichte",
+     "text": "Martin Schindler hat im Londoner Alexandra Palace gegen den Polen Krzysztof Ratajski ein perfektes Leg geworfen und erstmals das Achtelfinale der Darts-WM erreicht. Dort stehen auch Luke Littler und Beau Greaves, der beste Spieler und die beste Spielerin der Welt.",
      "quellen": [
       {
-       "name": "Anadolu Ajansı",
-       "url": "https://www.aa.com.tr/en/sports/lebron-bronny-james-become-first-father-son-duo-to-face-off-in-nba-history/4171902"
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html"
       },
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/sport/LeBron-James-wird-an-Weihnachten-vom-Sohn-gestoppt-id31679642.html"
+       "url": "https://www.n-tv.de/sport/Beste-Spielerin-und-bester-Spieler-der-Welt-bleiben-bei-Darts-WM-auf-Kollisionskurs-id31681909.html"
       }
      ]
     },
     {
-     "ueberschrift": "Brighton bleibt im Titelrennen",
-     "text": "Brighton & Hove Albion mit Trainer Fabian Hürzeler gewann am Boxing Day souverän beim FC Fulham und bleibt das Überraschungsteam der Premier League.",
-     "quellen": [
-      {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/sport/fussball-fulham-brighton-hove-albion-premier-league-100.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Bayern denkt an Rashford",
-     "text": "Als Ersatz für den verletzten Harry Kane soll der FC Bayern Marcus Rashford von Manchester United ins Auge gefasst haben – offen ist, ob als Leihe oder Kauf.",
+     "ueberschrift": "Manchester United verlässt die Abstiegszone",
+     "text": "Mit einem 2:0 gegen Nottingham Forest durch Tore von Tielemans und Rashford gab United die Rote Laterne der Premier League ab. Arsenal kam trotz eines Treffers von Kai Havertz gegen Crystal Palace nicht über ein Remis hinaus.",
      "quellen": [
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/sport/fussball/FC-Bayern-hat-Kane-Ersatz-von-Man-United-im-Visier-id31680524.html"
+       "url": "https://www.n-tv.de/sport/fussball/United-schafft-Befreiungsschlag-Havertz-Tor-zu-wenig-fuer-Arsenal-id31681866.html"
+      },
+      {
+       "name": "Anadolu Ajansı",
+       "url": "https://www.aa.com.tr/en/sports/manchester-united-beat-nottingham-forest-2-0-to-climb-out-of-relegation-zone/4172711"
       }
      ]
     }
@@ -475,26 +466,12 @@
    "rubrik": "Kultur",
    "meldungen": [
     {
-     "ueberschrift": "Geteiltes Echo auf HBO-„Harry Potter“",
-     "text": "Die ersten beiden Folgen der neuen Serie stoßen auf gemischte Kritiken. Autorin J.K. Rowling lobt die Adaption und Paapa Essiedu als Snape; der zwölfjährige Hauptdarsteller Dominic McLaughlin traf seinen Vorgänger Daniel Radcliffe.",
+     "ueberschrift": "Abschied vom Wiener „Tatort“-Duo",
+     "text": "Nach 27 beziehungsweise 15 Jahren haben Harald Krassnitzer und Adele Neuhauser als Eisner und Fellner ihren letzten Fall gelöst – erstmals ganz ohne Leiche.",
      "quellen": [
-      {
-       "name": "La Jornada",
-       "url": "https://www.jornada.com.mx/2026/12/26/espectaculos/a06n1esp"
-      },
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/leute/Neuer-Harry-Potter-Dominic-McLaughlin-traf-Daniel-Radcliffe-id31680607.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "ZDF-Nachrichten im neuen Look",
-     "text": "Nach zwölf Jahren präsentiert das ZDF seine Nachrichten aus einem neu gestalteten Studio.",
-     "quellen": [
-      {
-       "name": "ZDFheute",
-       "url": "https://3d.zdf.de/nachrichten-studio-design/"
+       "url": "https://www.n-tv.de/leute/tv/So-endete-der-letzte-Wiener-Tatort-mit-Eisner-und-Fellner-id31675473.html"
       }
      ]
     }
@@ -504,40 +481,30 @@
    "rubrik": "Panorama",
    "meldungen": [
     {
-     "ueberschrift": "Brand in Altenheim in Brasilien",
-     "text": "Bei einem Feuer in einem Seniorenheim in Porto Belo im Bundesstaat Santa Catarina starben am Weihnachtsabend 14 Menschen, acht wurden verletzt. Sauerstoffflaschen sollen die Ausbreitung beschleunigt haben; viele Bewohner waren kaum mobil.",
+     "ueberschrift": "Mindestens 21 Tote bei Massenpanik in Kamerun",
+     "text": "Vor einem Konzert des französischen Rappers Tiakola in einem Militärstadion in Jaunde kam es am Eingang zu einem Gedränge, bei dem mindestens 21 Menschen starben. Der Andrang war deutlich größer als erwartet; Tiakola sagte seine Afrika-Tournee ab.",
      "quellen": [
       {
-       "name": "Times of India",
-       "url": "https://timesofindia.indiatimes.com/world/rest-of-world/brazil-retirement-home-fire-kills-14-leaves-eight-injured-in-santa-catarina/articleshow/137066241.cms"
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-xml-mrss"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert"
       }
      ]
     },
     {
-     "ueberschrift": "Tödliches Gedränge bei Essensausgaben in Nigeria",
-     "text": "Im Bundesstaat Bauchi starben mindestens 20 Frauen bei einer Lebensmittelverteilung, einen Tag nachdem bei einem ähnlichen Ansturm 19 Menschen ums Leben gekommen waren. Hintergrund sind Hunger und hohe Lebenshaltungskosten.",
+     "ueberschrift": "Falsch abgebogen: Schlafender Gast auf Seniorinnen-Sofa",
+     "text": "Im sächsischen Reichenbach landete ein betrunkener 20-Jähriger auf dem Heimweg auf dem Sofa einer fremden 90-Jährigen. Die Polizei fand ihn dort am Morgen – noch schlafend.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
-      },
-      {
-       "name": "Global News",
-       "url": "https://globalnews.ca/news/12207252/nigeria-stampede-leaves-20-dead/"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Papst beklagt Leid der Kinder",
-     "text": "Papst Leo XIV. hat in seiner Weihnachtsbotschaft das Leiden von Kindern in der Ukraine, im Gazastreifen und im Sudan beklagt.",
-     "quellen": [
-      {
-       "name": "The Mainichi",
-       "url": "https://mainichi.jp/english/articles/20261226/p2g/00m/0in/010000c"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/panorama/reichenbach-in-sachsen-junger-mann-steigt-betrunken-bei-seniorin-ein-und-schlaeft-auf-ihrem-sofa-a-f79e275c-1c14-4806-b5a1-d4e3d31140e5#ref=rss"
       }
      ]
     }
@@ -545,13 +512,13 @@
   }
  ],
  "geschichte": {
-  "jahr": 1831,
-  "titel": "Der Tag, an dem Darwin in See stach",
-  "text": "Am 27. Dezember 1831 verließ die HMS Beagle England – an Bord ein junger Naturforscher namens Charles Darwin. Unter dem Kommando von Kapitän Robert FitzRoy brach das Schiff zu einer Reise auf, die fast fünf Jahre dauern und einmal um die Welt führen sollte. Für Darwin war es die einzige große Fahrt seines Lebens.\n\nUnterwegs sammelte und beobachtete Darwin die Natur der Länder, die das Schiff ansteuerte, und machte sich unermüdlich Notizen. Als die Beagle 1836 heimkehrte, brachte er eine Fülle an Material und Fragen mit, die ihn nicht mehr losließen.\n\nAus diesen Beobachtungen entwickelte Darwin in den folgenden Jahrzehnten seine Theorie der Evolution durch natürliche Selektion. Sie machte ihn zu einem der bedeutendsten Naturwissenschaftler überhaupt und veränderte grundlegend, wie die Menschheit ihren eigenen Platz in der Natur versteht. Bis heute bildet sie das Fundament der modernen Biologie – und alles begann mit einem Schiff, das kurz nach Weihnachten die Segel setzte.",
-  "bild": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Charles_Darwin_seated_crop.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "jahr": 1879,
+  "titel": "Die Nacht, in der die Brücke am Tay verschwand",
+  "text": "Am 28. Dezember 1879 rollte ein Zug auf die Eisenbahnbrücke über den Firth of Tay, einen Meeresarm an der schottischen Ostküste – und erreichte das andere Ufer nie. Während er die Brücke überquerte, brach das Bauwerk zusammen und riss den Zug in die Tiefe. 75 Menschen kamen ums Leben.\n\nDie Brücke war erst kurz zuvor vollendet worden: Zwischen 1871 und 1878 hatte man sie über mehr als drei Kilometer von Wormit am Südufer bis nach Dundee im Norden gespannt. Verantwortlicher Ingenieur war Thomas Bouch. Der Untersuchungsbericht, der auf das Unglück folgte, zerstörte seinen Ruf als Ingenieur.\n\nBis heute wirkt der Einsturz nach. Er gilt als eine der bekanntesten Brückenkatastrophen und mahnt, wie viel bei großen Bauwerken von sorgfältiger Planung abhängt. Über den Firth of Tay führt längst eine neue, zweigleisige Brücke, auf der die Strecke Edinburgh–Dundee verläuft. Im deutschsprachigen Raum lebt das Unglück vor allem durch Theodor Fontane weiter: Seine Ballade „Die Brück' am Tay“ hielt das Drama der Nacht in Versen fest und machte es weit über Schottland hinaus bekannt.",
+  "bild": "https://upload.wikimedia.org/wikipedia/commons/3/3d/TayRailBridgeCloseup.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "quelle": {
-   "name": "Wikipedia: Charles Darwin",
-   "url": "https://de.wikipedia.org/wiki/Charles_Darwin"
+   "name": "Wikipedia: Firth-of-Tay-Brücke",
+   "url": "https://de.wikipedia.org/wiki/Firth-of-Tay-Br%C3%BCcke"
   }
  }
 }
