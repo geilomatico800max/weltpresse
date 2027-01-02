@@ -1,0 +1,2407 @@
+{
+ "erstellt": "2027-01-02 15:43 UTC",
+ "zeitraum_stunden": 26,
+ "meldungen_gesamt": 2241,
+ "quellen": 65,
+ "themen": [
+  {
+   "laender": 17,
+   "sender": 25,
+   "zuletzt": "2027-01-02 15:40 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Donald Trump wiederholt in Iran einen Fehler aus dem Vietnamkrieg",
+     "url": "https://www.spiegel.de/ausland/donald-trump-wiederholt-in-iran-einen-fehler-aus-dem-vietnamkrieg-a-87eee627-d478-46f1-aa4e-b46c21ecb29e#ref=rss",
+     "teaser": "Der US-Präsident will einen Machtwechsel in Iran mit Waffengewalt erzwingen. Er hatte drei Optionen – und wählte die denkbar schlechteste."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Direkt nach Angriffen auf Kuba: Warum eskaliert Trump den Iran-Krieg gerade jetzt?",
+     "url": "https://www.n-tv.de/politik/Warum-eskaliert-Trump-den-Iran-Krieg-gerade-jetzt-id31694648.html",
+     "teaser": "Der erste Jahrestag des US-israelischen Kriegs im Iran nähert sich, ein diplomatischer Durchbruch scheint allerdings nicht in Sicht. Innenpolitisch steht Trump unter Druck - was auch einer der Gründe für die neueste Offensive sein könnte."
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+     "teaser": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. US-Medien berichten, dass bei den Angriffen auf Iran der oberste Führer Modschtaba Chamenei das Ziel gewesen sein soll."
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Donald Trump erklärte, dass die Angriffe gegen den Iran im vergangenen Jahr in den Schatten gestellt wurden und bemerkte: \"Wir können diesen Krieg nicht verlassen.\"",
+     "url": "https://www.infobae.com/america/mundo/2027/01/02/donald-trump-afirmo-que-los-ultimos-ataques-contra-iran-han-eclipsado-los-del-ano-pasado/",
+     "original": "Donald Trump afirmó que los ataques contra Irán eclipsaron a los del año pasado y señaló: “No podemos abandonar esta guerra”",
+     "teaser": "Die Präsidentin der Vereinigten Staaten gab einen ersten Bericht über Operationen mit Israel ab. „Wir werden die iranische Kriegsmaschinerie zerstören und zum vollständigen Sieg voranschreiten, kündigte sie an"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Trump sagt, dass die USA den Iran \"nicht verlassen\", bis das militärische Ziel erreicht ist",
+     "url": "https://www.nbcnews.com/video/trump-says-u-s-not-leaving-iran-until-military-objective-complete-276191813935",
+     "original": "Trump says U.S. ‘not leaving’ Iran until military objective complete"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Trump sagt, die USA werden ihre Angriffe fortsetzen, bis Irans militärische Fähigkeiten zerstört sind",
+     "url": "https://www.aa.com.tr/en/americas/trump-says-us-will-continue-strikes-until-iran-s-military-capabilities-are-destroyed/4180339",
+     "original": "Trump says US will continue strikes until Iran’s military capabilities are destroyed",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "Trump sagt, dass eine neue Offensive gegen den Iran diejenige übertrifft, die den Krieg begonnen hat",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/trump-diz-que-nao-abandonara-guerra-contra-ira-e-critica-democratas.shtml",
+     "original": "Trump diz que nova ofensiva contra Irã supera a que deu início à guerra"
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Eisenkot sagt, dass der Angriff auf den Iran Zeit brauchen wird",
+     "url": "https://english.aawsat.com/node/5359386",
+     "original": "Eisenkot Says Iran Assault Will Take Time"
+    },
+    {
+     "sender": "Asahi Shimbun",
+     "land": "Japan",
+     "titel": "Trump untersucht Reattacken auf Kuba, 装備 Ausrüstung für Angriff USA News",
+     "url": "http://www.asahi.com/articles/ASW1214CXW12UHBI00GM.html?ref=rss",
+     "original": "キューバへの再攻撃をトランプ氏が検討 攻撃用の装備を配備 米報道"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Albanese sagt Wiederaufnahme des Nahost-Konflikts \"zutiefst besorgniserregend\", während er den Iran auffordert, Angriffe zu stoppen",
+     "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+     "original": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Trump behauptet, dass Mojtaba Jamenei auf Angriffe gegen den Iran abzielte und nicht weiß, ob sein Tod",
+     "url": "https://www.eluniversal.com.mx/mundo/trump-afirma-que-mojtaba-jamenei-fue-objetivo-de-ataques-contra-iran-desconoce-si-murio/",
+     "original": "Trump afirma que Mojtaba Jamenei fue objetivo de ataques contra Irán; desconoce si murió"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Iran sagt, dass die USA und Israel ihre Atomanlage in Fordow getroffen haben",
+     "url": "https://www.interfax.ru/world/1140112",
+     "original": "Иран заявил, что США и Израиль нанесли удар по его ядерному объекту в Фордо",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Analyse: Trump belebt Iran-Krieg und ist bereit für den Kampf mit dem Kongress",
+     "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+     "original": "Analysis: Trump reignites Iran war and readies for fight with Congress"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Trump sagt, dass US-Angriffe auf den Iran \"eine lange Zeit\" weitergehen werden",
+     "url": "https://en.tempo.co/read/2126741/trump-says-us-strikes-on-iran-will-go-on-a-long-time",
+     "original": "Trump Says US Strikes on Iran Will Go On 'A Long Time'"
+    }
+   ]
+  },
+  {
+   "laender": 17,
+   "sender": 23,
+   "zuletzt": "2027-01-02 15:32 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Mindestlohn steigt zum Jahresbeginn auf 14,60 Euro",
+     "url": "https://www.tagesschau.de/video/video-1709666.html",
+     "teaser": "Mindestlohn steigt zum Jahresbeginn auf 14,60 Euro"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Iran sagt, 161 Tote in den letzten Streiks",
+     "url": "https://www.interfax.ru/world/1140224",
+     "original": "В Иране заявили об уже 161 погибшем в результате последних ударов",
+     "hinweis": "Nachrichtenagentur in Russland",
+     "teaser": "Iranische medizinische Dienste sagten, die Zahl der Todesopfer durch neue US-amerikanische und israelische Streiks sei auf 161 gestiegen, berichtet EFE."
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "REPLAY - Donald Trump spricht nach neuen israelisch-amerikanischen Streiks im Iran",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-replay-donald-trump-s-exprime-apr%C3%A8s-les-nouvelles-frappes-isra%C3%A9lo-am%C3%A9ricaines-en-iran",
+     "original": "REPLAY - Donald Trump s’exprime après les nouvelles frappes israélo-américaines en Iran",
+     "teaser": "Nach dem Start einer neuen großen Militäroffensive gegen den Iran behauptet Donald Trump, dass der Krieg bis zur \"Zerstörung der iranischen Kriegsmaschine\" weitergehen wird. US-Außenminister Marco Rubio versichert ihm, dass Washington dem I"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Trump verteidigt Iran-Streiks und zitiert angebliche Anschläge, um ihn zu ermorden",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3380134/trump-defends-iran-strikes-boasts-about-greenland-venezuela",
+     "original": "Trump defends Iran strikes, cites alleged plots to assassinate him",
+     "teaser": "US President Donald Trump defended the latest US-Israel attack on Iran, saying Tehran pursued “sophisticated plots” to assassinate him and other American officials, as the joint assault pushed the Middle East conflict into a new phase of es"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "LIVE: Trump hält Pressekonferenz nach neuen Streiks gegen den Iran",
+     "url": "https://abcnews.com/video/41463246/",
+     "original": "LIVE: Trump holds news conference after new strikes on Iran"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Iran sagt, 97 getötet und 389 verletzt in US-israelischen Streiks",
+     "url": "https://en.tempo.co/read/2126760/iran-says-97-killed-and-389-injured-in-us-israeli-strikes",
+     "original": "Iran Says 97 Killed and 389 Injured in US-Israeli Strikes"
+    },
+    {
+     "sender": "Africanews",
+     "land": "Afrikanische Union",
+     "titel": "Iran wälzt sich von tödlichen US-israelischen Streiks ab, da die Zahl der Todesopfer auf mindestens 58 steigt",
+     "url": "http://www.africanews.com/2027/01/02/iran-reels-from-deadly-us-israeli-strikes-as-death-toll-rises-to-at-least-58/",
+     "original": "Iran reels from deadly US-Israeli strikes as death toll rises to at least 58"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Iran wälzt sich von tödlichen US-israelischen Streiks ab, da die Zahl der Todesopfer auf mindestens 58 steigt",
+     "url": "https://www.euronews.com/video/2027/01/02/iran-reels-from-deadly-us-israeli-strikes-as-death-toll-rises-to-at-least-58",
+     "original": "Iran reels from deadly US-Israeli strikes as death toll rises to at least 58"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Streiks gegen Kuba und Iran beweisen die Gefahren von Trumps lahmer Präsidentschaft",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+     "original": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "Takaichi drängt auf Diplomatie, da amerikanisch-israelische Angriffe gegen den Iran die Energieversorgung bedrohen",
+     "url": "https://www.japantimes.co.jp/news/2027/01/02/japan/politics/japan-takaichi-us-israel-iran-attacks/",
+     "original": "Takaichi urges diplomacy as U.S.-Israeli strikes on Iran threaten energy supplies"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Wer war Said Jalili, ehemaliger iranischer Atomunterhändler, der bei den israelisch-amerikanischen Streiks getötet wurde?",
+     "url": "https://www.lefigaro.fr/international/qui-etait-said-jalili-ancien-negociateur-du-nucleaire-iranien-tue-dans-les-frappes-americano-israeliennes-20270102",
+     "original": "Qui était Saïd Jalili, ancien négociateur du nucléaire iranien, tué dans les frappes américano-israéliennes ?"
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "Zahlreiche Flüge abgesagt, verzögert nach US-Israel Streiks gegen den Iran",
+     "url": "https://www.smh.com.au/national/scores-of-flights-cancelled-delayed-after-us-israel-strikes-against-iran-20270102-p61pr4.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "Scores of flights cancelled, delayed after US-Israel strikes against Iran"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Flüge inmitten des US-Iran-Krieges abgesagt: Was passiert mit Ihren gebuchten Tickets?",
+     "url": "https://www.ndtv.com/business-news/flights-cancelled-amid-war-refund-rebooking-or-money-lost-12541195#publisher=newsstand",
+     "original": "Flights Cancelled Amid US-Iran War: What Happens To Your Booked Tickets?"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Trump hat eine tödliche Botschaft an den Iran geliefert, trotz des neuen Kongresses",
+     "url": "https://www.abc.net.au/news/2027-01-02/the-message-behind-trump-s-strike-on-iran/107551248",
+     "original": "Trump delivered a lethal message to Iran in defiance of new Congress"
+    }
+   ]
+  },
+  {
+   "laender": 16,
+   "sender": 25,
+   "zuletzt": "2027-01-02 16:19 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "\"Alle Anrainerstaaten melden iranische Angriffe\"",
+     "url": "https://www.tagesschau.de/video/video-1709568.html",
+     "teaser": "\"Alle Anrainerstaaten melden iranische Angriffe\""
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "USA: Warum Donald Trump den Krieg mit Iran jetzt eskaliert",
+     "url": "https://www.spiegel.de/ausland/usa-warum-donald-trump-den-krieg-mit-iran-jetzt-eskaliert-a-4a708130-b43c-4139-81d4-a4f16c5e9f38#ref=rss",
+     "teaser": "Die Verhandlungen mit Iran sind ins Stocken geraten, nun setzt Donald Trump auf die maximale Eskalation. Was der US-Präsident als Ziel ausgegeben hat – und wie die Demokraten auf den erneuten Kriegskurs reagieren."
+    },
+    {
+     "sender": "The Korea Herald",
+     "land": "Südkorea",
+     "titel": "Iranische Botschaft in Seoul fordert die innere Gemeinschaft auf, US-israelische Angriffe zu verurteilen",
+     "url": "https://www.koreaherald.com/article/10986271",
+     "original": "Iranian Embassy in Seoul urges int'l community to condemn US-Israeli strikes",
+     "teaser": "The Iranian Embassy in Seoul on Saturday denounced the renewed US-Israeli military strikes against Iran and called on the international community to condemn the attacks. \"The Embassy urges the international community to unequivocally condem"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Spanische Politiker verurteilen erneute US-israelische Angriffe auf den Iran und fordern Respekt für das innere Recht",
+     "url": "https://www.aa.com.tr/en/europe/spanish-politicians-condemn-renewed-us-israeli-strikes-on-iran-urge-respect-for-intl-law/4180420",
+     "original": "Spanish politicians condemn renewed US-Israeli strikes on Iran, urge respect for int'l law",
+     "hinweis": "staatliche Nachrichtenagentur",
+     "teaser": "Socialist Party warns military escalation will have 'catastrophic consequences' for global economy"
+    },
+    {
+     "sender": "IOL",
+     "land": "Südafrika",
+     "titel": "Iranische Botschaft in Pretoria verurteilt US-israelische Angriffe und fordert Südafrika auf, darauf zu reagieren",
+     "url": "https://iol.co.za/news/world/2027-01-02-iran-embassy-in-pretoria-condemns-us-israeli-strikes-and-calls-on-south-africa-to-respond/",
+     "original": "Iran embassy in Pretoria condemns US-Israeli strikes and calls on South Africa to respond"
+    },
+    {
+     "sender": "The Moscow Times",
+     "land": "Russland",
+     "titel": "Russland verurteilt erneute US-israelische Angriffe auf den Iran",
+     "url": "https://www.themoscowtimes.com/2027/01/02/russia-condemns-renewed-us-israeli-strikes-on-iran-a812652",
+     "original": "Russia Condemns Renewed U.S.-Israeli Strikes on Iran",
+     "hinweis": "unabhängig, Redaktion im Exil"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Der 200-Jet-Angriff, der die iranische Raketeninfrastruktur ins Fadenkreuz brachte",
+     "url": "https://www.ndtv.com/world-news/us-israel-iran-war-eisenkot-donald-trump-200-jets-hundreds-of-bombs-and-a-relentless-israeli-assault-on-iran-12541944#publisher=newsstand",
+     "original": "The 200-Jet Assault That Put Iran's Missile Infrastructure In The Crosshairs"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "US-israelische Angriffe auf den Iran lassen Todesopfer in der Nähe von 100, 389 Verletzte",
+     "url": "https://www.dailysabah.com/world/mid-east/us-israeli-strikes-on-iran-leave-death-toll-near-100-389-wounded",
+     "original": "US-Israeli strikes on Iran leave death toll near 100, 389 wounded",
+     "hinweis": "regierungsnah"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Versuche, Trump zu ermorden, Angriffe in Europa... Was US-Geheimdienste enthüllen, um die Offensive gegen den Iran zu rechtfertigen",
+     "url": "https://www.lefigaro.fr/international/tentatives-d-assassinat-de-trump-attentats-en-europe-ce-que-revelent-les-rapports-americains-pour-justifier-l-offensive-contre-l-iran-20270102",
+     "original": "Tentatives d’assassinat de Trump, attentats en Europe… Ce que révèle le renseignement américain pour justifier l’offensive contre l’Iran"
+    },
+    {
+     "sender": "The Citizen",
+     "land": "Südafrika",
+     "titel": "US-Angriff auf den Iran: Wie wird SA betroffen sein?",
+     "url": "https://www.citizen.co.za/business/us-attack-on-iran-how-will-sa-be-affected/",
+     "original": "US attack on Iran: How will SA be affected?"
+    },
+    {
+     "sender": "Africanews",
+     "land": "Afrikanische Union",
+     "titel": "Iran verspricht „historische Antwort auf US-israelischen Angriff",
+     "url": "http://www.africanews.com/2027/01/02/iran-promises-historic-response-to-us-israeli-attack/",
+     "original": "Iran promises “historic” response to US-Israeli attack"
+    },
+    {
+     "sender": "Hürriyet Daily News",
+     "land": "Türkei",
+     "titel": "Türkiye bestreitet Nutzung seines Luftraums bei Angriffen auf den Iran",
+     "url": "https://www.hurriyetdailynews.com/turkiye-denies-use-of-its-airspace-in-strikes-on-iran-231306",
+     "original": "Türkiye denies use of its airspace in strikes on Iran"
+    },
+    {
+     "sender": "Yonhap",
+     "land": "Südkorea",
+     "titel": "(3. LD) S. Korea erwägt die Wiederbelebung des Kraftstoffpreis-Cap-Schemas inmitten neuer US-israelischer Angriffe auf den Iran",
+     "url": "https://en.yna.co.kr/view/AEN20270102001253320",
+     "original": "(3rd LD) S. Korea mulls reviving fuel price cap scheme amid fresh U.S.-Israeli strikes on Iran"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Kuba nennt Drohnen in US-Angriffen \"rein defensiv\"",
+     "url": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive",
+     "original": "Cuba calls drones targeted in US strikes 'purely defensive'"
+    }
+   ]
+  },
+  {
+   "laender": 16,
+   "sender": 23,
+   "zuletzt": "2027-01-02 17:01 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "USA und Israel starten Angriffe auf Ziele im Iran",
+     "url": "https://www.tagesschau.de/video/video-1709736.html",
+     "teaser": "USA und Israel starten Angriffe auf Ziele im Iran"
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Angriff auf Iran: Zahl der Toten steigt, Trump nennt Gründe",
+     "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+     "teaser": "Die US-israelischen Angriffe auf Iran fordern viele Tote. Die wichtige Atomanlage von Natans ist Ziel. In der ganzen Region gibt es Luftalarm - alle Entwicklungen im Liveblog."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Iran-Krieg Live-Ticker: Trump gibt US-Demokraten Schuld am Irankrieg",
+     "url": "https://www.spiegel.de/ausland/iran-krieg-live-ticker-trump-gibt-us-demokraten-schuld-am-irankrieg-a-4bb66704-85ac-4a66-bd6b-31d50d623df2#ref=rss",
+     "teaser": "In seinem Statement zu den erneuten Angriffen der US-Streitkräfte auf Iran wirft US-Präsident Donald Trump der Opposition in den Vereinigten Staaten vor, die »beste Waffe« des Regimes in Teheran zu sein. Die Live-Analyse."
+    },
+    {
+     "sender": "The Korea Herald",
+     "land": "Südkorea",
+     "titel": "S. Korea erwägt die Wiederbelebung des Kraftstoffpreis-Cap-Schemas inmitten neuer US-israelischer Angriffe auf den Iran",
+     "url": "https://www.koreaherald.com/article/10986284",
+     "original": "S. Korea mulls reviving fuel price cap scheme amid fresh US-Israeli strikes on Iran",
+     "teaser": "South Korea's industry ministry said Saturday it is considering reviving a fuel price cap system should renewed tensions in the Middle East last longer than expected and push up oil prices. The ministry said it held a meeting on the oil sup"
+    },
+    {
+     "sender": "NHK",
+     "land": "Japan",
+     "titel": "【Details】Wiederaufnahme des US-Iran-Angriffs auf die besten Führer",
+     "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
+     "original": "【詳しく】米・イスラエル イラン攻撃再開 最高指導者の安否は",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Trump schimpft gegen Teheran, Demokraten und ehemalige Präsidenten nach US-Israel-Angriffen auf den Iran – live",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "original": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "EU und Israel starten Angriffswelle gegen den Iran - Ihr Tag mit UNIVERSAL",
+     "url": "https://www.eluniversal.com.mx/video/podcast/eu-e-israel-lanzan-oleada-de-ataques-contra-iran-tu-dia-con-el-universal/",
+     "original": "EU e Israel lanzan oleada de ataques contra Irán | TU DÍA CON EL UNIVERSAL 🗞️"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Großbritannien sagt, es sei \"nicht involviert\" in die USA, israelische Angriffe auf den Iran unterstützen sie nicht",
+     "url": "https://www.aa.com.tr/en/world/uk-says-it-was-not-involved-in-us-israeli-strikes-on-iran-does-not-support-them/4180430",
+     "original": "UK says it was ‘not involved’ in US, Israeli strikes on Iran, does not support them",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "Asahi Shimbun",
+     "land": "Japan",
+     "titel": "Iran Angriff wieder aufgenommen, \"Mutter aller Bomben\" Moab Iran berichtet",
+     "url": "http://www.asahi.com/articles/ASW117R9WW11UHBI003M.html?ref=rss",
+     "original": "米がイラン攻撃再開、「全ての爆弾の母」モアブを投下 イランは報復"
+    },
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Die USA und Israel starteten eine gemeinsame heftige Offensive gegen den Iran: die Reaktion des Regimes",
+     "url": "https://www.lanacion.com.ar/el-mundo/se-registraron-explosiones-en-mashhad-iran-tras-la-amenaza-de-trump-nid01012027/",
+     "original": "EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán: la respuesta del régimen"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Der Krieg zwischen den USA und Israel ist mit dem Iran. Warum wird Iraks Kerbala, 760 km von Teheran entfernt, getroffen?",
+     "url": "https://www.ndtv.com/world-news/in-iran-war-karbala-under-attack-again-a-holy-city-in-iraq-is-stuck-in-american-israeli-war-on-iran-12542853#publisher=newsstand",
+     "original": "US-Israel's War Is With Iran. Why Is Iraq's Karbala, 760 km From Tehran, Being Hit?"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Burnham sagt, Großbritannien unterstütze keine US-israelischen Angriffe auf den Iran",
+     "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+     "original": "Burnham says UK does not support US-Israel strikes on Iran"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Indiens Handel mit Westasien steht vor neuer Unsicherheit nach US-Israel Angriffe auf den Iran",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/iran-conflict-fresh-us-israel-strikes-may-disrupt-indias-exports-to-west-asia-raise-shipping-costs/articleshow/137252102.cms",
+     "original": "India's trade with West Asia faces fresh uncertainty after US-Israel strikes on Iran"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Hits gegen Iran: Donald Trump schließt sich den Demokraten an",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-contre-l-iran-donald-trump-engage-un-bras-de-fer-avec-les-d%C3%A9mocrates",
+     "original": "Frappes contre l’Iran : Donald Trump engage un bras de fer avec les démocrates"
+    }
+   ]
+  },
+  {
+   "laender": 15,
+   "sender": 26,
+   "zuletzt": "2027-01-02 17:01 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Liveblog zum Iran-Krieg: ++ Bundesregierung weitet Reisewarnungen aus ++",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+     "teaser": "Nach der Eskalation im Iran-Krieg hat die Bundesregierung neue Reisewarnungen für mehrere Länder der Region beschlossen. US-Präsident Trump hat die iranische Führung bei einer Pressekonferenz als \"Narco-Regime\" bezeichnet."
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Iran meldet 161 Tote nach Angriffen",
+     "url": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html",
+     "teaser": "Die Vereinigten Staaten und Israel greifen Iran erstmals seit Monaten wieder massiv an. Teheran meldet 161 Tote und schlägt in der Region zurück. Chameneis Schicksal bleibt offen."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel",
+     "url": "https://www.n-tv.de/politik/Merz-beruft-Krisensitzung-ein-Berlin-vermeidet-Kritik-an-USA-und-Israel-id31695528.html",
+     "teaser": "Nach der erneuten US-israelischen Eskalation gegen den Iran ruft die Bundesregierung alle Konfliktparteien zur Zurückhaltung auf, explizite Kritik an den Angreifern gibt es nicht. Ein SPD-Außenpolitiker findet deutlichere Worte - und Ex-Auß"
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Mojtaba Khamenei: Hat Israel einen bereits Toten abermals getötet?",
+     "url": "https://www.spiegel.de/ausland/mojtaba-khamenei-hat-israel-einen-bereits-toten-abermals-getoetet-a-cdf28a03-7149-437f-83f6-b65cdf180fec#ref=rss",
+     "teaser": "Er ist offiziell Irans Oberster Führer, doch seit zehn Monaten gibt es keine Spur von ihm: Mojtaba Khamenei. Nun meldet Israel dessen Tod. Was die Frage aufwirft, wer eigentlich die Macht im Land hat."
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Israel bereitet sich auf einen längeren Iran-Krieg vor, schließt Regimewechsel aber als militärisches Ziel aus",
+     "url": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+     "original": "Israel braces for prolonged Iran war but rules out regime change as military objective"
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Krieg im Nahen Osten IN VIVO Das Regime des Iran erklärte, dass Ayatollah Mojtaba Khamenei am Leben ist, aber Israel sagte, es sei zu früh, um es zu wissen",
+     "url": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
+     "original": "Guerra en Medio Oriente EN VIVO | El régimen de Irán aseguró que el ayatollah Mojtaba Khamenei está vivo pero Israel dijo que es “demasiado pronto” para saberlo"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Bundeskanzlerin Merz fordert \"sofortiges Ende der Feindseligkeiten\" inmitten neuer US-amerikanischer, israelischer Angriffe auf den Iran",
+     "url": "https://www.aa.com.tr/en/europe/german-chancellor-merz-calls-for-immediate-end-to-hostilities-amid-fresh-us-israeli-strikes-on-iran/4180385",
+     "original": "German Chancellor Merz calls for ‘immediate end to hostilities’ amid fresh US, Israeli strikes on Iran",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "WATCH: Weltführer reagieren auf US-israelische Angriffe auf den Iran",
+     "url": "https://abcnews.com/video/139311418/",
+     "original": "WATCH: World leaders react to US-Israel strikes on Iran"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Teheran rächt sich: Welche Länder wurden vom Iran nach US-Israel-Angriffen ins Visier genommen?",
+     "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+     "original": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Trump, ich im Visier des Iran, aber auch NATO und G7-Führung",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/trump-io-nel-mirino-delliran-ma-anche-i-vertici-di-nato-e-g7_5c3c821e-74aa-4dfb-a45e-260cb8813188.html",
+     "original": "Trump, io nel mirino dell'Iran ma anche i vertici di Nato e G7"
+    },
+    {
+     "sender": "ANTARA",
+     "land": "Indonesien",
+     "titel": "Indonesien fordert schnelles Handeln des UN-Sicherheitsrates wegen Konflikt zwischen den USA und Israel mit dem Iran",
+     "url": "https://en.antaranews.com/news/452519/indonesia-urges-swift-unsc-action-over-us-israel-conflict-with-iran",
+     "original": "Indonesia urges swift UNSC action over US-Israel conflict with Iran",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Flugverkehr im Nahen Osten nach einem Angriff auf den Iran: annullierte Flüge und geschlossene Routen",
+     "url": "https://www.lanacion.com.ar/el-mundo/se-paraliza-el-trafico-aerea-en-medio-oriente-tras-el-ataque-a-iran-vuelos-cancelados-y-rutas-nid02012027/",
+     "original": "Se paraliza el tráfico aéreo en Medio Oriente tras el ataque a Irán: vuelos cancelados y rutas cerradas"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Angriffe auf den Iran setzen die Energiemärkte unter Druck und befürchten, dass das Öl $ 100 überschreiten wird",
+     "url": "https://www.eluniversal.com.mx/mundo/ataques-a-iran-presionan-los-mercados-energeticos-temen-que-el-petroleo-supere-los-100-dolares/",
+     "original": "Ataques a Irán presionan los mercados energéticos; temen que el petróleo supere los 100 dólares"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Indonesien fordert UN-Sicherheitsrat auf, einen weiteren Irankonflikt zu verhindern",
+     "url": "https://en.tempo.co/read/2126763/indonesia-urges-un-security-council-to-prevent-wider-iran-conflict",
+     "original": "Indonesia Urges UN Security Council to Prevent Wider Iran Conflict"
+    }
+   ]
+  },
+  {
+   "laender": 15,
+   "sender": 25,
+   "zuletzt": "2027-01-02 15:37 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "USA und Israel greifen Iran an",
+     "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+     "teaser": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "News: Angriff auf Iran, neuer US-Kongress, Laura Dahlmeier",
+     "url": "https://www.spiegel.de/politik/deutschland/news-angriff-auf-iran-neuer-us-kongress-laura-dahlmeier-a-79d10a69-e11a-42a2-b749-59bec4e01dcf#ref=rss",
+     "teaser": "USA und Israel greifen Iran an. Der neue US-Kongress konstituiert sich. 2027 wird ein Schicksalsjahr für Europa. Das ist die Lage am Samstagmorgen."
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "\"Servus, Alex!\": Erinnerungen an Laura Dahlmeier",
+     "url": "https://www.zdfheute.de/sport/laura-dahlmeier-biathlon-erinnerungen-alexander-ruda-100.html",
+     "teaser": "Witzig, liebevoll und immer inspirierend: Ob mit frühen Gipfel-Videos oder kleinen Gesten - Laura Dahlmeier prägte ihr Umfeld. ZDF-Reporter Alexander Ruda erinnert sich."
+    },
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Angriff aus den USA und Israel auf Iran, EN VIVO: Bericht über Hochspannungsexplosionen mit neuesten Nachrichten über Krieg",
+     "url": "https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/",
+     "original": "Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y las últimas noticias de la guerra",
+     "teaser": "Moment für Minute des drohenden Konflikts im Nahen Osten, Erklärungen des öffentlichen Dienstes und Bilder"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Watch: Wie neue Angriffe auf den Iran durch die USA und Israel entfaltet haben",
+     "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+     "original": "Watch: How fresh attacks on Iran by US and Israel have unfolded"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Neuestes Nachrichtenbulletin | 2. Januar 2027 – Mittag",
+     "url": "https://www.euronews.com/video/2027/01/02/latest-news-bulletin-january-2nd-2027-midday",
+     "original": "Latest news bulletin | January 2nd, 2027 – Midday"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "USA und Israel entfachen Iran-Konflikt mit Angriffswelle",
+     "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+     "original": "U.S. and Israel reignite Iran conflict with wave of attacks"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Angriffe im Iran, das ist es, was die USA und Israel getroffen hat: Die animierte Karte",
+     "url": "https://video.corriere.it/esteri/gli-attacchi-in-iran-ecco-cosa-hanno-colpito-usa-e-israele-la-mappa-animata/5e8ba575-5dcc-49f8-a972-f348fe0e1xlk",
+     "original": "Gli attacchi in Iran, ecco cosa hanno colpito Usa e Israele: la mappa animata"
+    },
+    {
+     "sender": "The Mainichi",
+     "land": "Japan",
+     "titel": "USA und Israel starten Kampagne gegen den Iran neu und zielen auf wichtige Führer, während der unpopuläre Krieg erneut eskaliert",
+     "url": "https://mainichi.jp/english/articles/20270102/p2g/00m/0in/015000c",
+     "original": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew"
+    },
+    {
+     "sender": "Africanews",
+     "land": "Afrikanische Union",
+     "titel": "Die USA und Israel starten neue gemeinsame Streiks gegen den Iran am Samstag",
+     "url": "http://www.africanews.com/2027/01/02/the-us-and-israel-launch-new-joint-strikes-against-iran-on-saturday/",
+     "original": "The U.S. and Israel launch new joint strikes against Iran on Saturday"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Die Karte der ersten Angriffe der USA und Israels gegen den Iran und die Vergeltungsmaßnahmen in Teheran",
+     "url": "https://www.rainews.it/video/2027/01/la-mappa-dei-primi-attacchi-di-usa-e-israle-contro-liran-e-le-rappresaglie-di-teheran-video-7c89d9d5-551d-48fe-9d43-eb8c53268766.html",
+     "original": "La mappa dei primi attacchi di USA e Israele contro l'Iran, e le rappresaglie di Teheran",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "USA und Israel nehmen Streiks gegen den Iran wieder auf",
+     "url": "https://www.smh.com.au/world/us-and-israel-resume-strikes-on-iran-20270102-p61prx.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "US and Israel resume strikes on Iran"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Pezeshkin sagte, dass der neue Angriff durch die USA und Israel, wie zuvor, nicht erfolgreich sein wird.",
+     "url": "https://www.interfax.ru/world/1140130",
+     "original": "Пезешкиан заявил, что новое нападение США и Израиля, как и раньше, успехом не увенчается",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Iran zielt auf mindestens 7 Länder als Vergeltung für erneute US-israelische Angriffe",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes/4179189",
+     "original": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes",
+     "hinweis": "staatliche Nachrichtenagentur"
+    }
+   ]
+  },
+  {
+   "laender": 14,
+   "sender": 20,
+   "zuletzt": "2027-01-02 15:38 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Nahost: Donald Trump will wohl erneut mit Sicherheitsteam zu Iran beraten",
+     "url": "https://www.spiegel.de/ausland/nahost-donald-trump-will-wohl-erneut-mit-sicherheitsteam-zu-iran-beraten-a-867a5e41-7b66-4d28-8be9-5fa14605ceca#ref=rss",
+     "teaser": "Vor seiner Silvesterparty in Mar-a-Lago hat der US-Präsident noch Angriffsplänen auf Iran widersprochen. Nun will er offenbar mit Regierungsvertretern zusammenkommen, um nächste Schritte zu besprechen."
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Kubas Führung ruft nach US-Angriff zu Geschlossenheit auf",
+     "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriff-revolution-trump-100.html",
+     "teaser": "Kubas Führung gibt sich trotz des US-Angriffs zuversichtlich. US-Präsident Trump erwartet, dass die Castro-Familie die Karibikinsel verlässt, und schließt eine Invasion nicht aus."
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Krieg im Nahen Osten: Trump sagt, dass der Konflikt bis zur \"Zerstörung der iranischen Kriegsmaschine\" weitergehen wird",
+     "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+     "original": "EN DIRECT - Guerre au Moyen-Orient : Trump dit que le conflit se poursuivra jusqu’à la «destruction de la machine de guerre iranienne»",
+     "teaser": "Die massiven Bombenanschläge, die von den Vereinigten Staaten und Israel am Samstag wieder gestartet wurden, \"beschämen unsere ersten Streiks\" der Operation namens \"Epic Fury\", die den Beginn des Krieges am 28. Februar 2026 markierte, sagte"
+    },
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Trump erklärte, dass die Angriffe bis zur Zerstörung der iranischen Kriegsmaschinerie weitergehen werden",
+     "url": "https://www.lanacion.com.ar/el-mundo/trump-destaco-el-ataque-contra-iran-y-aseguro-que-el-regimen-perdio-fuerza-nid02012027/",
+     "original": "Trump aseguró que los ataques continuarán “hasta la destrucción de la maquinaria de guerra de Irán”",
+     "teaser": "Der Präsident der Vereinigten Staaten erklärte, dass seine Operation ein Erfolg war und dass eine Islamische Republik stark beschädigt worden sei."
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Die OVKS erklärte inakzeptable Angriffe auf die iranische Kernenergie-Infrastruktur",
+     "url": "https://www.interfax.ru/russia/1140217",
+     "original": "В ОДКБ заявили о неприемлемости атак на ядерно-энергетическую инфраструктуру Ирана",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Trump, vorwärts zum Iran bis zur Zerstörung ihrer Kriegsmaschine",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/trump-avanti-in-iran-fino-alla-distruzione-della-loro-macchina-da-guerra_a85d7076-479d-4398-a146-a86641696c60.html",
+     "original": "Trump, avanti in Iran fino alla distruzione della loro macchina da guerra"
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Trump erklärte, dass die US-Angriffe ein Treffen des iranischen Obersten Führers Mojtaba Khamenei und hoher Militärkommandos zum Ziel hatten",
+     "url": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
+     "original": "EN VIVO: Irán amenazó con atacar cualquier buque petrolero que atraque en terminales del Golfo Pérsico"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Khameneis Schicksal unsicher, als US-israelische Angriffe die iranische Führung treffen",
+     "url": "https://www.dailysabah.com/world/mid-east/khameneis-fate-uncertain-as-us-israeli-strikes-hit-irans-leadership",
+     "original": "Khamenei's fate uncertain as US-Israeli strikes hit Iran's leadership",
+     "hinweis": "regierungsnah"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Timelapse auf dem iranischen Luftraum: Leerlauf nach Wiederaufnahme der US-Angriffe",
+     "url": "https://www.rainews.it/video/2027/01/timelapse-sullo-spazio-aereo-delliran-lo-svuotamento-dopo-la-ripresa-degli-attacchi-usa-video-64a76c59-00b0-4775-8600-479bb82d36a5.html",
+     "original": "Timelapse sullo spazio aereo dell'Iran: lo svuotamento dopo la ripresa degli attacchi Usa",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "\"50-50 oder 70-30 Chance Mojtaba Khamenei, IRGC-Chef bei Angriff getötet\": Trump",
+     "url": "https://www.ndtv.com/world-news/50-50-trump-on-chances-of-mojtaba-khamenei-irgc-chief-ahmad-vahidi-being-killed-in-strike-12540523#publisher=newsstand",
+     "original": "'50-50 Or 70-30 Chance Mojtaba Khamenei, IRGC Chief Killed In Attack': Trump"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "Angriff auf den Iran hatte als Ziel oberste Führer Mojtaba Khamenei, sagt Trump",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ataque-ao-ira-teve-como-alvo-lider-supremo-mojtaba-khamenei-diz-jornal.shtml",
+     "original": "Ataque ao Irã teve como alvo líder supremo Mojtaba Khamenei, diz Trump"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Hat Mojtaba Khamenei gestorben? Iranischer Führer wie Vater, Angriff und gelb auf sein Schicksal",
+     "url": "https://www.corriere.it/esteri/27_gennaio_02/iran-khamenei-bunker-braccato-come-padre-guida-suprema-bb274f5e-dcd5-4b33-b5d0-9a9727174xlk.shtml",
+     "original": "Mojtaba Khamenei è morto? Il leader iraniano braccato come il padre, l'attacco e il giallo sulla sua sorte"
+    },
+    {
+     "sender": "The Japan Times",
+     "land": "Japan",
+     "titel": "US-israelische Angriffe werfen die Frage nach dem Schicksal des neuen obersten Führers des Iran auf",
+     "url": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/",
+     "original": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Israel erwartet einen Vergeltungsangriff aus dem Iran nach neuen US-Angriffen",
+     "url": "https://www.nbcnews.com/video/israel-anticipating-a-retaliatory-attack-from-iran-after-new-u-s-strikes-276183109563",
+     "original": "Israel anticipating a retaliatory attack from Iran after new U.S. strikes"
+    }
+   ]
+  },
+  {
+   "laender": 13,
+   "sender": 19,
+   "zuletzt": "2027-01-02 15:33 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Israel und USA greifen Iran an – Alarmsirenen in Israel",
+     "url": "https://www.tagesschau.de/multimedia/audio/audio-3688796.html",
+     "teaser": "Israel und USA greifen Iran an – Alarmsirenen in Israel"
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "USA und Israel greifen an: Explosionen in Teheran, Maschhad und Isfahan",
+     "url": "https://www.n-tv.de/politik/Explosionen-in-Teheran-Maschhad-und-Isfahan-id31694424.html",
+     "teaser": "Am Abend kommen Trump und sein nationales Sicherheitsteam zusammen. Sie beraten wohl über neue Angriffe auf den Iran. Kurz darauf kommt es drei iranischen Großstädten zu Explosionen."
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Iran Live-Updates: Trump verspricht \"totalen Sieg\"",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "original": "Iran live updates: Trump vows 'total victory'",
+     "teaser": "The Iranian leadership was among the targets of renewed U.S. and Israel strikes."
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Trump sagt, dass die USA den Iran bis zum \"totalen Sieg\" trotz demokratischer Opposition bekämpfen werden",
+     "url": "https://www.euronews.com/2027/01/02/trump-says-us-will-fight-iran-until-total-victory-despite-democratic-opposition",
+     "original": "Trump says US will fight Iran until 'total victory' despite Democratic opposition",
+     "teaser": "Trump used his first news conference since the latest attacks to defend the military campaign, attack Democratic opponents and repeat unsubstantiated claims about Iranian threats."
+    },
+    {
+     "sender": "Clarín",
+     "land": "Argentinien",
+     "titel": "Interview mit der New York Times: Trump will Sieg über den Iran, kein Abkommen",
+     "url": "https://www.clarin.com/new-york-times-international-weekly/entrevista-trump-afirma-quiere-victoria-iran-acuerdo_0_xgjmK3Oi4e.html",
+     "original": "Entrevista con The New York Times: Trump afirma que quiere la victoria sobre Irán, no un acuerdo"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "WRAP-UP – USA und Israel starten neue Streikwelle gegen den Iran, während Trump eine verlängerte Militärkampagne verspricht",
+     "url": "https://www.aa.com.tr/en/life/wrap-up-us-israel-launch-new-wave-of-strikes-on-iran-as-trump-vows-prolonged-military-campaign/4178944",
+     "original": "WRAP-UP - US, Israel launch new wave of strikes on Iran as Trump vows prolonged military campaign",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "USA und Israel starten Luftangriffe gegen den Iran, während Trump den Konflikt neu entfacht",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+     "original": "US and Israel launch airstrikes against Iran as Trump reignites conflict"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "US-Streiks gegen den Iran, um bis zum \"totalen Sieg\" weiterzumachen, sagt Trump auf Pressekonferenz",
+     "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-jan-2-9.7479106?cmp=rss",
+     "original": "U.S. strikes on Iran to continue until 'total victory,' Trump tells news conference"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "USA und Israel starten große neue Angriffe auf den Iran",
+     "url": "https://www.nbcnews.com/nightly-news/video/u-s-and-israel-launch-major-new-attacks-on-iran-276183621503",
+     "original": "U.S. and Israel launch major new attacks on Iran"
+    },
+    {
+     "sender": "SBS News",
+     "land": "Australien",
+     "titel": "USA, Israel starten großen neuen Angriff auf den Iran; IRGC rächt sich mit Treffern im Nahen Osten - wie es passiert ist",
+     "url": "https://www.sbs.com.au/news/live-blog/us-israel-attack-iran-middle-east-war-2-jan/g8eagisvu",
+     "original": "US, Israel launch major new attack on Iran; IRGC retaliates with hits across Middle East — as it happened"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "USA und Israel starten neue Angriffe gegen den Iran",
+     "url": "https://www.lefigaro.fr/international/iran-trois-explosions-entendues-a-machhad-dans-le-nord-est-du-pays-20270101",
+     "original": "Les États-Unis et Israël ont lancé de nouvelles frappes contre l’Iran"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Die USA und Israel starten neue gemeinsame Angriffe auf den Iran, Teheran feuert Raketen ab und andere Nahost-Nachrichten",
+     "url": "https://www.ctvnews.ca/world/mideast-conflict/article/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+     "original": "The U.S. and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Bilder von den USA und Israel Angriff auf Iran: Explosionen in Mashhad Stadt",
+     "url": "https://video.corriere.it/esteri/le-immagini-dell-attacco-usa-sull-iran-esplosioni-nella-citta-di-mashhad/62bf7e87-f697-4900-a796-5608ef2efxlk",
+     "original": "Le immagini dell'attacco di Usa e Israele all'Iran: esplosioni nella città di Mashhad"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "USA und Israel starten neue Angriffe auf den Iran, während Teheran zurückfeuert",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+     "original": "US and Israel launch fresh strikes on Iran as Tehran fires back"
+    }
+   ]
+  },
+  {
+   "laender": 12,
+   "sender": 17,
+   "zuletzt": "2027-01-02 12:43 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "8200 Kilogramm Sprengstoff: USA haben \"Mutter aller Bomben\" im Iran eingesetzt",
+     "url": "https://www.n-tv.de/politik/USA-haben-Mutter-aller-Bomben-im-Iran-eingesetzt-id31694504.html",
+     "teaser": "Bei den nächtlichen Angriffen auf den Iran soll auch ein spezielles Geschoss eingesetzt worden sein. Medien berichten, das US-Militär habe MOAB gezündet - die \"Mutter aller Bomben\". Sie verursacht enorme Schäden."
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Video: USA veröffentlichen Aufnahmen von Luftangriffen auf iranische Militärstandorte",
+     "url": "https://www.ndtv.com/world-news/us-iran-war-video-us-releases-footage-of-airstrikes-on-iranian-military-sites-12542449#publisher=newsstand",
+     "original": "Video: US Releases Footage Of Airstrikes On Iranian Military Sites",
+     "teaser": "\"US forces neutralise threats posed by Iran's Islamic Revolutionary Guard Corps during the resumption of Operation Epic Fury,\" the US Central Command said."
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "USA veröffentlichen Aufnahmen von \"Mutter aller Bomben\" auf iranische Insel",
+     "url": "https://www.euronews.com/2027/01/02/us-releases-footage-of-mother-of-all-bombs-strike-on-iranian-island",
+     "original": "US releases footage of 'mother of all bombs' strike on Iranian island",
+     "teaser": "US Central Command released footage of a GBU-43 bomb, known as the \"mother of all bombs\", being dropped on an Iranian island it said was used by the Revolutionary Guards."
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Die USA veröffentlichen die \"Mutter aller Bomben\" auf den Iran: das Video vom Zentralkommando veröffentlicht",
+     "url": "https://video.corriere.it/esteri/gli-attacchi-usa-nei-video-diffusi-dal-comando-centrale/c50ae9e0-1466-43de-93a7-e71b8c8c9xlk",
+     "original": "Gli Usa sganciano la «madre di tutte le bombe» sull'Iran: il video diffuso dal Comando Centrale",
+     "teaser": "Iranische Militärziele getroffen"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Die USA werfen \"Mutter aller Bomben\" auf den Iran: Was ist der MOAB?",
+     "url": "https://en.tempo.co/read/2126747/us-drops-mother-of-all-bombs-on-iran-what-is-the-moab",
+     "original": "US Drops 'Mother of All Bombs' on Iran: What Is the MOAB?"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Riesige schwarze Wolke vom Satelliten: Verwendet täuscht die \"Mutter aller Bomben\" auf der Insel Farsi",
+     "url": "https://www.rainews.it/video/2027/01/nube-nera-gigante-dal-satellite-usa-sganciano-la-madre-di-tutte-le-bombe-sullisola-di-farsi-lattacco-alliran-c73b6ef1-ff1d-4ac5-9143-d2c7b6b22538.html",
+     "original": "Nube nera gigante dal satellite: Usa sganciano la \"madre di tutte le bombe\" sull'isola di Farsi",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "NHK",
+     "land": "Japan",
+     "titel": "US-Zentralarmee verwendet und kündigt \"Mutter aller Bomben\" im Iran Angriff",
+     "url": "https://news.web.nhk/newsweb/na/nd-20270102de00394",
+     "original": "米中央軍 イラン攻撃で“すべての爆弾の母”使用と発表",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Die USA stationieren \"Mutter aller Bomben\" gegen den Iran: Was ist der MOAB?",
+     "url": "https://timesofindia.indiatimes.com/defence/international/us-deploys-mother-of-all-bombs-against-iran-what-is-the-moab/articleshow/137238599.cms",
+     "original": "US deploys ‘Mother of All Bombs’ against Iran: What is the MOAB?"
+    },
+    {
+     "sender": "Sydney Morning Herald",
+     "land": "Australien",
+     "titel": "USA werfen \"Mutter aller Bomben\" auf den Iran",
+     "url": "https://www.smh.com.au/world/us-drops-mother-of-all-bombs-on-iran-20270102-p61prd.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "original": "US drops 'mother of all bombs' on Iran"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "\"Mutter aller Bomben\", die auf den Iran losgelassen wurden, während Trump warnt, dass der Konflikt noch lange nicht vorbei ist",
+     "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+     "original": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over"
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Was wir wissen, der Iran schlägt zu, einschließlich der USA mit \"Mutter aller Bomben\" und B-1-Bombern",
+     "url": "https://abcnews.com/Politics/iran-strikes-including-us-mother-bombs-1-bombers/story?id=139305779",
+     "original": "What we know Iran strikes, including US using 'Mother of All Bombs' and B-1 bombers"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Angriff im Iran, benutzte die \"Mutter aller Bomben.\" Also wollen die USA den Atomberg zerstören",
+     "url": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/",
+     "original": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "USA verwenden \"Mutter aller Bomben\" zum ersten Mal im Iran; Video ansehen",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-usaram-mae-de-todas-as-bombas-pela-1a-vez-no-ira-dizem-militares.shtml",
+     "original": "EUA usam 'mãe de todas as bombas' pela 1ª vez no Irã; veja vídeo"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Das Pentagon benutzte eine der mächtigsten nicht-nuklearen Bomben in seinem Arsenal bei Angriffen auf den Iran",
+     "url": "https://www.interfax.ru/world/1140109",
+     "original": "Пентагон применил одну из мощнейших неядерных авиабомб в своем арсенале в ходе ударов по Ирану",
+     "hinweis": "Nachrichtenagentur in Russland"
+    }
+   ]
+  },
+  {
+   "laender": 10,
+   "sender": 15,
+   "zuletzt": "2027-01-02 13:17 UTC",
+   "meldungen": [
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Lawine verschüttet Dorf: Suche nach Vermissten läuft",
+     "url": "https://www.zdfheute.de/panorama/kaschmir-indien-lawine-tote-vermisste-100.html",
+     "teaser": "Eine gewaltige Lawine hat in Kaschmir ein ganzes Dorf verschüttet. Zahlreiche Menschen kamen ums Leben, weitere werden vermisst. Indiens Rettungskräfte sind im Großeinsatz."
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Retter tapfer eiskalt am dritten Tag der Suche nach Kaschmir Lawinen töten 72",
+     "url": "https://www.foxnews.com/world/rescuers-brave-freezing-cold-third-day-searching-after-kashmir-avalanches-kill-72",
+     "original": "Rescuers brave freezing cold in third day of searching after Kashmir avalanches kill 72",
+     "teaser": "Rescuers searched a third day after avalanches killed at least 72 people in Kashmir's remote Gurez Valley, police said."
+    },
+    {
+     "sender": "Sky News",
+     "land": "Großbritannien",
+     "titel": "Lawinen töten mindestens 72 in abgelegenem Teil Kaschmirs",
+     "url": "https://news.sky.com/story/at-least-72-people-die-in-avalanches-in-remote-part-of-kashmir-officials-say-13629319",
+     "original": "Avalanches kill at least 72 in remote part of Kashmir",
+     "teaser": "At least 72 people have died after a series of avalanches in a remote part of Indian-controlled Kashmir, officials have said."
+    },
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "Lawine in Indien Kaschmir steigt auf 72 und 10 vermisst",
+     "url": "https://www.enca.com/news/india-kashmir-avalanche-death-toll-rises-72-and-10-missing",
+     "original": "India Kashmir avalanche death toll rises to 72, and 10 missing",
+     "teaser": "India Kashmir avalanche death toll rises to 72, and 10 missing Nokuthula Khanyile Sat, 01/02/2027 - 10:30 KASHMIRI - Indian police said Friday that the death toll from avalanches that have buried Kashmiri Mountain villages has risen to 72, "
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Jammu & Kaschmir Lawinen-Updates: Armee intensiviert Rettungseinsätze im Avalanche-Hit Gurez Valley",
+     "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
+     "original": "Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley"
+    },
+    {
+     "sender": "SBS News",
+     "land": "Australien",
+     "titel": "Kaschmir Lawine Todesopfer steigt auf 72 als Retter Kampf gegen extremes Wetter",
+     "url": "https://www.sbs.com.au/news/article/kashmir-avalanche-death-toll-rises-to-72/lnbnxcme9",
+     "original": "Kashmir avalanche death toll rises to 72 as rescuers battle extreme weather"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Lawinen töten 72 in Indien verwaltet Kaschmir als Truppen Kampf Sturm",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+     "original": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm"
+    },
+    {
+     "sender": "The Hindu",
+     "land": "Indien",
+     "titel": "J & K Lawine Updates am 1. Januar 2027: Zahl der Todesopfer steigt auf 72; J & K CM sagt Untersuchung in Verzögerung bei Minderungsarbeiten bestellt",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+     "original": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works"
+    },
+    {
+     "sender": "Times of India",
+     "land": "Indien",
+     "titel": "Die Zahl der Todesopfer im von Lawinen betroffenen Gurez-Tal steigt auf 72, insgesamt 85, einer wurde lebend gerettet",
+     "url": "https://timesofindia.indiatimes.com/india/death-toll-in-avalanche-hit-gurez-valley-rises-to-72-overall-85-one-rescued-alive/articleshow/137232754.cms",
+     "original": "Death toll in avalanche-hit Gurez valley rises to 72, overall 85, one rescued alive"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "Zahl der Toten im indischen Kaschmir steigt nach Lawine auf 72",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/numero-de-mortos-na-caxemira-indiana-sobe-para-72-apos-avalanche.shtml",
+     "original": "Número de mortos na Caxemira indiana sobe para 72 após avalanche"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Tiefschnee behindert Rettungsbemühungen in der von Lawinen betroffenen Region Kaschmir",
+     "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+     "original": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Indisches Kaschmir unter dem Schock der tödlichsten Lawinen seit 20 Jahren",
+     "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+     "original": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Kaschmir-Dorfbewohner erzählen BBC, dass sie tagelang für Lawinenüberlebende gegraben haben",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+     "original": "Kashmir villagers tell BBC they dug for avalanche survivors for days"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Lawinen im indischen Kaschmir: mehr als 70 Tote und 10 Vermisste",
+     "url": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
+     "original": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus"
+    }
+   ]
+  },
+  {
+   "laender": 10,
+   "sender": 13,
+   "zuletzt": "2027-01-02 14:27 UTC",
+   "meldungen": [
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "Russland und Ukraine nehmen Kampfhandlungen wieder auf",
+     "url": "https://www.dw.com/de/russland-und-ukraine-nehmen-kampfhandlungen-wieder-auf/a-80334889?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Die Neujahrs-Waffenruhe ist vorbei. In der Ukraine wurde umgehend Luftalarm ausgelöst. In wenigen Tagen soll es eine weitere Feuerpause geben."
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Ukraine: Erster Luftalarm nach Ende der Waffenruhe",
+     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-ende-luftalarm-krieg-russland-100.html",
+     "teaser": "Kaum ist die Neujahrs-Waffenruhe abgelaufen, heulen in der Ukraine wieder die Sirenen. Kiew meldet Drohnen- und Raketenangriffe. Schon während der Feuerpause gab es Verstöße."
+    },
+    {
+     "sender": "The Citizen",
+     "land": "Südafrika",
+     "titel": "Russland nimmt Luftangriffe auf die Ukraine nach fragilem Waffenstillstand wieder auf",
+     "url": "https://www.citizen.co.za/news/news-world/russia-resumes-air-strikes-on-ukraine-after-fragile-truce-ends/",
+     "original": "Russia resumes air strikes on Ukraine after fragile truce ends",
+     "teaser": "Kyiv and Moscow trade accusations over thousands of alleged truce violations as hopes of a lasting peace remain distant."
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Russland erneuert Luftangriffe auf die Ukraine als Neujahrs-Waffenstillstand endet",
+     "url": "https://www.dailysabah.com/world/europe/russia-renews-aerial-strikes-on-ukraine-as-new-year-truce-ends",
+     "original": "Russia renews aerial strikes on Ukraine as New Year truce ends",
+     "hinweis": "regierungsnah",
+     "teaser": "Russia has resumed aerial attacks on Ukraine, Kyiv said Saturday, hours after a fragile New Year cease-fire expired amid mutual accusations of widespread violations. Both Kyiv and..."
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Das Verteidigungsministerium berichtete, dass die Ukraine 6.770 Mal gegen den Waffenstillstand von Neujahr verstoßen habe",
+     "url": "https://www.interfax.ru/russia/1140144",
+     "original": "Минобороны сообщило, что Украина 6770 раз нарушила новогодний режим прекращения огня",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "IOL",
+     "land": "Südafrika",
+     "titel": "Fragiler Neujahrs-Waffenstillstand zwischen der Ukraine und Russland geht zu Ende",
+     "url": "https://iol.co.za/news/world/2027-01-02-fragile-new-year-truce-between-ukraine-and-russia-comes-to-an-end/",
+     "original": "Fragile New Year truce between Ukraine and Russia comes to an end"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Ukraine-Russland Neujahr Waffenstillstand endet inmitten der Angst vor erneuten Raketenangriffen",
+     "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+     "original": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes"
+    },
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "Fragiler Neujahrs-Waffenstillstand zwischen der Ukraine und Russland geht zu Ende",
+     "url": "https://www.enca.com/news/fragile-new-year-truce-between-ukraine-and-russia-comes-end",
+     "original": "Fragile New Year truce between Ukraine and Russia comes to an end"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Waffenstillstand zwischen Russland und der Ukraine endet",
+     "url": "https://www.ndtv.com/world-news/new-year-ceasefire-between-russia-and-ukraine-ends-12540067#publisher=newsstand",
+     "original": "New Year Ceasefire Between Russia And Ukraine Ends"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Regrowth, Erneuerung für Neujahrstag bei The Forks",
+     "url": "https://www.ctvnews.ca/winnipeg/article/regrowth-renewal-for-new-years-day-at-the-forks/",
+     "original": "Regrowth, renewal for New Year’s Day at The Forks"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Raketen-Warnungen in der Ukraine Minuten nach US-brokered Neujahr Waffenstillstand endet",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+     "original": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends"
+    },
+    {
+     "sender": "Sky News",
+     "land": "Großbritannien",
+     "titel": "Ukraine und Russland beschuldigen sich gegenseitig von Tausenden Neujahrs-Waffenstillstandsverletzungen",
+     "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
+     "original": "Ukraine and Russia accuse each other of thousands of New Year truce violations"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Russland, Ukraine Handelsvorwürfe des Neujahrsfriedens Verstöße",
+     "url": "https://en.tempo.co/read/2126733/russia-ukraine-trade-accusations-of-new-year-truce-violations",
+     "original": "Russia, Ukraine Trade Accusations of New Year Truce Violations"
+    }
+   ]
+  },
+  {
+   "laender": 9,
+   "sender": 14,
+   "zuletzt": "2027-01-02 13:24 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Etwa 20 Tote nach israelischen Angriffen im Gazastreifen",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1709520.html",
+     "teaser": "Etwa 20 Tote nach israelischen Angriffen im Gazastreifen"
+    },
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Gazastreifen: Offenbar viele Tote nach israelischen Angriffen",
+     "url": "https://www.zdfheute.de/politik/ausland/gazastreifen-tote-angriffe-israel-nahost-100.html",
+     "teaser": "Trotz der im Gazastreifen geltenden Waffenruhe sind bei israelischen Angriffen offenbar zahlreiche Menschen getötet worden. Israels Militär spricht von Angriffen auf Terroristen."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Israel-Gaza-Krieg: Mindestens 14 Tote nach Angriffen Israels in Gaza",
+     "url": "https://www.spiegel.de/ausland/israel-gaza-krieg-mindestens-14-tote-nach-angriffen-israels-in-gaza-a-8716be9a-9c9c-4846-abc0-ac8f3f36e4e0#ref=rss",
+     "teaser": "Bei Luft- und Drohnenangriffen in Gaza starben mehr als ein Dutzend Personen. Israels Premierminister Gadi Eisenkot hatte zuvor angekündigt, die Hamas weiter zerschlagen zu wollen."
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Irans Hardliner sind bereit zu regieren, wenn Mojtaba Khamenei tot ist",
+     "url": "https://www.dailysabah.com/world/mid-east/irans-hard-liners-stand-ready-to-rule-if-mojtaba-khamenei-is-dead",
+     "original": "Iran's hard-liners stand ready to rule if Mojtaba Khamenei is dead",
+     "hinweis": "regierungsnah",
+     "teaser": "With Iran's reclusive Supreme Leader Mojtaba Khamenei reportedly targeted in U.S.-Israeli strikes, a secretive group of senior security officials would assume control of the countr..."
+    },
+    {
+     "sender": "Clarín",
+     "land": "Argentinien",
+     "titel": "In einem massiven Angriff erreichten die USA und Israel Irans höchsten Führer Mojtaba Khamenei als ihren Bunker",
+     "url": "https://www.clarin.com/mundo/masivo-ataque-estados-unidos-israel-alcanzaron-bunker-lider-supremo-iran-mojtaba-khamenei_0_uvVs59kxzp.html",
+     "original": "En un masivo ataque, Estados Unidos e Israel alcanzaron el búnker del líder supremo de Irán, Mojtaba Khamenei"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Irans Mojtaba Khamenei, andere Top-Führer, die auf neue US-Israel-Angriffe abzielen: Bericht",
+     "url": "https://www.ndtv.com/world-news/irans-mojtaba-khamenei-other-top-leaders-targeted-in-new-us-israel-strikes-report-12540343#publisher=newsstand",
+     "original": "Iran's Mojtaba Khamenei, Other Top Leaders Targeted In New US-Israel Strikes: Report"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Israelische Angriffe töten 20 Palästinenser in Gaza, Mediziner und Zeugen sagen",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "original": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+    },
+    {
+     "sender": "SBS News",
+     "land": "Australien",
+     "titel": "Gaza meldet den tödlichsten Tag israelischer Angriffe seit Amtsantritt Eisenkots",
+     "url": "https://www.sbs.com.au/news/article/gaza-reports-deadliest-day-of-israeli-strikes-since-eisenkot-took-office/fp8h349mp",
+     "original": "Gaza reports deadliest day of Israeli strikes since Eisenkot took office"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "Türkiye verurteilt israelische Angriffe auf Gaza unter Verletzung des Waffenstillstands",
+     "url": "https://www.aa.com.tr/en/turkiye/turkiye-condemns-israeli-attacks-on-gaza-in-violation-of-ceasefire/4178317",
+     "original": "Türkiye condemns Israeli attacks on Gaza in violation of ceasefire",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Israel kündigt den Tod von fünf Milizenmitgliedern in Gaza an und die palästinensischen Behörden berichten über 19 Tote",
+     "url": "https://www.eluniversal.com.mx/mundo/israel-anuncia-muerte-de-cinco-milicianos-en-gaza-autoridades-palestinas-reportan-19-fallecidos/",
+     "original": "Israel anuncia muerte de cinco milicianos en Gaza; autoridades palestinas reportan 19 fallecidos"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Angriffe auf Palästinenser in Israel wecken Sicherheitsbedenken",
+     "url": "https://www.abc.net.au/news/2027-01-02/series-of-attacks-against-palestinians-raises-safety-fears/107545290",
+     "original": "Attacks against Palestinians in Israel raise safety fears"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Israelische Angriffe in ganz Gaza töten 18 Palästinenser, darunter Kinder, während die Angriffe am Neujahrstag weitergehen",
+     "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+     "original": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day"
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Israelische Angriffe in Gaza töten mindestens 20 Palästinenser",
+     "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+     "original": "Israeli strikes in Gaza kill at least 20 Palestinians"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Blutiges neues Jahr in Gaza: Ab Mitternacht mindestens 18 Tote bei israelischen Überfällen",
+     "url": "https://www.repubblica.it/esteri/2027/01/01/news/gaza_capodanno_morti_raid_israele-425839834/",
+     "original": "Capodanno di sangue a Gaza: dalla mezzanotte almeno 18 morti nei raid israeliani"
+    }
+   ]
+  },
+  {
+   "laender": 9,
+   "sender": 11,
+   "zuletzt": "2027-01-02 14:13 UTC",
+   "meldungen": [
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Papst Leo XIV. ruft bei Neujahrsansprache zu Frieden und Versöhnung auf",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709490.html",
+     "teaser": "Papst Leo XIV. ruft bei Neujahrsansprache zu Frieden und Versöhnung auf"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Meloni fordert ein außerordentliches Treffen der EU-Staats- und Regierungschefs, \"Priorität ist die Sicherheit der Italiener\"",
+     "url": "https://www.rainews.it/articoli/2027/01/meloni-chiede-una-riunione-straordinaria-dei-leader-ue-priorita-e-la-sicurezza-degli-italiani-f30d4de4-8949-47d9-8abb-f050e7d228ae.html",
+     "original": "Meloni chiede una riunione straordinaria dei leader Ue, \"priorità è la sicurezza degli italiani\"",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "la Repubblica",
+     "land": "Italien",
+     "titel": "Meloni kehrt im Voraus nach Italien zurück und fordert einen EU-Gipfel: die Tage in Istanbul und Neujahrstag",
+     "url": "https://www.repubblica.it/politica/2027/01/02/news/meloni_istanbul_capodanno_rientro_anticipo_italia_usa_iran-425841373/",
+     "original": "Meloni rientra in anticipo in Italia e chiede un vertice Ue: i giorni a Istanbul e la festa di Capodanno",
+     "teaser": "Am Abend des 31. Dezember hatte der Präsident des Rates ein Foto für Wünsche mit dem Hintergrund von Ballons veröffentlicht, bittet nun Costa, Führer zu Iran und Kuba einzuberufen"
+    },
+    {
+     "sender": "Hürriyet Daily News",
+     "land": "Türkei",
+     "titel": "Italiens Meloni verbringt Neujahrsferien in Istanbul",
+     "url": "https://www.hurriyetdailynews.com/italys-meloni-spends-new-year-holiday-in-istanbul-231295",
+     "original": "Italy’s Meloni spends New Year holiday in Istanbul",
+     "teaser": "Italian Prime Minister Giorgia Meloni visited Istanbul’s Grand Bazaar with her family during the New Year holiday, daily Hürriyet reported."
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Papst Leo fordert Frieden und Erlösung in der Neujahrsbotschaft",
+     "url": "https://en.tempo.co/read/2126735/pope-leo-calls-for-peace-and-salvation-in-new-years-message",
+     "original": "Pope Leo Calls for Peace and Salvation in New Year's Message"
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "Papst Leo XIV. ruft zum Frieden auf und verurteilt \"Kult der Macht\" bei der ersten Messe des Jahres",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/papa-leao-xiv-apelo-paz-condena-culto-ao-poder.ghtml",
+     "original": "Papa Leão XIV faz apelo pela paz e condena 'culto ao poder' na primeira missa do ano"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "\"Klassische Art, den Neujahrstag zu verbringen\": Jährlicher Deich des Regierungshauses im Jahr 2027",
+     "url": "https://www.ctvnews.ca/edmonton/article/classy-way-to-spend-new-years-day-annual-government-house-levee-rings-in-2027/",
+     "original": "‘Classy way to spend New Year’s Day’: Annual Government House levee rings in 2027"
+    },
+    {
+     "sender": "Agência Brasil",
+     "land": "Brasilien",
+     "titel": "Nach der Entlassung aus dem Krankenhaus verbringt Vorcaro Neujahr in Papudinha",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2027-01/apos-alta-hospitalar-vorcaro-passa-ano-novo-na-papudinha",
+     "original": "Após alta hospitalar, Vorcaro passa Ano Novo na Papudinha",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "Africanews",
+     "land": "Afrikanische Union",
+     "titel": "Papst Leo XIV. fordert Religionsfreiheit nach tödlichem Angriff auf Christen in Mosambik",
+     "url": "http://www.africanews.com/2027/01/01/pope-leo-xiv-calls-for-religious-freedom-after-deadly-attack-on-christians-in-mozambique/",
+     "original": "Pope Leo XIV calls for religious freedom after deadly attack on Christians in Mozambique"
+    },
+    {
+     "sender": "IOL",
+     "land": "Südafrika",
+     "titel": "Ehemaliger Stadtrat von Durban verbringt Neujahr hinter Gittern",
+     "url": "https://iol.co.za/news/south-africa/kwazulu-natal/2027-01-01-former-durban-councillor-spends-new-years-behind-bars/",
+     "original": "Former Durban councillor spends New Year's behind bars"
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Taiwan drängt auf Frieden, während Xi die Wiedervereinigung in der Neujahrsansprache vorantreibt",
+     "url": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
+     "original": "Taiwan urges peace as Xi pushes reunification in New Year address"
+    }
+   ]
+  },
+  {
+   "laender": 8,
+   "sender": 11,
+   "zuletzt": "2027-01-02 15:17 UTC",
+   "meldungen": [
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Großbritannien zieht Botschaftspersonal aus Iran ab",
+     "url": "https://www.zdfheute.de/politik/ausland/iran-grossbritannien-botschaft-personal-abzug-usa-angriff-100.html",
+     "teaser": "Großbritannien hat sein Botschaftspersonal vorübergehend aus Teheran evakuiert. Der britische Premier Burnham hatte Trump offenbar noch vor einer Eskalation gewarnt."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Kuba: USA bereiten sich wohl auf möglichen zweiten Militärschlag gegen Kuba vor",
+     "url": "https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5#ref=rss",
+     "teaser": "Laut »Wall Street Journal« bringen die USA derzeit offensive Militärausrüstung gegen Kuba in Stellung. Der Inselstaat soll der US-Regierung zufolge nun weitreichendere Forderungen erfüllen."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Helfen China und Kreml Kuba?: WSJ: USA bereiten mögliche zweite Angriffswelle gegen Kuba vor",
+     "url": "https://www.n-tv.de/politik/WSJ-USA-bereiten-moegliche-zweite-Angriffswelle-gegen-Kuba-vor-id31694360.html",
+     "teaser": "Die US-Geheimdienste gingen offenbar nicht davon aus, dass Kuba die USA angreifen wollten. Ein Schreiben legt das nahe. Allerdings wird vor ausländischer, konflikterprobter Unterstützung für Kuba gewarnt. Jetzt könnte ein neuer Angriff bevo"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Trumps Botschaft an die \"blutrünstige Iran-Diktatur\"",
+     "url": "https://www.ndtv.com/world-news/us-israel-iran-war-after-overnight-strikes-trumps-message-to-bloodthirsty-iran-dictatorship-12542883#publisher=newsstand",
+     "original": "After Overnight Strikes, Trump's Message To \"Bloodthirsty Iran Dictatorship\"",
+     "teaser": "Trump added that Iran \"can't believe\" what was happening and that it \"got hit really hard yesterday, harder than they have before\"."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Trumps Vorwürfe an den Iran: \"Es war meine Pflicht zu handeln, sie haben das Rennen bei dem Freund wieder aufgenommen\"",
+     "url": "https://www.rainews.it/articoli/2027/01/trump-mio-dovere-agire-hanno-ripreso-la-corsa-allatomica-e79aa40e-2d95-4dc3-8fcc-7c3a350cbea4.html",
+     "original": "Le accuse di Trump all'Iran: \"Era mio dovere agire, hanno ripreso la corsa all'atomica\"",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Rubio verteidigt scharf Trumps Iran-Entscheidungen: \"Er wird nicht zulassen, dass Bedrohungen unadressiert bleiben\"",
+     "url": "https://www.nbcnews.com/video/rubio-defends-trump-s-decision-to-strike-iran-276193861699",
+     "original": "Rubio fiercely defends Trump's Iran decisions: 'He will not allow threats to go unaddressed'"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Die mexikanische Botschaft in Saudi-Arabien gibt Empfehlungen zum Konflikt mit dem Iran ab und stellt eine Reihe von Notfällen zur Verfügung",
+     "url": "https://www.eluniversal.com.mx/nacion/embajada-de-mexico-en-arabia-saudita-emite-recomendaciones-ante-conflicto-en-iran-pone-a-disposicion-numero-de-emergencias/",
+     "original": "Embajada de México en Arabia Saudita emite recomendaciones ante conflicto en Irán; pone a disposición número de emergencias"
+    },
+    {
+     "sender": "Euronews",
+     "land": "Europäische Union",
+     "titel": "Iran attackiert Schule für Schüler mit Behinderungen, andere zivile Stätten und die US-Botschaft in Doha",
+     "url": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
+     "original": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Tötungen der Verantwortlichen und chemische Angriffe: Trumps Rechtfertigung für die Streiks im Iran",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump",
+     "original": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump"
+    },
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Trump zieht mehr Truppen um: EU bereitet zweiten Angriff auf Kuba und neue Offensive gegen den Iran vor",
+     "url": "https://www.elfinanciero.com.mx/mundo/2027/01/01/trump-mueve-mas-tropas-eu-prepara-segundo-ataque-a-cuba-y-nueva-ofensiva-contra-iran/",
+     "original": "Trump mueve más tropas: EU prepara segundo ataque a Cuba y nueva ofensiva contra Irán"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "London zieht Diplomaten aus Sicherheitsgründen aus dem Iran ab",
+     "url": "https://www.interfax.ru/world/1140072",
+     "original": "Лондон отозвал дипломатов из Ирана из соображений безопасности",
+     "hinweis": "Nachrichtenagentur in Russland"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 9,
+   "zuletzt": "2027-01-02 09:30 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Trauer um Arthur Sales: Brasilianischer Fußball-Profi stirbt nach Trainingsunfall",
+     "url": "https://www.n-tv.de/sport/fussball/Brasilianischer-Fussball-Profi-stirbt-nach-Trainingsunfall-id31694198.html",
+     "teaser": "Mehrere Tage lang kämpft Arthur Sales nach einem Trainingsunfall im Krankenhaus um sein Leben, nun gibt es traurige Gewissheit: Der Fußballprofi der Mamelodi Sundowns ist tot."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Arthur Sales: Mamelodi-Sundowns-Profi nach Trainingsunfall gestorben",
+     "url": "https://www.spiegel.de/sport/fussball/arthur-sales-mamelodi-sundowns-profi-nach-trainingsunfall-gestorben-a-4e42bac5-81c9-47fe-86e1-fec5339a48aa#ref=rss",
+     "teaser": "Der südafrikanische Topclub Mamelodi Sundowns trauert um Fußballprofi Arthur Sales: Der Brasilianer hatte sich im Training schwer am Kopf verletzt. Er wurde 24 Jahre alt."
+    },
+    {
+     "sender": "Africanews",
+     "land": "Afrikanische Union",
+     "titel": "Der 24-jährige brasilianische Fußballer Arthur Sales stirbt nach Trainingsverletzung",
+     "url": "http://www.africanews.com/2027/01/02/24-year-old-brazilian-footballer-arthur-sales-dies-after-training-injury/",
+     "original": "24-year-old Brazilian footballer Arthur Sales dies after training injury",
+     "teaser": "Brazilian soccer player Arthur Sales has died after sustaining a serious injury in training nearly two weeks ago, his South African club Mamelodi Sundowns and the Brazilian soccer confederation said Friday."
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "Ehemaliger Vasco und Vater eines 3-jährigen Mädchens: Arthur Sales, ES-Spieler, der nach einem Kopfschock im Training starb",
+     "url": "https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2027/01/02/ex-vasco-e-pai-de-menina-de-3-anos-quem-era-arthur-sales-jogador-do-es-que-morreu-apos-choque-de-cabeca-em-treino.ghtml",
+     "original": "Ex-Vasco e pai de menina de 3 anos: quem era Arthur Sales, jogador do ES que morreu após choque de cabeça em treino",
+     "teaser": "Geboren in ES, attackierte Arthur Sales Mamelodi Sundowns. Er spielte auch bei Vasco da Gama. Soziale Netzwerke Der 24-jährige Spieler Arthur Sales, der am Freitag (1o) starb, nachdem er während eines Trainings einen Kopfschock erlitten hat"
+    },
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Arthur Sales, Brasiliens Frontmann stirbt nach seinem Kopf beim Training",
+     "url": "https://www.elfinanciero.com.mx/deportes/2027/01/01/muere-arthur-sales-delantero-brasileno-tras-choque-de-cabeza-en-entrenamiento/",
+     "original": "Muere el futbolista Arthur Sales a los 24 años, tras choque de cabeza en entrenamiento"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Brasilianischer Fußballer stirbt nach Kopfverletzung im Training",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+     "original": "Brazilian footballer dies after suffering head injury in training"
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Der Fußballer Arthur Sales ist gestorben.",
+     "url": "https://www.rainews.it/articoli/2027/01/e-morto-arthur-sales-il-calciatore-brasiliano-aveva-riportato-grave-trauma-cranico-in-allenamento-23064b64-0ce9-4b31-bb0d-7e85e51988c3.html",
+     "original": "E' morto il calciatore Arthur Sales. Aveva riportato un grave trauma cranico durante un allenamento",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Brasilianischer Fußballer Arthur Sales stirbt nach Verletzung im Training",
+     "url": "https://www.sport-interfax.ru/1140071",
+     "original": "Бразильский футболист Артур Салес скончался после травмы на тренировке",
+     "hinweis": "Nachrichtenagentur in Russland"
+    },
+    {
+     "sender": "Agência Brasil",
+     "land": "Brasilien",
+     "titel": "Brasilianischer Spieler stirbt in Südafrika nach Absturz im Training",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/jogador-brasileiro-morre-na-africa-do-sul-apos-acidente-em-treino",
+     "original": "Jogador brasileiro morre na África do Sul após acidente em treino",
+     "hinweis": "staatliche Nachrichtenagentur"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 9,
+   "zuletzt": "2027-01-01 22:24 UTC",
+   "meldungen": [
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "LKW explodiert in New York und verletzt acht Menschen",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/caminhao-explode-em-nova-york-e-fere-oito-pessoas.shtml",
+     "original": "Caminhão explode em Nova York e fere oito pessoas",
+     "teaser": "Ein Lastwagen explodierte am Freitag (1o) im Stadtteil East Village, New York, in den Vereinigten Staaten und hinterließ laut Feuerwehr acht Verletzte."
+    },
+    {
+     "sender": "The Guardian",
+     "land": "Großbritannien",
+     "titel": "Manhattan-Explosion verbunden mit provisorischem Herd auf LKW verletzt acht",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+     "original": "Manhattan explosion linked to makeshift stove on truck injures eight",
+     "teaser": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in "
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "LKW explodiert in New York und hinterlässt acht Verwundete, zwei in ernstem Zustand.",
+     "url": "https://g1.globo.com/mundo/noticia/2027/01/01/caminhao-explode-em-nova-york.ghtml",
+     "original": "Caminhão explode em Nova York e deixa 8 feridos, 2 em estado grave",
+     "teaser": "Feuerwehrleute arbeiten am Ort einer Explosion eines Lastwagens, der acht Verletzte in Manhattan, New York, hinterlassen hat. Reproduktion / X / FDNY Eine Explosion auf einem kleinen Lastwagen ließ an diesem Freitag acht Menschen verletzt w"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Gemeldete LKW-Explosion in Manhattan, 3 Verletzte",
+     "url": "https://www.eluniversal.com.mx/mundo/reportan-explosion-de-camion-en-manhattan-hay-3-heridos/",
+     "original": "Reportan explosión de camión en Manhattan; hay 3 heridos",
+     "teaser": "Die Explosion hinterließ Trümmer, die über die Straße verstreut waren und zerbrochene Fenster benachbarter Gebäude"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "\"Kleine Explosion\" verletzt 2 Feuerwehrleute bei Black's Harbour Feuerwerk, sagt Chef",
+     "url": "https://www.cbc.ca/news/canada/new-brunswick/firefighters-injured-fireworks-display-blacks-harbour-9.7478980?cmp=rss",
+     "original": "'Small explosion' injures 2 firefighters at Black's Harbour fireworks show, says chief"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "LKW-Explosion in New York City verletzt acht Menschen",
+     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+     "original": "Truck explosion in New York City injures eight people"
+    },
+    {
+     "sender": "Anadolu Ajansı",
+     "land": "Türkei",
+     "titel": "7 Verletzte in New York City, als geparkter LKW explodiert: Berichte",
+     "url": "https://www.aa.com.tr/en/americas/7-injured-in-new-york-city-when-parked-truck-explodes-reports/4178248",
+     "original": "7 injured in New York City when parked truck explodes: Reports",
+     "hinweis": "staatliche Nachrichtenagentur"
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Neujahr: 36 Verletzte, sechs von ihnen schwer bei der Explosion eines Lagerfeuers in Oise",
+     "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101",
+     "original": "Nouvel An : 36 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Acht Verletzte nach LKW explodiert in New York City, Feuerwehrbeamter sagt",
+     "url": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
+     "original": "Eight injured after truck explodes in New York City, fire official says"
+    }
+   ]
+  },
+  {
+   "laender": 7,
+   "sender": 8,
+   "zuletzt": "2027-01-01 23:40 UTC",
+   "meldungen": [
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Kuba: US-Geheimdienste sehen chinesische Hilfe beim Bau von Drohnen",
+     "url": "https://www.spiegel.de/ausland/kuba-us-geheimdienste-sehen-chinesische-hilfe-beim-bau-von-drohnen-a-b6f8ea2c-453a-4798-a05e-3f22ef9948b4#ref=rss",
+     "teaser": "Kuba soll seine Drohnenkapazitäten ausgebaut haben und dabei unterstützt worden sein: US-Geheimdienste reagieren in einem Memorandum auf Kritik von Demokraten. Ein möglicher Angriff auf die USA wird darin jedoch nicht erwähnt."
+    },
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Kuba erkennt die Drohnenproduktion in bombardierten US-Installationen an: -Sie sind nur defensiv",
+     "url": "https://www.elfinanciero.com.mx/mundo/2027/01/01/cuba-reconoce-fabricacion-de-drones-en-instalaciones-bombardeadas-por-eu-solo-son-defensivos/",
+     "original": "Cuba reconoce fabricación de drones en instalaciones bombardeadas por EU: ‘Solo son defensivos’",
+     "teaser": "Kuba erlaubte eine Tour durch die von den USA bombardierte Granma Industrial Military Company und zeigte ihre Produktionsdrohnen."
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "Kuba erkennt Drohnenprogramm zur Verteidigung an, leugnet aber Bedrohung für die Vereinigten Staaten",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/cuba-reconhece-programa-de-drones-para-defesa-mas-nega-ameaca-aos-eua.shtml",
+     "original": "Cuba reconhece programa de drones para defesa, mas nega ameaça aos EUA",
+     "teaser": "Kuba erkannte am Freitag (1o) an, dass es Verteidigungsdrohnen in den von den Vereinigten Staaten bombardierten Einrichtungen herstellte, leugnete jedoch eine Bedrohung für Washington."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Kuba, Havanna bestätigt das Drohnenprogramm: \"Nur für defensive Zwecke\"",
+     "url": "https://www.rainews.it/video/2027/01/cuba-lavana-conferma-il-programma-di-droni-solo-a-scopo-difensivo-c667e739-5ffe-42bc-b9b4-ba88e4b5be30.html",
+     "original": "Cuba, l'Avana conferma il programma di droni: \"Solo a scopo difensivo\"",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Kuba sagt, Drohnen gezielt in US-Streiks waren für \"defensive\" Einsatz",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "original": "Cuba says drones targeted in US strikes were for 'defensive' use"
+    },
+    {
+     "sender": "South China Morning Post",
+     "land": "China (Hongkong)",
+     "titel": "Kuba und Nicaragua abhängig von China für Drohnensysteme, sagt US-Geheimdienst",
+     "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+     "original": "Cuba and Nicaragua depending on China for drone systems, US intelligence says"
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Kuba berichtet, dass Dutzende von \"defensiven\" Drohnen in US-bombardierten Anlagen in Havanna hergestellt wurden",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+     "original": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane"
+    },
+    {
+     "sender": "Sky News",
+     "land": "Großbritannien",
+     "titel": "US-Geheimdienste glaubten nicht, dass es eine unmittelbare Bedrohung durch kubanische Drohnen vor dem Luftangriff gab",
+     "url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
+     "original": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 11,
+   "zuletzt": "2027-01-02 14:55 UTC",
+   "meldungen": [
+    {
+     "sender": "ZDFheute",
+     "land": "Deutschland",
+     "titel": "Aktuelles zum Krieg in der Ukraine",
+     "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+     "teaser": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker."
+    },
+    {
+     "sender": "tagesschau",
+     "land": "Deutschland",
+     "titel": "Krieg gegen die Ukraine: Waffenruhe beendet - erneut Angriffe",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+     "teaser": "Die Waffenruhe zwischen Russland und der Ukraine war von Beginn an brüchig. Beide Seiten beklagten zahlreiche Verstöße. Seit vergangener Nacht ist die Feuerpause nun auch offiziell beendet, die Angriffe wurden wieder aufgenommen."
+    },
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Tausende Angriffe gemeldet: Neujahrs-Waffenruhe in der Ukraine verläuft wenig friedlich",
+     "url": "https://www.n-tv.de/politik/Neujahrs-Waffenruhe-in-der-Ukraine-verlaeuft-wenig-friedlich-id31694400.html",
+     "teaser": "Zwei Tage lang soll es zwischen Russland und der Ukraine nicht zu Angriffen kommen, darauf einigen sich beide Staatschefs. Am Ende klagen sie dennoch jeweils über Tausende Militärschläge. Nun beginnt sofort der Kriegsalltag mit neuen Luftal"
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
+     "url": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss",
+     "teaser": "Zum Jahreswechsel meldet die Ukraine Tausende Drohnenangriffe von russischer Seite – obwohl eine Feuerpause vereinbart war. In Charkiw starb ein Kind in einem Auto. In Kyjiw blieb es hingegen ruhig."
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "IN DIREKT, Krieg in der Ukraine: Der zweite Waffenstillstand endete, folgen Sie unseren neuesten Informationen",
+     "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-le-deuxieme-cessez-le-feu-a-pris-fin-suivez-nos-dernieres-informations_6825724_3210.html",
+     "original": "EN DIRECT, guerre en Ukraine : le deuxième cessez-le-feu a pris fin, suivez nos dernières informations"
+    },
+    {
+     "sender": "Corriere della Sera",
+     "land": "Italien",
+     "titel": "Ukraine-Russischer Krieg, Nachrichten live | Missili zu Kiew wenige Augenblicke vor dem Ende des Waffenstillstandes. Ukraine verurteilt Verletzungen der Waffenruhe durch Russland: \"Occisis 6 Zivilisten und 15 Verwundete\"",
+     "url": "https://www.corriere.it/esteri/diretta-live/27_gennaio_02/guerra-ucraina-russia-le-notizie-in-diretta-kiev-denuncia-violazioni-del-cessate-il-fuoco-uccisi-6-civili-e-15-feriti-kushner.shtml",
+     "original": "Guerra Ucraina-Russia, le notizie in diretta | Missili su Kiev a pochi istanti dalla fine della tregua. L'Ucraina denuncia violazioni del cessate il fuoco da parte della Russia: «Uccisi 6 civili e 15 feriti»"
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Russische Angriffe töteten sechs in der Ukraine während des Waffenstillstands für das neue Jahr, sagt Kiew",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+     "original": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says"
+    },
+    {
+     "sender": "Meduza",
+     "land": "Russland",
+     "titel": "Russen und Ukrainer sagen Meduza, was sie am ersten Tag nach dem Krieg tun werden",
+     "url": "https://meduza.io/en/feature/2027/01/01/russians-and-ukrainians-tell-meduza-what-they-ll-do-on-the-first-day-after-the-war",
+     "original": "Russians and Ukrainians tell Meduza what they’ll do on the first day after the war",
+     "hinweis": "unabhängig, Redaktion im Exil"
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "Die Ukraine sagt, dass russische Angriffe 6 töten, da beide Seiten Vorwürfe wegen Waffenstillstandsverletzungen handeln",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
+     "original": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations"
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Krieg in der Ukraine: Eine zerbrechliche Neujahrsruhe",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile",
+     "original": "Guerre en Ukraine : une trêve de Nouvel an fragile"
+    },
+    {
+     "sender": "Interfax",
+     "land": "Russland",
+     "titel": "Jemenitisches Militär sagt, dass 120 Houthis getötet wurden, während sie Taiz entsperrten",
+     "url": "https://www.interfax.ru/world/1140062",
+     "original": "Йеменские военные сообщили об уничтожении 120 хуситов при деблокировании Таиза",
+     "hinweis": "Nachrichtenagentur in Russland"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 6,
+   "zuletzt": "2027-01-02 15:40 UTC",
+   "meldungen": [
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Was ist seine und welche zerstörerische Kraft mit der Mutter aller Bomben gewesen ist, Die Waffe, die Estados Unidos in den Iran gebracht hat",
+     "url": "https://www.lanacion.com.ar/el-mundo/como-es-y-que-poder-destructivo-tiene-la-madre-de-todas-las-bombas-el-arma-que-estados-unidos-lanzo-nid01012027/",
+     "original": "Cómo es y qué poder destructivo tiene “la madre de todas las bombas”, el arma que Estados Unidos lanzó sobre Irán",
+     "teaser": "Die US-Luftwaffe verwendete eine GBU-43 / B Massive Ordnance Air Blast (MOAB), die von einem C-130 Militärträger gestartet wurde."
+    },
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Was ist die \"Mutter aller Bomben\" und wie mächtig ist diese US-Waffe?",
+     "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+     "original": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+     "teaser": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal."
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Heutige Top 3 Nachrichten: US 'Mutter aller Bomben', Jakarta 2027 Konzertliste",
+     "url": "https://en.tempo.co/read/2126755/todays-top-3-news-us-mother-of-all-bombs-jakarta-2027-concert-list",
+     "original": "Today's Top 3 News: US 'Mother of All Bombs,' Jakarta 2027 Concert List",
+     "teaser": "Here is the list of the top 3 news on Tempo English today."
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "\"Mutter aller Bomben\", gezielter oberster Führer, betroffene Golfstaaten: die Geschichte der Nacht, in der der Krieg im Iran wieder begann",
+     "url": "https://www.lefigaro.fr/international/mere-de-toutes-les-bombes-guide-supreme-cible-pays-du-golfe-touches-le-recit-de-la-nuit-ou-la-guerre-en-iran-a-redemarre-20270102",
+     "original": "«Mère de toutes les bombes», guide suprême ciblé, pays du Golfe touchés : le récit de la nuit où la guerre en Iran a redémarré",
+     "teaser": "Die USA und Israel starteten in der Nacht von Freitag auf Samstag die Operation \"True Alliance\" mit massiven Bombardements gegen den Iran, woraufhin das Regime alle Länder der Region angriff."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Angriff auf den Iran: Was ist die \"Mutter aller Bomben\" von den Vereinigten Staaten freigegeben",
+     "url": "https://www.rainews.it/articoli/2027/01/attacco-alliran-cose-la-madre-di-tutte-le-bombe-sganciata-dagli-usa-la-scheda-dellordigno-6afdc98e-7212-42c2-ba28-27a0640703e8.html",
+     "original": "Attacco all'Iran: cos'è la \"madre di tutte le bombe\" sganciata dagli Usa",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Asahi Shimbun",
+     "land": "Japan",
+     "titel": "Die US-Armee, der Iran und die Mutter aller Bomben unternehmen die größte Macht, Atomwaffen zu entfernen",
+     "url": "http://www.asahi.com/articles/ASW122F4JW12UHBI012M.html?ref=rss",
+     "original": "米軍、イランに「全ての爆弾の母」モアブを投下 核兵器除き最大威力"
+    }
+   ]
+  },
+  {
+   "laender": 6,
+   "sender": 6,
+   "zuletzt": "2027-01-02 15:39 UTC",
+   "meldungen": [
+    {
+     "sender": "Deutsche Welle",
+     "land": "Deutschland",
+     "titel": "US, Israel launch new strikes on Iran",
+     "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=de-rss-de-all-1119-xml-mrss",
+     "teaser": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more."
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "\"Frankreich muss deutlich seine Distanz zu den Vereinigten Staaten markieren\": Französische politische Klasse verurteilt israelisch-amerikanische Offensive im Iran",
+     "url": "https://www.lefigaro.fr/politique/la-france-doit-marquer-sans-ambiguite-sa-distance-avec-les-etats-unis-la-classe-politique-francaise-condamne-l-offensive-israelo-americaine-en-iran-20270102",
+     "original": "«La France doit marquer sans ambiguïté sa distance avec les États-Unis» : la classe politique française condamne l’offensive israélo-américaine en Iran",
+     "teaser": "Während die Vereinigten Staaten und Israel eine neue Offensive gegen das iranische Regime starteten, was zu Repressalien in der gesamten Region führte, bedauert die französische Politik den Zusammenbruch des Völkerrechts und bekräftigt die "
+    },
+    {
+     "sender": "Asharq Al-Awsat",
+     "land": "Saudi-Arabien",
+     "titel": "Hisbollah verurteilt \"israelisch-amerikanische Aggression\" gegen den Iran",
+     "url": "https://english.aawsat.com/node/5359517",
+     "original": "Hezbollah Condemns 'Israeli-American aggression' against Iran"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "Die Rückkehr des Krieges: Amerika, Israel und die unvollendete Iran-Frage",
+     "url": "https://www.ndtv.com/opinion/the-return-of-us-iran-war-america-israel-and-the-unfinished-iran-question-donald-trump-eisenkot-12542448#publisher=newsstand",
+     "original": "Opinion: The Return Of War: America, Israel And The Unfinished Iran Question",
+     "teaser": "The renewed offensive against Iran exposes the limits of a strategy that seeks to achieve political outcomes through military superiority."
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "Pezeshkian verspricht erdrückende Antwort auf US-amerikanische, israelische Aggression gegen den Iran",
+     "url": "https://www.dailysabah.com/world/mid-east/pezeshkian-vows-crushing-response-to-us-israeli-aggression-on-iran",
+     "original": "Pezeshkian vows crushing response to US, Israeli aggression on Iran",
+     "hinweis": "regierungsnah"
+    },
+    {
+     "sender": "ANSA",
+     "land": "Italien",
+     "titel": "Kanal 12: \"Israel in höchster Alarmbereitschaft für einen möglichen US-Angriff auf den Iran\"",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/channel-12-israele-in-massima-allerta-per-un-possibile-attacco-usa-a-iran_8a4d88a8-058b-4eca-a236-e4cb3b9675d5.html",
+     "original": "Channel 12, 'Israele in massima allerta per un possibile attacco Usa a Iran'"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 7,
+   "zuletzt": "2027-01-02 06:09 UTC",
+   "meldungen": [
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Überschwemmungen in Kalifornien: Die Rose Bowl zum ersten Mal",
+     "url": "https://www.rainews.it/video/2027/01/usa-diluvio-su-pasadena-il-rose-bowl-slitta-per-la-prima-volta-2147559c-92f1-494a-8d3c-8104fd9804c9.html",
+     "original": "Inondazioni in California: il Rose Bowl slitta per la prima volta",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Folha de S.Paulo",
+     "land": "Brasilien",
+     "titel": "Sturm verursacht Überschwemmungen und fehlende Blätter in Kalifornien",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/tempestade-provoca-inundacoes-e-deixa-desaparecido-na-california.shtml",
+     "original": "Tempestade provoca inundações e deixa desaparecido na Califórnia",
+     "teaser": "Ein Wintersturm, der durch das Klimaphänomen El Niño verstärkt wurde und Kalifornien seit Tagen in den Vereinigten Staaten bestraft, erreichte seinen am Freitag (1o) vorhergesagten Höhepunkt und verursachte anhaltende Regenfälle, starke Win"
+    },
+    {
+     "sender": "NBC News",
+     "land": "USA",
+     "titel": "Haus weggefegt in gefährlichen Kalifornien Sturm",
+     "url": "https://www.nbcnews.com/nightly-news/video/home-swept-away-in-dangerous-california-storm-276183621523",
+     "original": "Home swept away in dangerous California storm",
+     "teaser": "New video out of California shows a home being swept into raging floodwaters amid a devastating multi-day storm. That storm also produced rare tornadoes and heavy snow. NBC News’ Steve Patterson reports."
+    },
+    {
+     "sender": "ABC News (Australien)",
+     "land": "Australien",
+     "titel": "Rainstorm verschiebt Kaliforniens Rose Bowl-Spiel",
+     "url": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
+     "original": "Rainstorm postpones California's Rose Bowl game",
+     "teaser": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California."
+    },
+    {
+     "sender": "ABC News",
+     "land": "USA",
+     "titel": "Rose Bowl Spiel verschoben inmitten von Sicherheitsbedenken wegen schweren Sturm trifft Westküste",
+     "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+     "original": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast"
+    },
+    {
+     "sender": "Fox News",
+     "land": "USA",
+     "titel": "Rose Bowl Spiel verschoben zum ersten Mal in der Geschichte als Stürme und Überschwemmungen Pasadena getroffen",
+     "url": "https://www.foxnews.com/outkick-sports/rose-bowl-game-postponed-first-time-history-storms-flooding-hit-pasadena",
+     "original": "Rose Bowl Game postponed for first time in history as storms and flooding hit Pasadena"
+    },
+    {
+     "sender": "CTV News",
+     "land": "Kanada",
+     "titel": "Rose Bowl auf Samstag wegen großer Regenstürme in Südkalifornien verschoben",
+     "url": "https://www.ctvnews.ca/sports/article/rose-bowl-postponed-until-saturday-due-to-major-rainstorm-in-southern-california/",
+     "original": "Rose Bowl postponed until Saturday due to major rainstorm in Southern California"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 7,
+   "zuletzt": "2027-01-02 04:12 UTC",
+   "meldungen": [
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "Wettervorhersage | Samstag, 2. Januar 2027",
+     "url": "https://www.enca.com/weather/weather-forecast-saturday-2-january-2027",
+     "original": "Weather forecast | Saturday, 2 January 2027",
+     "teaser": "Weather forecast | Saturday, 2 January 2027 Nokuthula Khanyile Sat, 01/02/2027 - 06:12"
+    },
+    {
+     "sender": "El Financiero",
+     "land": "Mexiko",
+     "titel": "Suspended Environmental und Double Today Keine Zirkulationen bei CDMX & Edomex für Samstag, den 2. Januar",
+     "url": "https://www.elfinanciero.com.mx/cdmx/2027/01/01/doble-hoy-no-circula-para-el-sabado-activan-contingencia-ambiental-regional-en-cdmx-y-edomex/",
+     "original": "Suspenden contingencia ambiental y Doble Hoy No Circula en CDMX y Edomex para este sábado 2 de enero",
+     "teaser": "Die Umweltkontingenz wurde durch die Tatsache aktiviert, dass rund 220,7 PM10-Partikel an der Villa de las Flores Station in Coacalco und Berriozabal registriert wurden."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Wettervorhersage für Samstag, 2. Januar",
+     "url": "https://www.rainews.it/video/2027/01/le-previsioni-del-tempo-per-sabato-2-gennaio-0f3c98ee-5f1e-4b93-a2d0-c45d2d621c36.html",
+     "original": "Le previsioni del tempo per sabato 2 gennaio",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "Tempo",
+     "land": "Indonesien",
+     "titel": "Samstags Wettervorhersage: Regen über Jakarta, große Städte",
+     "url": "https://en.tempo.co/read/2126736/saturdays-weather-forecast-rain-across-jakarta-major-cities",
+     "original": "Saturday's Weather Forecast: Rain Across Jakarta, Major Cities",
+     "teaser": "BMKG forecasts light to moderate rain and evening thunderstorms across Jakarta today, Jan. 2, alongside warnings for most major Indonesian cities."
+    },
+    {
+     "sender": "Infobae",
+     "land": "Argentinien",
+     "titel": "Spanischer EFE-Tag am Samstag, 2. Januar 2027",
+     "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-sabado-2-de-enero-de-2027/",
+     "original": "Temas del día de EFE España del sábado 2 de enero de 2027"
+    },
+    {
+     "sender": "El Universal",
+     "land": "Mexiko",
+     "titel": "Sie wurden mit Phase I der Umweltkontingenz im Valle de México aktiviert und welche Autos werden diesen Samstag, den 2. Januar fahren?",
+     "url": "https://www.eluniversal.com.mx/metropoli/activan-fase-i-de-contingencia-ambiental-en-zona-metropolitana-del-valle-de-mexico-que-autos-no-circularan-este-sabado/",
+     "original": "Activan Fase I de contingencia ambiental en el Valle de México; ¿Qué autos no circularán este sábado 2 de enero?"
+    },
+    {
+     "sender": "The Citizen",
+     "land": "Südafrika",
+     "titel": "Regen oder Sonnenschein? Welches Wetter erwartet Sie am Samstag",
+     "url": "https://www.citizen.co.za/news/weather-forecast-2-january-2027/",
+     "original": "Rain or sunshine? Here’s what weather to expect on Saturday"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 6,
+   "zuletzt": "2027-01-02 07:05 UTC",
+   "meldungen": [
+    {
+     "sender": "BBC News",
+     "land": "Großbritannien",
+     "titel": "Storm Eric bringt Schnee und Eis für Teile des Vereinigten Königreichs",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+     "original": "Storm Eric brings snow and ice for parts of the UK",
+     "teaser": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said."
+    },
+    {
+     "sender": "Rai News",
+     "land": "Italien",
+     "titel": "Vereinigtes Königreich, nie mehr Zigaretten für diejenigen ab 2009 geboren",
+     "url": "https://www.rainews.it/articoli/2027/01/regno-unito-mai-piu-sigarette-per-chi-e-nato-dal-2009-6cb42d54-9b3a-4fa7-955f-64f2c98ac61a.html",
+     "original": "Regno Unito, mai più sigarette per chi è nato dal 2009",
+     "hinweis": "öffentlich-rechtlich"
+    },
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "Gesetz des Vereinigten Königreichs, das den Verkauf von Zigaretten an Kinder ab 2009 verbietet",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/lei-reino-unido-proibe-venda-cigarros-nascidos-a-partir-de-2009.ghtml",
+     "original": "Entra em vigor lei do Reino Unido que proíbe venda de cigarros a nascidos a partir de 2009",
+     "teaser": "Im Vereinigten Königreich trat es am Freitag (1o) eines der strengsten Gesetze der Welt gegen das Rauchen in Kraft. Das Ziel ist, eine Generation ohne Tabak zu schaffen."
+    },
+    {
+     "sender": "France 24",
+     "land": "Frankreich",
+     "titel": "Im Vereinigten Königreich tritt ein Pioniergesetz für eine tabakfreie Generation in Kraft",
+     "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+     "original": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+     "teaser": "Ab dem 1. Januar werden die nach 2008 geborenen Briten keinen Tabak mehr kaufen können - ein Pionierschritt in Europa, um zu verhindern, dass eine Generation ins Rauchen kommt."
+    },
+    {
+     "sender": "CBC News",
+     "land": "Kanada",
+     "titel": "Was denken die Londoner Teenager über das Verbot des Tabakverkaufs an diejenigen, die nach 2008 geboren wurden?",
+     "url": "https://www.cbc.ca/news/world/uk-tobacco-ban-what-teens-think-9.7478935?cmp=rss",
+     "original": "What London teens think of the U.K.'s ban on tobacco sales to those born after 2008"
+    },
+    {
+     "sender": "Sky News",
+     "land": "Großbritannien",
+     "titel": "Mitarbeiter des Vereinigten Königreichs im Iran vorübergehend zurückgezogen",
+     "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110",
+     "original": "UK staff in Iran temporarily withdrawn"
+    }
+   ]
+  },
+  {
+   "laender": 5,
+   "sender": 5,
+   "zuletzt": "2027-01-02 15:29 UTC",
+   "meldungen": [
+    {
+     "sender": "G1 (Globo)",
+     "land": "Brasilien",
+     "titel": "Video zeigt den Moment, in dem das US-Botschaftsgebäude in Bagdad von einer Drohne getroffen wird",
+     "url": "https://g1.globo.com/mundo/noticia/2027/01/02/video-registra-o-momento-em-que-predio-da-embaixada-dos-eua-em-bagda-e-atingido-por-drone.ghtml",
+     "original": "Vídeo registra o momento em que prédio da embaixada dos EUA em Bagdá é atingido por drone",
+     "teaser": "Video zeichnet den Moment auf, in dem das US-Botschaftsgebäude in Bagdad von einer Drohne getroffen wird Ein Video zeigt die Zeit, in der das US-amerikanische Botschaftsgebäude in Baghdad von einer Drone getroffen wurde. Das Bild wurde am S"
+    },
+    {
+     "sender": "Saudi Gazette",
+     "land": "Saudi-Arabien",
+     "titel": "Iranische Drohnen treffen US-Botschaft in Riad, keine Opfer gemeldet",
+     "url": "https://saudigazette.com.sa/article/667400/saudi-arabia/iranian-drones-strike-us-embassy-in-riyadh-saudi-defense-ministry-confirms",
+     "original": "Iranian drones strike US Embassy in Riyadh, no casualties reported",
+     "teaser": "RIYADH — The US Embassy in Riyadh came under attack by two drones launched from Iran on Saturday morning, Saudi Arabia’s Ministry of Defense announced.Ministry of Defense spokesman Maj. Gen. Turki Al-Maliki said evidence, indicators and fin"
+    },
+    {
+     "sender": "NDTV",
+     "land": "Indien",
+     "titel": "US-Botschaften im Irak, Saudi-Arabien nach iranischen Drohnenangriffen in Brand",
+     "url": "https://www.ndtv.com/world-news/us-embassies-in-iraqs-baghdad-saudi-arabias-riyadh-on-fire-after-iranian-drone-strikes-12541400#publisher=newsstand",
+     "original": "US Embassies In Iraq, Saudi Arabia On Fire After Iranian Drone Attacks",
+     "teaser": "Air raid sirens rang throughout the night in Israel and across the Gulf region as Iran retaliated, with one person killed in Dubai by the debris of an intercepted projectile, as the US-Israeli conflict with Iran continued to be felt well be"
+    },
+    {
+     "sender": "Daily Sabah",
+     "land": "Türkei",
+     "titel": "US-Botschaft in Riad von iranischen Streiks getroffen, als Feuer ausbricht",
+     "url": "https://www.dailysabah.com/world/mid-east/us-embassy-in-riyadh-hit-by-iranian-strikes-as-fire-breaks-out",
+     "original": "US Embassy in Riyadh hit by Iranian strikes as fire breaks out",
+     "hinweis": "regierungsnah",
+     "teaser": "The U.S. Embassy in Riyadh was struck at least twice Saturday, sparking a fire at the diplomatic compound as Iran launched retaliatory attacks across the Middle East following rene..."
+    },
+    {
+     "sender": "Yonhap",
+     "land": "Südkorea",
+     "titel": "Iranische Botschaft in Seoul fordert die innere Gemeinschaft auf, US-israelische Streiks zu verurteilen",
+     "url": "https://en.yna.co.kr/view/AEN20270102001900315",
+     "original": "Iranian Embassy in Seoul urges int'l community to condemn U.S.-Israeli strikes"
+    }
+   ]
+  },
+  {
+   "laender": 4,
+   "sender": 6,
+   "zuletzt": "2027-01-02 04:00 UTC",
+   "meldungen": [
+    {
+     "sender": "n-tv",
+     "land": "Deutschland",
+     "titel": "Schlaganfall mit 73 Jahren: \"La Bamba\"-Star Louie Pérez ist tot",
+     "url": "https://www.n-tv.de/leute/La-Bamba-Star-Louie-Perez-ist-tot-id31694395.html",
+     "teaser": "Mit \"La Bamba\" gelingt der Band Los Lobos um Louie Pérez der Durchbruch. Vier Grammys gewinnen die Musiker, die bis kurzem noch zusammen auftraten. Jetzt ist Perez gestorben."
+    },
+    {
+     "sender": "DER SPIEGEL",
+     "land": "Deutschland",
+     "titel": "Louie Pérez: »La Bamba«-Star ist tot",
+     "url": "https://www.spiegel.de/panorama/leute/louie-perez-la-bamba-star-ist-tot-a-f57e8fa8-c66d-4201-806c-4cb49c398187#ref=rss",
+     "teaser": "Über ein halbes Jahrzehnt stand Louie Pérez als Teil der Band Los Lobos auf der Bühne. Nun ist er im Alter von 73 Jahren gestorben."
+    },
+    {
+     "sender": "eNCA",
+     "land": "Südafrika",
+     "titel": "Louie Perez, von Los Lobos und 'La Bamba' Ruhm, tot mit 73",
+     "url": "https://www.enca.com/lifestyle/louie-perez-los-lobos-and-la-bamba-fame-dead-73",
+     "original": "Louie Perez, of Los Lobos and 'La Bamba' fame, dead at 73",
+     "teaser": "Louie Perez, of Los Lobos and 'La Bamba' fame, dead at 73 Nokuthula Khanyile Sat, 01/02/2027 - 06:00 LOS ANGELES - Louie Perez, a co-founder of the band Los Lobos, best known for the smash hit song \"La Bamba,\" has died at age 73, the group "
+    },
+    {
+     "sender": "Le Monde",
+     "land": "Frankreich",
+     "titel": "Louie Pérez, Mitbegründerin der Gruppe Los Lobos und Autorin von \"La Bamba\", gestorben",
+     "url": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html",
+     "original": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
+     "teaser": "Los Lobos erreichte in den späten 1980er Jahren Weltruhm, vor allem dank dieses Liedes, einem eingängigen Cover eines traditionellen mexikanischen Songs, das mehrere Generationen zum Tanzen brachte."
+    },
+    {
+     "sender": "Le Figaro",
+     "land": "Frankreich",
+     "titel": "Der Mitbegründer der Los Lobos-Gruppe, Autor der La Bamba Tube, starb",
+     "url": "https://www.lefigaro.fr/musique/le-cofondateur-du-groupe-los-lobos-auteur-du-tube-la-bamba-est-mort-20270101",
+     "original": "Le cofondateur du groupe Los Lobos, auteur du tube La Bamba, est mort"
+    },
+    {
+     "sender": "La Nación",
+     "land": "Argentinien",
+     "titel": "Logie Pérez, einer der Gründer von Los Lobos und eine Gruppe, die für seine Freilassung als La Bamba berühmt ist, wurde getötet",
+     "url": "https://www.lanacion.com.ar/espectaculos/musica/murio-louie-perez-uno-de-los-fundadores-de-los-lobos-grupo-famoso-por-su-version-de-la-bamba-nid01012027/",
+     "original": "Murió Louie Pérez, uno de los fundadores de Los Lobos, grupo famoso por su versión de “La Bamba”"
+    }
+   ]
+  }
+ ],
+ "deutschland_weitere": [
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Entdecken Sie das ZDF-Nachrichtenstudio",
+   "url": "https://3d.zdf.de/nachrichten-studio-design/",
+   "teaser": "Nach 12 Jahren erscheinen die ZDF-Nachrichten im neuen Look. Werfen Sie einen Blick hinter die Kulissen – und entdecken das neue Studio in unserer 3D-Story."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Aktuelle Pressemitteilungen des ZDF",
+   "url": "https://presseportal.zdf.de/pressemitteilungen/",
+   "teaser": "Aktuelle Pressemitteilungen des ZDF"
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Was Alkoholverzicht dem Körper bringt",
+   "url": "https://zdfheute-stories-scroll.zdf.de/gesundheit-alkohol-verzicht-vorteile/index.html",
+   "teaser": "Was Alkoholverzicht dem Körper bringt"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Kein Schutz durch das US-Militär: Häfen am Golf schicken Schiffe wegen iranischer Drohungen weg",
+   "url": "https://www.n-tv.de/wirtschaft/Haefen-am-Golf-schicken-Schiffe-wegen-iranischer-Drohungen-weg-id31695591.html",
+   "teaser": "Der Schiffsverkehr im Persischen Golf steht nach der Eskalation durch die US-israelischen Angriffe wieder im Fokus. Der Iran droht, Hafenanlagen und Ölterminals der Golfstaaten ins Visier zu nehmen. Das US-Militär setzt seine Sicherheitsunt"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Wintersport: Sturz und Gewehr-Drama kosten Biathletinnen das Podest",
+   "url": "https://www.spiegel.de/sport/wintersport/wintersport-sturz-und-gewehr-drama-kosten-biathletinnen-das-podest-a-8faa1a87-7f60-4441-b7f1-1e9a902dde54#ref=rss",
+   "teaser": "Die deutsche Staffel lag in Pokljuka auf Platz zwei, als Julia Tannheimer im Schneetreiben stürzte. Beim letzten Schießen wurde es für die Schlussläuferin noch schwieriger. Auch den Männern unterlief ein Fauxpas."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Ballermann-Star gesteht: \"Kann nicht singen\"",
+   "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-bilder-januar-2027-100.html",
+   "teaser": "Ballermann-Sängerin Isi Glück selbstkitisch: Sie könne nicht singen, gesteht sie in einem Interview - und ein Windböe ängstigt einen Skisprungtrainer - die Promi-News in Bildern."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Vincent van Gogh: Farbanschlag auf »Sternennacht« im MoMA in New York",
+   "url": "https://www.spiegel.de/kultur/vincent-van-gogh-farbanschlag-auf-sternennacht-im-moma-in-new-york-a-2ffa0c29-367a-4296-8374-e29d5398d7c6#ref=rss",
+   "teaser": "Das neue Jahr hat für das New Yorker Museum of Modern Art mit einem Schrecken begonnen. Ein Aktivist beschmierte Vincent van Goghs »Sternennacht« mit roter Farbe, das legendäre Werk wurde erst einmal abgenommen."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Schwere Sturmnacht: Diese Regionen waren besonders betroffen",
+   "url": "https://www.zdfheute.de/panorama/sturm-unwetter-einsaetze-unfaelle-verletzte-100.html",
+   "teaser": "Wegen eines schweren Sturms ist es im Süden Deutschlands zu zahlreichen Rettungseinsätzen gekommen - mehrere Menschen wurden verletzt. Diese Regionen traf es besonders stark."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/digitaler-ausweis-d-you-100.html",
+   "teaser": "Das Smartphone ist für die meisten Menschen immer dabei. Es soll nun auch als Ausweis dienen. Ab heute lässt sich die dafür nötige App \"d-you\" downloaden. Der Personalausweis in Form der bekannten Plastikkarte gilt weiter wie bisher."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Simon Riesche, ARD Kairo, zu den Folgen des Iran Kriegs am Golf",
+   "url": "https://www.tagesschau.de/video/video-1709742.html",
+   "teaser": "Simon Riesche, ARD Kairo, zu den Folgen des Iran Kriegs am Golf"
+  },
+  {
+   "sender": "Deutsche Welle",
+   "land": "Deutschland",
+   "titel": "Europäische Union: Eskalation in Nahost bedroht den Weltfrieden",
+   "url": "https://www.dw.com/de/europäische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322?maca=de-rss-de-all-1119-xml-mrss",
+   "teaser": "EU-Kommissionschefin von der Leyen und EU-Ratspräsident Costa rufen die Konfliktparteien auf, an den Verhandlungstisch zurückzukehren. Deutschland verschärft seine Reisewarnungen."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Michael Heussen, ARD New York, zur Pressenkonferenz zum Iran-Krieg",
+   "url": "https://www.tagesschau.de/video/video-1709738.html",
+   "teaser": "Michael Heussen, ARD New York, zur Pressenkonferenz zum Iran-Krieg"
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "\"Drei Luftbedrohungen\" abgewehrt: Zypern meldet erneuten Raketenangriff",
+   "url": "https://www.n-tv.de/politik/Zypern-meldet-erneuten-Raketenangriff-id31695577.html",
+   "teaser": "Am frühen Morgen fliegen bereits mehrere Raketen in Richtung Zypern. Mutmaßlich handelt es sich um einen iranischen Angriff. Nun wird auf der Mittelmeerinsel erneut Luftalarm ausgelöst."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
+   "teaser": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Sorge vor hohen Energiepreisen - Reiche will sich auf EU-Ebene absprechen",
+   "url": "https://www.tagesschau.de/wirtschaft/verbraucher/iran-usa-israel-energiepreise-sorge-100.html",
+   "teaser": "Nach den Angriffen auf Iran gibt es Warnungen vor einem erneuten Energiepreisschock und weiter steigenden Kraftstoffpreisen. Ministerin Reiche will sich schnell mit den EU-Partnern beraten."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Longevity: Mit einfachen Alltagsgewohnheiten länger gesund und aktiv bleiben",
+   "url": "https://www.spiegel.de/gesundheit/longevity-mit-einfachen-alltagsgewohnheiten-laenger-gesund-und-aktiv-bleiben-a-4dd8dee1-e582-404a-a063-9eba5736d822#ref=rss",
+   "teaser": "Warum ist es gut für die Gesundheit, abends die Kleidung für den nächsten Tag bereitzulegen? Mediziner und Autor Christian Heinrich erklärt, welche einfachen Routinen den Alltag entlasten, Stress vermeiden und sogar Spaß bringen."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Schwerverletzt in Kälte überlebt: Verunfallter Mann wird nach zwei Tagen lebend gefunden",
+   "url": "https://www.n-tv.de/panorama/Verunfallter-Mann-wird-nach-zwei-Tagen-lebend-gefunden-id31695510.html",
+   "teaser": "Fast zwei Tage lang wird ein 36-Jähriger aus Oberfranken vermisst. Nun wird er bei einer Suche per Hubschrauber an einem Abhang neben seinem Auto liegend gefunden. Trotz aller Widrigkeiten ist der Mann noch am Leben."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "CDU in Mecklenburg-Vorpommern: Wie geht es weiter nach dem Landtags-Aus?",
+   "url": "https://www.spiegel.de/politik/deutschland/cdu-in-mecklenburg-vorpommern-wie-geht-es-weiter-nach-dem-landtags-aus-a-16ba647a-3475-416f-a2ee-b0bf14789dc1#ref=rss",
+   "teaser": "Ein Abgeordneter füllt die Papiertonne, der Ex-Innenminister muss eine Zuckerwattemaschine verkaufen, Philipp Amthor lernt Apo: Wie die CDU im Nordosten gegen den Niedergang kämpft."
+  },
+  {
+   "sender": "Deutsche Welle",
+   "land": "Deutschland",
+   "titel": "Irankrieg flammt wieder auf: Tote, Zerstörungen und Drohungen",
+   "url": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerstörungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-xml-mrss",
+   "teaser": "Israel und die USA haben eine neue Großoffensive gegen den Iran gestartet. Die Führung in Teheran reagiert mit Raketenangriffen auf Israel und andere Länder der Region."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Trump: US-Demokraten \"beste Waffe Irans\"",
+   "url": "https://www.zdfheute.de/politik/ausland/iran-usa-donald-trump-israel-luftangriffe-100.html",
+   "teaser": "Nach Luftangriffen der USA und Israels auf Iran hat US-Präsident Trump die Entscheidung verteidigt. Iran sei eine \"blutrünstige Diktatur\". Außerdem griff er die Demokraten scharf an."
+  },
+  {
+   "sender": "Deutsche Welle",
+   "land": "Deutschland",
+   "titel": "Luftverkehr wegen Nahost-Eskalation stark beeinträchtigt",
+   "url": "https://www.dw.com/de/luftverkehr-wegen-nahost-eskalation-stark-beeinträchtigt/a-80335571?maca=de-rss-de-all-1119-xml-mrss",
+   "teaser": "Die neue Großoffensive gegen den Iran hat weit über die Region Auswirkungen: Lufträume sind gesperrt, Flüge wurden umgeleitet, Passagiere sind gestrandet."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Drama um deutsche Biathlon-Staffel beim letzten Schießen",
+   "url": "https://www.zdfheute.de/sport/wintersport/biathlon-pokljuka-staffel-frauen-ergebnis-deutschland-100.html",
+   "teaser": "Bis zum letzten Schießen sah alles nach einem sicheren Podestplatz der Biathlon-Staffel der Frauen aus. Doch der Schnee machte Julia Tannheimers Gewehr zu schaffen."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Österreich: Kletterer in Not – Mutter schloss kurz zuvor Versicherung ab",
+   "url": "https://www.spiegel.de/panorama/oesterreich-kletterer-in-not-mutter-schloss-kurz-zuvor-versicherung-ab-a-b8038e9f-757b-483b-a0d8-41d22ef0d8bc#ref=rss",
+   "teaser": "Er war mangelhaft ausgerüstet und steckte an einem Eisfall fest: In Österreich hat die Bergwacht einen 18-Jährigen gerettet. Zwei Minuten vor dem Notruf hatte seine Mutter eine Versicherung abgeschlossen."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+   "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+   "teaser": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Schlagzeilen",
+   "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+   "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Oberfranken: Vermisster Autofahrer überlebt zwei Tage schwer verletzt im Freien",
+   "url": "https://www.spiegel.de/panorama/oberfranken-vermisster-autofahrer-ueberlebt-zwei-tage-schwer-verletzt-im-freien-a-be0ca8dc-42ae-4294-bd96-a2f9e5513ae8#ref=rss",
+   "teaser": "In Oberfranken hat die Polizei einen Mann gefunden, der seit dem Silvesterabend verschwunden war. Er lag offenbar seitdem in einer Böschung – bei Temperaturen um den Gefrierpunkt."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Iran: Internationale Pressekommentare zu den Angriffen von US-Präsident Donald Trump",
+   "url": "https://www.spiegel.de/ausland/iran-internationale-pressekommentare-zu-den-angriffen-von-us-praesident-donald-trump-a-1d457a52-476f-4e60-8bcb-2c9fa25473b9#ref=rss",
+   "teaser": "Warum gab US-Präsident Donald Trump gerade jetzt den Befehl zum Angriff auf Iran? Und welche Strategie könnte er verfolgen? So analysieren internationale Pressekommentare das Geschehen."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "Steigende Gas- und Strompreise?: Ökonomin Schnitzer warnt nach Iran-Angriffen vor \"Energiepreisschock\"",
+   "url": "https://www.n-tv.de/wirtschaft/Oekonomin-Schnitzer-warnt-nach-Iran-Angriffen-vor-Energiepreisschock-id31695453.html",
+   "teaser": "Erneute Militärschläge gegen Teheran treiben die Preise für Öl und Gas nach oben. Die Wirtschaftsweise Monika Schnitzer spricht von einer \"schlechten Nachricht zum Jahresbeginn\". Die Ökonomin fürchtet massive Folgen für die angeschlagene de"
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Musik-Alben 2027: Diese Werke sind schon angekündigt",
+   "url": "https://www.zdfheute.de/panorama/neue-musik-alben-songs-2027-wann-erscheinung-100.html",
+   "teaser": "Mit Herbert Grönemeyer wird es \"Herb\" und Alicia Keys kehrt nach rund fünf Jahren zurück. Auch 2027 dürfte musikalisch ein spannendes Jahr werden - zehn Ankündigungen im Überblick."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Großbritannien: Statistik zeigt mehr Verkehrsverstöße bei Adeligen",
+   "url": "https://www.spiegel.de/mobilitaet/grossbritannien-statistik-zeigt-mehr-verkehrsverstoesse-bei-adeligen-a-3e967c72-1e6b-4a41-b2cb-27231225fb46#ref=rss",
+   "teaser": "Wer einen Adelstitel führt, begeht häufiger Verkehrsverstöße als Normalbürger, zeigt eine neue Statistik in Großbritannien. Das gilt auch für Ladys."
+  },
+  {
+   "sender": "n-tv",
+   "land": "Deutschland",
+   "titel": "\"Kampf von oben bis unten\": Hundertstel-Krimi kostet deutsches Ski-Ass den Podestplatz",
+   "url": "https://www.n-tv.de/sport/Wintersport/Hundertstel-Krimi-kostet-deutsches-Ski-Ass-den-Podestplatz-id31695502.html",
+   "teaser": "Anton Grammel gelingt im Riesenslalom von Kranjska Gora das nächste Top-Ergebnis. Eine Hundertstelsekunde fehlt dem 28-Jährigen aber zum Podest. Ein Franzose feiert einen Sensationssieg."
+  },
+  {
+   "sender": "tagesschau",
+   "land": "Deutschland",
+   "titel": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
+   "url": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
+   "teaser": "Das US-Militär hat bei den Angriffen gegen Iran auch den größten konventionellen Sprengkörper in seinem Arsenal eingesetzt: die Bombe vom Typ \"GBU-43\", die auch \"Mutter aller Bomben\" genannt wird. Wie funktioniert sie?"
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "90 Sekunden, um Schutz zu suchen - die Nacht in Tel Aviv",
+   "url": "https://www.zdfheute.de/politik/ausland/usa-iran-angriffe-tel-aviv-reportage-israel-nahost-100.html",
+   "teaser": "Die USA und Israel greifen erneut Iran an: In Tel Aviv verbringen die Menschen wegen Gegenangriffen Irans die Nacht in Schutzräumen. Eine ZDF-Reporterin erlebt den Ausnahmezustand."
+  },
+  {
+   "sender": "DER SPIEGEL",
+   "land": "Deutschland",
+   "titel": "Donald Trump und Iran: Instagram-Fotos verwischen Grenzen zwischen Krieg und Show",
+   "url": "https://www.spiegel.de/kultur/donald-trump-und-iran-instagram-fotos-verwischen-grenzen-zwischen-krieg-und-show-a-477a2f8c-bda6-4432-9107-3bf4e3c23511#ref=rss",
+   "teaser": "US-Präsident Trump will mal wieder die Macht der Bilder nutzen. Doch ein Instagram-Post zu den Angriffen auf Iran lässt ihn eher wie einen Darsteller der Macht erscheinen, der nicht mehr überzeugt."
+  },
+  {
+   "sender": "ZDFheute",
+   "land": "Deutschland",
+   "titel": "Bruchlandung in Florida",
+   "url": "https://www.zdfheute.de/video/panorama-bruchlandung-flugzeug-florida-100.html",
+   "teaser": "Schreckmoment bei der Landung in Florida: Ein JetBlue-Flugzeug setzt ohne ausgefahrenes Bugfahrwerk auf. Fünf Menschen werden verletzt. Die Passagiere müssen die Maschine verlassen"
+  }
+ ]
+}
