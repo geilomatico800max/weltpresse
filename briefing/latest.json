@@ -1,189 +1,182 @@
 {
- "datum": "2027-01-01",
- "titel": "Zölle, Drohungen, Waffenruhe: Das Jahr beginnt im Zeichen Washingtons",
- "einleitung": "Das Jahr 2027 beginnt, wie 2026 geendet hat: Washington setzt die Themen. Zum Jahreswechsel verschärft US-Präsident Trump den Handelskonflikt mit Kanada und China, berät über neue Schläge gegen Iran und hält nach dem Angriff auf Havanna den Druck auf Kuba hoch. Dazu kommen eine brüchige Neujahrswaffenruhe in der Ukraine und eine verheerende Lawine im Himalaya.",
+ "datum": "2027-01-02",
+ "titel": "Neue Angriffe auf Iran – das Jahr beginnt mit Eskalation",
+ "einleitung": "Das neue Jahr ist kaum einen Tag alt, da eskaliert der Konflikt mit Iran erneut: Die USA und Israel haben in der Nacht eine große gemeinsame Angriffswelle gestartet, Teheran feuert Raketen auf Israel. Gleichzeitig wächst der Druck auf Kuba, die Neujahrswaffenruhe in der Ukraine endete mit gegenseitigen Vorwürfen, und im Handelsstreit mit Kanada dreht Washington an der Zollschraube. In Washington formiert sich derweil Widerstand im Kongress, der ab Sonntag von den Demokraten kontrolliert wird.",
  "lesezeit": 10,
- "basis": "2.602 Meldungen von 66 Sendern aus 20 Ländern sowie EU und Afrikanischer Union",
- "erstellt": "2027-01-01T05:09:10+00:00",
+ "basis": "2.165 Meldungen von 62 Sendern aus 22 Ländern und Regionen",
+ "erstellt": "2027-01-02T06:09:08+01:00",
  "top": [
   {
-   "ueberschrift": "Trumps Handelsoffensive zum Jahreswechsel: 35 Prozent auf kanadische Autos, Verbot chinesischer Fahrzeuge, Zoll auf Kupfer",
+   "ueberschrift": "USA und Israel greifen Iran erneut an – Teheran schlägt mit Raketen zurück",
    "absaetze": [
-    "US-Präsident Donald Trump hat in den letzten Stunden des Jahres gleich mehrere Handelsschranken hochgezogen. Per Proklamation hob er den Zoll auf Autos und Autoteile aus Kanada von 25 auf 35 Prozent an. Betroffen ist laut Times of India der Anteil in den Fahrzeugen, der nicht aus den USA stammt; gelten soll der neue Satz nach der Veröffentlichung im US-Bundesregister. Ein weiteres Dekret sieht laut Le Monde einen ermäßigten Satz von 10 Prozent für Hersteller vor, die bis Ende 2027 Produktionskapazitäten in den USA ausbauen oder neu schaffen.",
-    "Parallel unterzeichnete Trump ein Gesetz, das Fahrzeuge aus China vom US-Markt verbannt. Peking reagierte nach Angaben des Spiegel empört und bestellte Vertreter amerikanischer Hersteller ein. Die mexikanische Zeitung El Financiero weist darauf hin, dass der Schritt trotz eines geltenden Handelswaffenstillstands mit China erfolgt. Zum 1. Januar tritt außerdem ein Zoll von 15 Prozent auf raffiniertes Kupfer in Kraft – Trump hatte lange offengelassen, ob er diese Drohung umsetzt. Der Kupferpreis zog daraufhin an.",
-    "Für Kanada ist die Autoindustrie eng mit den USA verflochten; die Erhöhung trifft Lieferketten auf beiden Seiten der Grenze. Premierminister Mark Carney nannte die Zölle ungerechtfertigt und kündigte nach Angaben von NDTV Gegenmaßnahmen an. US-Sender wie ABC News weisen darauf hin, dass der Kupferzoll den Inflationsdruck in den USA erhöhen könnte."
+    "In der Nacht zu Samstag haben die USA und Israel nach monatelanger Pause eine neue, gemeinsame Angriffswelle gegen Iran begonnen. Explosionen wurden aus Teheran, der zweitgrößten Stadt Maschhad und Isfahan gemeldet; laut dem iranischen Staatssender IRIB waren insgesamt elf Städte betroffen. US-Präsident Donald Trump sprach von großen Kampfhandlungen, die sich gegen die Revolutionsgarden richteten. Nach Berichten mehrerer US-Medien soll auch der Oberste Führer Modschtaba Chamenei Ziel gewesen sein – israelische Kampfjets sollen einen Bunker in Maschhad angegriffen haben. Iran reagierte umgehend mit Raketen auf Israel, wo in mehreren Städten, darunter Tel Aviv, die Sirenen heulten.",
+    "Der Angriff kam für viele überraschend schnell. Noch an Silvester hatte Trump erklärt, es stehe „nichts unmittelbar bevor“, Iran bemühte sich um regionale Gespräche. Kurz darauf beriet Trump jedoch mit seinem Sicherheitsteam. Großbritannien zog sein Botschaftspersonal aus Teheran ab; Premierminister Andy Burnham hatte laut seinem Amt in einem Telefonat versucht, Trump von neuen Angriffen abzubringen. Israels Premier Gadi Eisenkot, seit dem 10. Dezember im Amt, kündigte an, die Operation könne sich hinziehen. Nach französischen Berichten könnte sie mehrere Tage dauern.",
+    "Der Krieg zwischen den USA, Israel und Iran läuft seit Februar 2026, als bei einem gemeinsamen Angriff der damalige Oberste Führer Ali Chamenei getötet wurde. Teheran hat Rache dafür stets als sicher bezeichnet. Die neue Eskalation trifft auf eine veränderte Lage in Washington: Weniger als 48 Stunden nach dem Angriff übernimmt eine demokratische Mehrheit den Kongress. Die Demokraten kündigten an, mit verbindlichen Gesetzen den Krieg beenden zu wollen; der Abgeordnete Ro Khanna will ein Amtsenthebungsverfahren anstoßen."
    ],
-   "perspektiven": "Kanadische und europäische Medien betonen Carneys Protest und sprechen von einem wiederaufflammenden Handelskrieg; US-Sender heben stärker die möglichen Folgen für Verbraucherpreise hervor. Lateinamerikanische Blätter stellen den Bruch mit dem Handelsfrieden gegenüber China in den Vordergrund.",
+   "perspektiven": "US-Sender wie Fox News stellen die gezielte Jagd auf die iranische Führung in den Vordergrund, französische und italienische Medien betonen den Konflikt Trumps mit dem neuen Kongress. Die russische Agentur Interfax hebt den britischen Versuch hervor, Trump zu bremsen; der chinesische Staatssender CGTN gibt vor allem Irans Warnung wieder, man sei zum Krieg bereit.",
    "quellen": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
-    },
-    {
-     "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db#ref=rss"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/business/international-business/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-escalating-trade-war-carney-reacts/articleshow/137213542.cms"
-    },
-    {
-     "name": "El Financiero",
-     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/31/trump-firma-ley-que-prohibe-entrada-de-automoviles-chinos-a-eu-pese-a-tregua-comercial/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Iran: Trump lässt neue Militärschläge prüfen, Teheran erklärt sich kriegsbereit",
-   "absaetze": [
-    "Die Spannungen am Persischen Golf nehmen wieder zu. Nach Medienberichten haben Sicherheitsberater in Trumps Club Mar-a-Lago am Mittwoch Optionen für neue Angriffe auf Iran erörtert. Hintergrund sind laut Spiegel wiederholte iranische Angriffe auf Schiffe in der Straße von Hormus und festgefahrene Gespräche mit Teheran. Noch in der Vorwoche hatte Trump solchen Überlegungen eine Absage erteilt.",
-    "Öffentlich gibt sich der Präsident zurückhaltend: Es stehe „nichts unmittelbar bevor“, sagte er laut Japan Times, entschieden sei noch nichts. Zugleich warf er Teheran vor, sich schlecht zu verhalten. Iran reagierte mit Drohungen: Außenminister und Führung erklärten die Streitkräfte für gefechtsbereit und warnten vor einem Konflikt, der die ganze Region erfassen könne. Berichte über Angriffe auf den Flughafen von Bandar Abbas und andere Ziele im Süden des Landes wies Teheran laut der türkischen Agentur Anadolu zurück.",
-    "Die Märkte reagieren bereits: Die Ölpreise legten deutlich zu, weil Anleger eine erneute Eskalation fürchten. Der Konflikt mit Iran, der im vergangenen Jahr in offene Kampfhandlungen mündete, bleibt damit eines der größten Risiken für Weltwirtschaft und Energieversorgung zu Beginn des neuen Jahres."
-   ],
-   "perspektiven": "Während deutsche Medien die Beratungen in Mar-a-Lago in den Vordergrund stellen, betont der chinesische Staatssender CGTN vor allem die iranische Kriegsbereitschaft; Fox News berichtet, Teheran nenne Rache für die Tötung Khameneis „gewiss“.",
-   "quellen": [
-    {
-     "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss"
-    },
-    {
-     "name": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/"
-    },
-    {
-     "name": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/en/middle-east/iran-denies-reports-of-strikes-on-bandar-abbas-airport-other-areas-in-south/4177602"
-    },
-    {
-     "name": "CGTN",
-     "url": "https://newsus.cgtn.com/news/2027-01-01/Iran-warns-US-it-s-ready-for-war-as-Trump-weighs-fresh-strikes-1TleRsgsvUk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-    },
-    {
-     "name": "DER SPIEGEL – Ölpreise",
-     "url": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Kuba nach dem US-Angriff: Panzer in Havanna, Zweifel an der Bedrohung, Streit um Gespräche",
-   "absaetze": [
-    "Drei Tage nach dem US-Luftangriff auf Einrichtungen im Hafen von Havanna bleibt die Lage angespannt. Washington begründet den „Präzisionsangriff“ mit Drohnenlagern, die eine Bedrohung für die USA dargestellt hätten. An dieser Darstellung gibt es Zweifel: Nach Angaben von Reuters-Quellen, über die Global News berichtet, gibt es keine Belege dafür, dass Kuba Raketen entwickelt. Laut Rai News hält auch die CIA es für unwahrscheinlich, dass die Drohnen die USA hätten erreichen können. Iran bestritt, Kuba Drohnen geliefert zu haben.",
-    "In Havanna sind nun gepanzerte Militärfahrzeuge an strategischen Punkten postiert. Präsident Miguel Díaz-Canel forderte einen respektvollen Dialog mit Washington, ohne Vorbedingungen und auf Augenhöhe. Während Trump von „äußerst guten Gesprächen“ spricht, bestreitet die kubanische Regierung, dass es formelle Verhandlungen gibt. Trump sagte zudem, er erwarte, dass die einflussreiche Castro-Familie die Insel verlassen werde; alle Optionen lägen auf dem Tisch.",
-    "Die Folgen reichen über die Insel hinaus: Das US-Außenministerium gab eine seltene regionale Reisewarnung für die Karibik heraus, in Kuba festsitzende Amerikaner sollen ausgeflogen werden, einzelne Flüge nach Havanna laufen wieder. In den USA erwägt die Regierung laut n-tv, ein altes Antikommunismus-Gesetz gegen Unterstützer Havannas zu reaktivieren. Die Japan Times deutet die Angriffe als Ausdruck eines neuen Anspruchs auf eine Einflusssphäre in der westlichen Hemisphäre."
-   ],
-   "perspektiven": "Europäische Medien wie Le Monde und Corriere della Sera ordnen den Angriff kritisch als Zeichen einer zerfallenden internationalen Ordnung ein, Argentiniens Präsident Milei stellt sich dagegen ausdrücklich hinter Trump. Kanadische Sender diskutieren, ob Ottawa protestieren oder sich zurückhalten soll.",
-   "quellen": [
-    {
-     "name": "Corriere della Sera",
-     "url": "https://www.corriere.it/esteri/diretta-live/27_gennaio_01/usa-cuba-l-attacco-di-trump-a-l-avana-le-ultime-notizie-trump-ripropone-legge-anticomunista.shtml"
-    },
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/12211351/no-cuba-missles-sources-say/"
-    },
     {
      "name": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html"
+     "url": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html"
     },
     {
      "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101"
+     "url": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+    },
+    {
+     "name": "NPR (Hintergrund)",
+     "url": "https://www.npr.org/2026/02/28/g-s1-112026/why-is-the-u-s-attacking-iran%E2%80%A8"
     }
    ]
   },
   {
-   "ueberschrift": "Lawine verschüttet Dorf in Kaschmir – mindestens 65 Tote befürchtet",
+   "ueberschrift": "Kuba nach dem US-Luftangriff: Washington erhöht den Druck, Havanna gibt sich trotzig",
    "absaetze": [
-    "Im indisch kontrollierten Teil Kaschmirs hat eine Lawine ein ganzes Dorf unter sich begraben. Betroffen ist Gund Gul Sheikh im hochgelegenen Gurez-Tal im Distrikt Bandipora. Die Opferzahlen gehen auseinander: Bestätigt waren zunächst mindestens 31 Tote und 25 Vermisste, der indische Wissenschaftsminister sprach laut Le Monde inzwischen von mindestens 65 Toten.",
-    "Seit Tagen sorgen heftige Schnee- und Regenfälle in der Himalaya-Region für Erdrutsche und Unfälle; The Guardian spricht von den stärksten Schneefällen seit Jahrzehnten. Viele Ortschaften sind von der Außenwelt abgeschnitten, was die Rettungsarbeiten erschwert. Für zwölf Distrikte in Jammu und Kaschmir wurden Lawinenwarnungen ausgegeben.",
-    "Premierminister Narendra Modi sprach mit Regierungschef Omar Abdullah und den Vizegouverneuren über die Krise. Es ist eines der schwersten Lawinenunglücke in der Region seit Jahren – und eine Erinnerung daran, wie verwundbar abgelegene Bergdörfer bei extremem Winterwetter sind."
+    "Vier Tage nach dem US-Luftangriff auf Drohnenanlagen im Hafen von Havanna am 28. Dezember bleibt Kuba im Fokus der US-Regierung. Trump sagte, er erwarte, dass die Familie Castro das Land verlassen werde, und ließ „alle Optionen“ offen. Laut „Wall Street Journal“ bringen die USA weitere offensive Militärtechnik in Stellung; ein zweiter Schlag gilt als möglich. Zugleich sagte Trump, man arbeite daran, in Kuba festsitzende Amerikaner herauszuholen.",
+    "Umstritten bleibt die Begründung für den Angriff. Das Weiße Haus erklärte, Kuba sei zur Basis für ausländische Gegner geworden, Iran nutze die Insel seit 2003 als Plattform. Teheran wies die Vorwürfe, Drohnen oder Berater geliefert zu haben, als Lüge zurück. Ein freigegebenes Papier der US-Geheimdienste beschreibt, dass Kuba beim Aufbau von Militärdrohnen stark auf China setzt – warnte vor dem Angriff aber nicht vor einer unmittelbaren Bedrohung. Trump sagte, er sei über israelische Erkenntnisse informiert worden, wonach kubanische Drohnen sein Anwesen Mar-a-Lago treffen könnten. Kuba zeigte ausländischen Journalisten die getroffene Anlage und erklärte, die Drohnen dienten der Verteidigung.",
+    "Ex-Präsident Raúl Castro meldete sich erstmals seit dem Angriff zu Wort und rief die Kubaner am Jahrestag der Revolution von 1959 zur Einheit auf; das Land könne alle Hindernisse überwinden. China sagte Havanna mehr Hilfe zu. In den USA selbst unterzeichnete Trump ein Memorandum, das Ermittlungen auf Grundlage des Communist Control Act von 1954 anregt, um gegen Unterstützer der kubanischen Regierung vorzugehen. Kritiker sehen darin eine Gefahr für die Meinungsfreiheit; auch linke Organisationen, denen New Yorks Bürgermeister Zohran Mamdani angehört, könnten ins Visier geraten."
    ],
-   "perspektiven": "",
+   "perspektiven": "Europäische Medien wie Sky News und der SPIEGEL betonen, dass die Geheimdienste keine akute Gefahr sahen. Der chinesische Staatssender CGTN verbreitet prominent Brasiliens Präsident Lula, der die Drohnenwarnung eine Lüge nannte; das italienische Staatsfernsehen Rai zitiert Havannas Vorwurf, die USA seien eine internationale Bedrohung.",
    "quellen": [
+    {
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law"
+    },
+    {
+     "name": "Al Jazeera (Hintergrund)",
+     "url": "https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Neujahrswaffenruhe in der Ukraine endet mit Toten und gegenseitigen Vorwürfen",
+   "absaetze": [
+    "Die von den USA vermittelte 48-stündige Waffenruhe zwischen Russland und der Ukraine über den Jahreswechsel ist am Freitag ausgelaufen – und hat ihr Ziel nur teilweise erreicht. Kiew meldete sechs getötete und 15 verletzte Zivilisten sowie rund 4.000 russische Verstöße, vor allem Drohnenangriffe. In Charkiw starb ein Kind in einem Auto. Moskau dagegen erklärte, die eigenen Truppen hätten sich strikt an die Feuerpause gehalten, und warf seinerseits der Ukraine Tausende Verletzungen vor.",
+    "Ganz folgenlos blieb die Pause dennoch nicht: In Kiew blieb es ruhig, und das US-Militär registrierte nach Angaben des Exilmediums Meduza keine Angriffe mit Langstreckenwaffen. Wenige Sekunden vor dem offiziellen Ende heulten in der Hauptstadt jedoch wieder die Raketenwarnungen, kurz darauf landesweit. Der Kriegsalltag hatte beide Länder sofort wieder.",
+    "Die Waffenruhe galt als Test für die laufenden Friedensbemühungen. Kiew sieht dabei auch die Türkei als wichtigen Vermittler. Dass beide Seiten sich nun gegenseitig Tausende Verstöße vorwerfen, zeigt, wie groß das Misstrauen nach fast fünf Jahren Krieg bleibt."
+   ],
+   "perspektiven": "Westliche und indische Medien stützen sich vor allem auf die ukrainischen Opferzahlen, italienische Agenturen geben ausführlich die russische Darstellung einer eingehaltenen Waffenruhe wieder. Das unabhängige russische Exilmedium Meduza verweist auf die US-Militärdaten, die ein gemischtes Bild zeichnen.",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
+    },
+    {
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/america/mundo/2027/01/01/ucrania-denuncio-cerca-de-4000-violaciones-rusas-de-la-tregua-con-tres-muertos-y-11-heridos/"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Handelsstreit: USA erhöhen Zölle auf kanadische Autos auf 35 Prozent",
+   "absaetze": [
+    "Zum Jahresbeginn verschärft Washington den Handelskonflikt mit Kanada. Auf Autos und Autoteile aus dem Nachbarland gilt nun ein Zusatzzoll von 35 statt bisher 25 Prozent. Trump hatte ursprünglich angekündigt, den Satz sogar zu verdoppeln – umgesetzt wurde nun eine geringere Erhöhung.",
+    "Ottawa reagierte scharf. Die kanadische Regierung bezeichnete die Maßnahme als ungerechtfertigt und sieht ein bestehendes Abkommen gebrochen. Premierminister Mark Carney kündigte Vergeltung an. Die Autoindustrie beider Länder ist eng verflochten; viele Teile überqueren die Grenze mehrfach, bevor ein Fahrzeug fertig ist.",
+    "Die Erhöhung trifft damit nicht nur kanadische Hersteller, sondern auch Lieferketten in den USA selbst. Sie ist die jüngste Runde eines Handelskriegs, den das Weiße Haus gegen seinen wichtigsten Nachbarn begonnen hat – und ein Signal, dass der Zollkurs auch 2027 fortgesetzt wird."
+   ],
+   "perspektiven": "Kanadische Sender wie CTV berichten vor allem über die Folgen für die heimische Industrie, der SPIEGEL rückt den Vorwurf des Wortbruchs in den Mittelpunkt. Das japanische öffentlich-rechtliche NHK berichtet nüchtern über die Zahlen – für Japans Autobauer ist die US-Zollpolitik ebenfalls zentral.",
+   "quellen": [
+    {
+     "name": "DER SPIEGEL",
+     "url": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
+    }
+   ]
+  },
+  {
+   "ueberschrift": "Schwerste Lawinen seit 20 Jahren: Mindestens 72 Tote im indischen Kaschmir",
+   "absaetze": [
+    "Im Gurez-Tal im Norden des indischen Teils von Kaschmir ist die Zahl der Lawinentoten auf mindestens 72 gestiegen. Allein am Freitag wurden in zwei Dörfern 24 Leichen geborgen, ein Mensch wurde lebend gerettet. Seit dem 26. Dezember wurden in Jammu und Kaschmir sowie Ladakh insgesamt rund 85 Todesopfer gemeldet; etwa zehn Menschen gelten als vermisst.",
+    "Tiefschnee, Frost und anhaltend schlechtes Wetter erschweren die Rettung in den abgelegenen Dörfern nahe der Kontrolllinie zu Pakistan. Bei Einbruch der Dunkelheit mussten die Arbeiten unterbrochen werden. Dorfbewohner berichteten der BBC, sie hätten tagelang selbst nach Verschütteten gegraben.",
+    "Laut Le Monde sind es die tödlichsten Lawinen in der Region seit zwei Jahrzehnten. Der Regierungschef von Jammu und Kaschmir ordnete eine Untersuchung an, warum Schutzmaßnahmen verzögert wurden – die Frage der Vorsorge in der Himalaya-Region dürfte die Politik noch länger beschäftigen."
+   ],
+   "perspektiven": "Die Opferzahlen gehen je nach Sender und Zeitpunkt weit auseinander – von 31 bei südafrikanischen Medien bis 72 bei indischen Zeitungen; Euronews weist ausdrücklich auf widersprüchliche Angaben hin.",
+   "quellen": [
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/india/death-toll-in-avalanche-hit-gurez-valley-rises-to-72-overall-85-one-rescued-alive/articleshow/137232754.cms"
+    },
     {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
     },
     {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
-    },
-    {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html"
+     "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html"
     },
     {
-     "name": "NDTV",
-     "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "ueberschrift": "Ukraine: Neujahrswaffenruhe hält weitgehend – trotz Vorwürfen und Toten",
+   "ueberschrift": "Großbritannien startet „rauchfreie Generation“: Lebenslanges Tabakverbot für Jüngere",
    "absaetze": [
-    "Russland und die Ukraine sind mit einer zweitägigen Waffenruhe ins neue Jahr gegangen. Sie wird nach Einschätzung mehrerer Sender weitgehend eingehalten, doch beide Seiten werfen einander Verstöße vor. Kiew spricht von massiven Drohnenangriffen, bei denen drei Zivilisten getötet und elf verletzt worden seien; Moskau wiederum beschuldigt die Ukraine Hunderter Angriffe. Einen Tag vor Beginn der Feuerpause waren laut Meduza bei einem ukrainischen Angriff auf eine russische Stadt 23 Menschen getötet worden.",
-    "Zugleich tauschten beide Seiten am Silvesterabend je 350 Kriegsgefangene aus. Damit ist laut Meduza die letzte Phase des größten Gefangenenaustauschs des Krieges abgeschlossen. Jared Kushner äußerte laut Interfax die Hoffnung, 2027 auch Zivilisten austauschen zu können.",
-    "Viele Ukrainer feierten den Jahreswechsel bei Stromausfällen infolge russischer Angriffe, etwa in Odessa. In ihren Neujahrsansprachen gaben sich beide Präsidenten kämpferisch: Wolodymyr Selenskyj verglich sein Land mit einer verwundeten Löwin, die siegen werde; Wladimir Putin beschwor, man werde gemeinsam gewinnen."
+    "Seit dem 1. Januar gilt in Großbritannien eines der strengsten Anti-Tabak-Gesetze der Welt: Wer am oder nach dem 1. Januar 2009 geboren wurde, darf nie mehr legal Zigaretten oder andere Tabakprodukte kaufen. Praktisch steigt damit das Mindestalter jedes Jahr um ein Jahr. E-Zigaretten bleiben erlaubt.",
+    "Die Regierung will so eine Generation heranwachsen lassen, die gar nicht erst mit dem Rauchen beginnt. Großbritannien ist damit das erste Land in Europa mit einem solchen Generationenverbot und laut australischen Medien das zweite weltweit.",
+    "Das Gesetz gilt als Vorbild, das andere Staaten genau beobachten werden: Ob es den Tabakkonsum tatsächlich senkt oder einen Schwarzmarkt fördert, wird sich erst über Jahre zeigen."
    ],
-   "perspektiven": "Westliche Sender betonen die ukrainischen Opferzahlen, die russische Agentur Interfax stellt die Vermittlung und den Austausch in den Vordergrund. Chinas Staatsagentur China News Service meldet parallel den Austausch von Neujahrsgrüßen zwischen Xi und Putin.",
-   "quellen": [
-    {
-     "name": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/31/russia-and-ukraine-complete-final-stage-of-largest-prisoner-exchange-of-the-war-swapping-350-troops-each-on-new-year-s-eve"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/ukraine-trois-civils-tues-et-onze-blesses-malgre-la-treve-selon-kiev-20261231"
-    },
-    {
-     "name": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/"
-    },
-    {
-     "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss"
-    },
-    {
-     "name": "Interfax",
-     "url": "https://www.interfax.ru/russia/1140000"
-    }
-   ]
-  },
-  {
-   "ueberschrift": "Vereinte Nationen ohne klare Führung: Guterres geht, Zeldin wird US-Botschafter",
-   "absaetze": [
-    "Mit dem Jahreswechsel endet die Amtszeit von UN-Generalsekretär António Guterres. Er scheide „ohne Illusionen über den Zustand unserer Welt“ aus dem Amt, berichtet der Spiegel. Bemerkenswert: Zum ersten Mal seit Jahrzehnten ist an der Spitze der Weltorganisation keine klare Nachfolge geregelt.",
-    "Auch die USA besetzen ihren Posten in New York neu. Trump ernannte Lee Zeldin, den Chef der Umweltschutzbehörde EPA, zum kommissarischen UN-Botschafter. Zeldin behält laut El Universal seine Aufgabe bei der EPA. Er folgt auf Mike Waltz, der Pressesprecher des Weißen Hauses wird."
-   ],
-   "perspektiven": "Deutsche Sender wie n-tv erinnern daran, dass Zeldin bei der EPA Klimaschutzregeln zurückgenommen hat; die russische Agentur Interfax meldet die Personalie nüchtern mit Trumps eigenen Worten.",
+   "perspektiven": "Britische Medien wie BBC und Guardian berichten sachlich über die Regeln, die South China Morning Post spricht vom Anfang vom Ende des Rauchens. Die regierungsnahe türkische Daily Sabah hebt die Vorreiterrolle in Europa hervor.",
    "quellen": [
     {
      "name": "DER SPIEGEL",
-     "url": "https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47#ref=rss"
+     "url": "https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f#ref=rss"
     },
     {
-     "name": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html"
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
+     "name": "ABC News (Australien)",
+     "url": "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084"
     },
     {
-     "name": "El Universal",
-     "url": "https://www.eluniversal.com.mx/mundo/trump-nombra-a-lee-zeldin-embajador-interino-de-eu-ante-la-onu-mantendra-su-cargo-en-la-epa/"
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/world/europe/uk-introduces-historic-generational-ban-on-tobacco-sales"
     }
    ]
   }
@@ -193,30 +186,12 @@
    "rubrik": "Deutschland",
    "meldungen": [
     {
-     "ueberschrift": "Merz wirbt in Neujahrsansprache um Zuversicht",
-     "text": "Bundeskanzler Friedrich Merz hat die Deutschen zu Zuversicht, Geduld und Zusammenhalt aufgerufen; Spaltung dürfe das Land nicht prägen. Nach viel Kritik an seiner Koalition kündigte er Entschlossenheit bei Sozialreformen und in der Wirtschaftspolitik an.",
+     "ueberschrift": "Silvesterbilanz: Zwei Tote durch Feuerwerk",
+     "text": "Millionen Menschen begrüßten das Jahr 2027 überwiegend friedlich, die größte Feier gab es in Berlin. Dennoch starben mindestens zwei Menschen bei Feuerwerksunfällen, einer davon im Saterland; vielerorts gab es Verletzte, Festnahmen und gezielte Böllerwürfe auf Polizisten.",
      "quellen": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
-      },
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/merz-zum-jahreswechsel-vertrauen-wir-uns-selbst/a-80320781?maca=de-rss-de-all-1119-xml-mrss"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Einsatzreiche Silvesternacht: Ein Toter in Niedersachsen",
-     "text": "In Niedersachsen erlitt ein Mann bei einem Feuerwerksunfall tödliche Verletzungen. Vielerorts gab es Böller-Verletzungen und gezielte Angriffe auf Polizisten; in Berlin flogen Kugelbomben von Dächern, im Norden blieb es weitgehend ruhig.",
-     "quellen": [
-      {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html"
-      },
-      {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/panorama/Unfaelle-Boeller-Verletzungen-und-Festnahmen-Einsatzreiche-Silvesternacht-in-Deutschland-id31692740.html"
+       "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html"
       },
       {
        "name": "DER SPIEGEL",
@@ -225,22 +200,32 @@
      ]
     },
     {
-     "ueberschrift": "Glätte: Mehrere tödliche Unfälle am Silvestertag",
-     "text": "Regen und glatte Straßen führten am Silvestertag in mehreren Regionen zu schweren Unfällen auf Autobahnen, mehrere davon endeten tödlich.",
+     "ueberschrift": "Über 1,5 Millionen Unterschriften für Böllerverbot",
+     "text": "Das Bündnis #böllerciao will seinen offenen Brief für ein Böllerverbot kommende Woche dem Bundesinnenministerium übergeben. Die Deutsche Umwelthilfe spricht von einem verheerenden Bild der Silvesternacht.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/panorama/Mehrere-toedliche-Unfaelle-am-Silvestertag-id31692576.html"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/panorama/boellerverbot-mehr-als-1-5-millionen-menschen-unterzeichnen-aufruf-a-c73c6dec-5527-4f99-a631-d2748fe4b8d0#ref=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Berliner Feuerwehr mit Spritproblemen",
-     "text": "Nach dem Ansturm auf die Tankstellen vor dem Ende des Tankrabatts waren in Berlin manche Stationen geschlossen. Die Feuerwehr konnte zwischen Einsätzen schlechter tanken und sucht nach einer Lösung.",
+     "ueberschrift": "Koalition rechnet kaum mit Wirkung des Spritpreisdeckels",
+     "text": "Noch bevor der neue Spritpreisdeckel in Kraft ist, räumen die Fraktionsvizes von Union und SPD ein, dass er Benzin und Diesel nicht spürbar billiger machen dürfte.",
      "quellen": [
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/panorama/Tankstellen-Engpaesse-Teils-Spritprobleme-bei-Berliner-Feuerwehr-id31692532.html"
+       "url": "https://www.n-tv.de/wirtschaft/Schwarz-Rot-raeumt-ein-Spritpreisdeckel-wird-nichts-bringen-id31694199.html"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Politikjahr 2027: Fünf Landtagswahlen",
+     "text": "In fünf Bundesländern wird in diesem Jahr gewählt, der schwarz-roten Koalition droht neuer Streit. Auch in der EU wird ein Rechtsruck für möglich gehalten.",
+     "quellen": [
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/politik-das-wird-2027-fuer-deutschland-wichtig-a-9b2511df-d77b-4410-b76d-47db6bb02aac#ref=rss"
       }
      ]
     }
@@ -250,36 +235,44 @@
    "rubrik": "Politik international",
    "meldungen": [
     {
-     "ueberschrift": "Xi ruft Taiwan zur „Wiedervereinigung“ auf",
-     "text": "Chinas Präsident Xi Jinping hat in seiner Neujahrsbotschaft die Menschen in Taiwan aufgefordert, sich der Wiedervereinigung anzuschließen. Zuvor hatte Trump laut Sydney Morning Herald den Eindruck erweckt, Taiwan als Teil Chinas zu betrachten, was in Taipeh Kritik auslöste.",
+     "ueberschrift": "Papst Leo XIV. warnt vor „Kult der Macht“",
+     "text": "In seiner Neujahrsbotschaft zum Weltfriedenstag mahnte der Papst, weder Vorherrschaft noch technischer Fortschritt könnten Frieden bringen. Zudem äußerte er tiefen Schmerz über einen tödlichen Angriff auf Christen in Mosambik und forderte Religionsfreiheit.",
      "quellen": [
       {
-       "name": "Sydney Morning Herald",
-       "url": "https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/ausland/papst-leo-xiv-warnt-in-neujahrsansprache-vor-machtstreben-und-ueberheblichkeit-a-8a29915c-c94b-4e51-9d61-c69ad556c1e3#ref=rss"
       },
       {
-       "name": "China News Service (staatlich)",
-       "url": "http://www.ecns.cn/china/2026-12-31/detail-ihfpneat0564180.shtml"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "USA verbieten Geldtransfers nach Somalia",
-     "text": "Trump hat eine Anordnung unterzeichnet, die Geldüberweisungen aus den oder über die USA nach Somalia untersagt. Die somalische Seite äußerte sich besorgt.",
-     "quellen": [
-      {
        "name": "Africanews",
-       "url": "http://www.africanews.com/2026/12/31/somalia-raises-concern-over-trumps-move-to-ban-us-money-transfers/"
+       "url": "http://www.africanews.com/2027/01/01/pope-leo-xiv-calls-for-religious-freedom-after-deadly-attack-on-christians-in-mozambique/"
       }
      ]
     },
     {
-     "ueberschrift": "Türkische Opposition fordert vorgezogene Wahlen",
-     "text": "Der Vorsitzende der größten türkischen Oppositionspartei hat in seiner Neujahrsbotschaft vorgezogene Wahlen verlangt.",
+     "ueberschrift": "Xi und Lai: Neujahrsbotschaften über die Taiwanstraße",
+     "text": "Chinas Präsident Xi Jinping warb in seiner Neujahrsansprache für die „Wiedervereinigung“ mit Taiwan. Taiwans Präsident Lai Ching-te rief Peking auf, den Frieden in der Meerenge zu wahren, und warnte davor, Taiwan und China zu verwechseln.",
      "quellen": [
       {
-       "name": "Hürriyet Daily News",
-       "url": "https://www.hurriyetdailynews.com/main-opposition-leader-calls-for-early-elections-in-new-year-message-231260"
+       "name": "ABC News (Australien)",
+       "url": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"
+      },
+      {
+       "name": "The Mainichi",
+       "url": "https://mainichi.jp/english/articles/20270101/p2g/00m/0in/026000c"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Kaliforniens Oberstes Gericht stoppt Newsoms Todesurteils-Umwandlungen",
+     "text": "Der scheidende Gouverneur Gavin Newsom wollte Hunderte Todesurteile in lebenslange Haft umwandeln, das höchste Gericht des Bundesstaats lehnte das ab. Newsom reichte daraufhin einen neuen Antrag für alle 548 Todeskandidaten ein.",
+     "quellen": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row"
+      },
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/politik/Gericht-kippt-Gavin-Newsoms-Umwandlung-von-Hunderten-Todesurteilen-id31693550.html"
       }
      ]
     }
@@ -289,32 +282,26 @@
    "rubrik": "Konflikte & Krieg",
    "meldungen": [
     {
-     "ueberschrift": "Israel setzt Frist zur Entwaffnung der Hamas",
-     "text": "Die neue israelische Regierung fordert von Trumps „Friedensrat“, die Hamas spätestens im Frühling zu entwaffnen. Andernfalls werde Israel selbst handeln.",
+     "ueberschrift": "Gaza: Rund 20 Tote bei israelischen Angriffen",
+     "text": "Bei israelischen Luft- und Drohnenangriffen im Gazastreifen wurden am Neujahrstag nach palästinensischen Angaben rund 20 Menschen getötet, darunter sieben Mitglieder einer Familie. Es ist die höchste Opferzahl an einem Tag seit dem Amtsantritt von Premier Eisenkot; Israels Militär spricht von Angriffen auf Terroristen.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/politik/Israel-setzt-Trumps-Friedensrat-Frist-zur-Entwaffnung-der-Hamas-id31692508.html"
+       "name": "CBC News",
+       "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "ueberschrift": "Pakistan: Dutzende Tote in Grenzregionen",
-     "text": "Bei Kämpfen in Belutschistan und Khyber Pakhtunkhwa nahe der afghanischen Grenze meldet das pakistanische Militär schwere Verluste; allein bei einem Angriff auf einen Sicherheitsposten starben 18 Soldaten.",
+     "ueberschrift": "Kolumbien: Mindestens 29 Tote bei Armeeeinsatz",
+     "text": "Bei einem Angriff der Armee auf eine bewaffnete Gruppe starben nach Regierungsangaben mindestens 29 Menschen. Das Land erlebt derzeit eine schwere Welle der Gewalt.",
      "quellen": [
       {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7#ref=rss"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Bericht: Russland drohte mit Abschuss von Starlink-Satelliten",
-     "text": "Laut einem Bericht soll Russland Elon Musk mit dem Abschuss von Starlink-Satelliten gedroht haben. Die Ukraine hatte im Oktober überraschend den Zugriff auf das für sie wichtige Satelliteninternet verloren.",
-     "quellen": [
-      {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html"
+       "url": "https://www.spiegel.de/ausland/kolumbien-mindestens-29-tote-bei-armeeangriff-auf-bewaffnete-gruppe-a-545fd5bc-bdc7-4387-b0c1-25b7df4ca5d0#ref=rss"
       }
      ]
     }
@@ -324,22 +311,36 @@
    "rubrik": "Wirtschaft & Finanzen",
    "meldungen": [
     {
-     "ueberschrift": "Wall Street schließt schwächstes Jahr seit 2022",
-     "text": "Zweifel am KI-Boom und steigende Anleiherenditen haben die US-Börsen zum Jahresende gebremst. S&P 500, Nasdaq und Dow Jones verbuchten 2026 die geringsten Zuwächse seit 2022.",
+     "ueberschrift": "Ölpreis springt um sieben Prozent",
+     "text": "Angesichts der Iran-Eskalation stieg der Preis für die Nordseesorte Brent um sieben Prozent auf rund 90 US-Dollar je Barrel.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/wirtschaft/Wall-Street-verliert-zum-Jahresende-an-Schwung-id31692551.html"
+       "name": "Times of India",
+       "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-jumps-as-trump-weighs-fresh-strikes-against-iran-brent-soars-7-to-90-per-barrel/articleshow/137214666.cms"
       }
      ]
     },
     {
-     "ueberschrift": "Spritpreise springen nach Ende der 12-Uhr-Regel",
-     "text": "Seit Mitternacht dürfen Tankstellen ihre Preise wieder beliebig oft ändern. Viele nutzten das sofort: Benzin und Diesel waren deutlich teurer als am Silvestertag.",
+     "ueberschrift": "Großbritannien: Höhere Energierechnungen und neue Abo-Regeln",
+     "text": "Mit einer neuen Preisobergrenze steigen die Energiekosten britischer Haushalte. Zugleich müssen Firmen Kunden künftig rechtzeitig vor Abo-Verlängerungen warnen.",
      "quellen": [
       {
-       "name": "n-tv",
-       "url": "https://www.n-tv.de/wirtschaft/Benzinpreise-klettern-zum-Jahreswechsel-in-die-Hoehe-id31692776.html"
+       "name": "Anadolu Ajansı",
+       "url": "https://www.aa.com.tr/en/europe/uk-households-face-higher-energy-bills-as-new-price-cap-takes-effect/4177619"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "USA verbieten Geldtransfers nach Somalia",
+     "text": "Trump unterzeichnete eine Anordnung, die Überweisungen aus den USA nach Somalia untersagt.",
+     "quellen": [
+      {
+       "name": "AllAfrica",
+       "url": "https://allafrica.com/stories/202701010019.html"
       }
      ]
     }
@@ -349,69 +350,26 @@
    "rubrik": "Unwetter & Klima",
    "meldungen": [
     {
-     "ueberschrift": "Starkes Erdbeben vor Java",
-     "text": "Ein Beben der Stärke 6,4 erschütterte den Meeresboden vor Ost-Java und war auf Java, Bali und Nusa Tenggara zu spüren. Eine Tsunami-Warnung gab es nicht.",
-     "quellen": [
-      {
-       "name": "ANTARA (staatlich)",
-       "url": "https://en.antaranews.com/news/452162/bmkg-revises-east-java-earthquake-to-magnitude-64"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/indonesie-un-seisme-de-magnitude-6-1-ressenti-au-large-de-java-pas-d-alerte-au-tsunami-20261231"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Unwetter in Kalifornien",
-     "text": "Heftige Unwetter haben Kalifornien zum Jahreswechsel getroffen und Neujahrsfeiern beeinträchtigt.",
-     "quellen": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Stürmischer Jahresauftakt in Deutschland",
-     "text": "Ab Mittag breiten sich von Westen teils kräftige Regen- und Schneefälle aus, dabei wird es stürmisch. Die Temperaturen liegen zwischen 0 und 10 Grad.",
+     "ueberschrift": "Sturm „Eric“ legt Frankreich lahm",
+     "text": "Mehr als eine halbe Million Haushalte in Frankreich waren zeitweise ohne Strom, Züge standen still. Das Sturmtief zog weiter nach Süddeutschland, wo der Wetterdienst vor Orkanböen im Hochschwarzwald und in den Alpen warnte; Seilbahnen stellten den Betrieb ein, auch die Vierschanzentournee war betroffen.",
      "quellen": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "rubrik": "Justiz & Kriminalität",
-   "meldungen": [
-    {
-     "ueberschrift": "Ungarn: Neunjähriges Roma-Mädchen erschossen",
-     "text": "In einem Dorf im Westen Ungarns hat ein 56-Jähriger ein neunjähriges Roma-Mädchen vor den Augen seiner Eltern erschossen. Der Verdächtige soll online rassistische Drohungen verbreitet haben; Premier Péter Magyar nannte die Tat unbegreiflich und rief zur Ruhe auf.",
-     "quellen": [
+       "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+      },
       {
        "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/politik/ausland/roma-maedchen-erschossen-ungarn-rassismus-drohung-100.html"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
-      },
-      {
-       "name": "CBC News",
-       "url": "https://www.cbc.ca/news/world/roma-girl-killed-hungary-9.7477915?cmp=rss"
+       "url": "https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html"
       }
      ]
     },
     {
-     "ueberschrift": "Schweiz: Deutsche Brüder unter Verdacht",
-     "text": "An einem Bahnhof in Oberglatt bei Zürich ist ein Mann geschlagen, getreten und auf die Gleise geworfen worden. Verdächtigt werden zwei Brüder aus Deutschland.",
+     "ueberschrift": "Kalifornien: Sturzfluten und meterhoher Schnee",
+     "text": "Kalifornien erlebt das heftigste Unwetter seit Jahrzehnten: Rund 49.000 Haushalte sind ohne Strom, Straßen brechen weg, in höheren Lagen fällt mehr als ein Meter Schnee.",
      "quellen": [
       {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/panorama/Lebensbedrohlichen-Sturzfluten-brechen-ueber-Kalifornien-herein-id31694404.html"
       }
      ]
     }
@@ -421,12 +379,26 @@
    "rubrik": "Sport",
    "meldungen": [
     {
-     "ueberschrift": "Scharfenberg springt in Garmisch aufs Podest",
-     "text": "Die 20-jährige Skispringerin Anna-Fay Scharfenberg, erst im November in den A-Kader aufgerückt, hat beim Tournee-Springen in Garmisch-Partenkirchen überraschend Platz drei belegt.",
+     "ueberschrift": "Fußballprofi Arthur Sales stirbt nach Trainingsunfall",
+     "text": "Der brasilianische Stürmer des südafrikanischen Topklubs Mamelodi Sundowns ist mit 24 Jahren gestorben. Er hatte sich im Dezember im Training schwer am Kopf verletzt.",
      "quellen": [
       {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/sport/wintersport/scharfenberg-vierschanzentournee-podest-garmisch-jubel-100.html"
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "DER SPIEGEL",
+       "url": "https://www.spiegel.de/sport/fussball/arthur-sales-mamelodi-sundowns-profi-nach-trainingsunfall-gestorben-a-4e42bac5-81c9-47fe-86e1-fec5339a48aa#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Darts-WM: Littler im Halbfinale",
+     "text": "Titelverteidiger Luke Littler schlug Ex-Weltmeister Rob Cross mit 5:3 und trifft im Halbfinale in London auf seinen größten Konkurrenten.",
+     "quellen": [
+      {
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/sport/Luke-Littler-macht-Traum-Halbfinale-bei-der-Darts-WM-perfekt-id31694357.html"
       }
      ]
     }
@@ -436,26 +408,32 @@
    "rubrik": "Kultur",
    "meldungen": [
     {
-     "ueberschrift": "BTS: 4,83 Millionen Fans bei Welttournee",
-     "text": "Die K-Pop-Band BTS hat 2026 mit ihrer „Arirang“-Tournee 77 ausverkaufte Konzerte gespielt und dabei 4,83 Millionen Fans erreicht. Zum neuen Jahr versprach die Gruppe weitere gemeinsame Momente.",
+     "ueberschrift": "„La Bamba“-Musiker Louie Pérez gestorben",
+     "text": "Der Mitgründer der Band Los Lobos, mit der er vier Grammys gewann, starb mit 73 Jahren an einem Schlaganfall.",
      "quellen": [
       {
-       "name": "Yonhap",
-       "url": "https://en.yna.co.kr/view/AEN20261231004400315"
-      },
-      {
-       "name": "The Korea Herald",
-       "url": "https://www.koreaherald.com/article/10985959"
+       "name": "n-tv",
+       "url": "https://www.n-tv.de/leute/La-Bamba-Star-Louie-Perez-ist-tot-id31694395.html"
       }
      ]
     },
     {
-     "ueberschrift": "Klage gegen Macher von „GTA 6“",
-     "text": "Der US-Schauspieler George Anthony Richardson verklagt Rockstar Games. Die Figur „Boobie Ike“ soll ohne seine Zustimmung seine Gesichtszüge tragen.",
+     "ueberschrift": "The Who kündigen neues Album an",
+     "text": "Gitarrist Pete Townshend zufolge erscheint im Frühjahr das erste Album der Band seit mehr als sieben Jahren.",
      "quellen": [
       {
        "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss"
+       "url": "https://www.spiegel.de/panorama/leute/the-who-gitarrist-pete-townshend-plant-erstes-album-nach-sieben-jahren-pause-a-a873af39-318a-424f-8456-59ccaf077531#ref=rss"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Liepāja ist Kulturhauptstadt Europas",
+     "text": "Die lettische Hafenstadt ist eine der beiden Kulturhauptstädte Europas 2027.",
+     "quellen": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/tagesthemen/video-1709522.html"
       }
      ]
     }
@@ -465,54 +443,36 @@
    "rubrik": "Panorama",
    "meldungen": [
     {
-     "ueberschrift": "Busunglück in der Osttürkei: 23 Tote",
-     "text": "Im Bezirk Tortum ist ein Reisebus auf dem Weg nach Tiflis auf eisiger Straße von der Fahrbahn abgekommen und eine verschneite Böschung hinabgestürzt. Mindestens 23 Menschen starben, rund 25 wurden verletzt.",
+     "ueberschrift": "Crans-Montana gedenkt der 41 Brandopfer",
+     "text": "Ein Jahr nach dem Brand in einer Bar des Schweizer Skiorts, bei dem 41 Menschen starben und 115 verletzt wurden, kamen Angehörige und Überlebende zu Gedenkfeiern zusammen. Der Schweizer Bundespräsident versicherte ihnen ein Recht auf Wahrheit und Gerechtigkeit.",
      "quellen": [
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/mindestens-23-tote-bei-reisebus-unglück-in-der-türkei/a-80324167?maca=de-rss-de-all-1119-xml-mrss"
-      },
-      {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Niederlande: Toter trotz Böllerverbot",
-     "text": "Erstmals galt in den Niederlanden ein Feuerwerksverbot zum Jahreswechsel. Viele deckten sich in grenznahen Orten in Deutschland ein; ein Mensch kam bei einem Unfall ums Leben.",
-     "quellen": [
-      {
-       "name": "DER SPIEGEL",
-       "url": "https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss"
-      },
       {
        "name": "n-tv",
-       "url": "https://www.n-tv.de/panorama/Toedlicher-Silvester-Unfall-trotz-Boellerverbots-in-den-Niederlanden-id31692627.html"
-      }
-     ]
-    },
-    {
-     "ueberschrift": "Rekordfeuerwerk in Hongkong",
-     "text": "Mehr als 400.000 Menschen sahen in Hongkong das größte Feuerwerk in der Geschichte der Stadt. Sydney begrüßte 2027 mit einem zwölfminütigen Feuerwerk über dem Hafen.",
-     "quellen": [
-      {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history"
+       "url": "https://www.n-tv.de/panorama/Hinterbliebene-und-Ueberlebende-gedenken-Opfern-von-Crans-Montana-id31693683.html"
       },
       {
-       "name": "Sydney Morning Herald",
-       "url": "https://www.smh.com.au/national/nsw/new-year-s-eve-live-updates-revellers-queue-to-secure-fireworks-viewing-points-as-sydney-welcomes-in-2027-20261231-p61pd7.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland"
       }
      ]
     },
     {
-     "ueberschrift": "Gedenken in Crans-Montana",
-     "text": "Ein Jahr nach der Brandkatastrophe in einer Bar im Schweizer Skiort Crans-Montana, bei der 41 Menschen starben, wurde der Opfer gedacht.",
+     "ueberschrift": "Lkw-Explosion in Manhattan",
+     "text": "Im New Yorker East Village explodierte ein Kastenwagen, acht Menschen wurden verletzt. Die Polizei sieht keine Hinweise auf eine Tat; Ursache war offenbar ein provisorischer Kocher.",
      "quellen": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709148.html"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street"
+      }
+     ]
+    },
+    {
+     "ueberschrift": "Frankreich: Explosion eines Silvesterfeuers",
+     "text": "In Montataire nördlich von Paris explodierte ein Freudenfeuer; Dutzende Menschen wurden verletzt, sechs davon schwer.",
+     "quellen": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/societe/article/2027/01/01/a-montataire-dans-l-oise-plus-de-vingt-blesses-dont-six-graves-apres-l-explosion-d-un-feu-de-joie-pour-le-reveillon-du-nouvel-an_6827278_3224.html"
       }
      ]
     }
@@ -520,13 +480,12 @@
   }
  ],
  "geschichte": {
-  "jahr": 1995,
-  "titel": "Die Welle, die es nicht geben durfte",
-  "text": "Neujahr 1995, mitten in einem Nordseesturm: Auf der Plattform Draupner E, rund 160 Kilometer vor der Südspitze Norwegens, tastet ein nach unten gerichteter Laser unablässig die Meeresoberfläche ab. Die Wellen sind bereits etwa zwölf Meter hoch. Dann, am Nachmittag, registriert das Gerät etwas, das es nach Lehrbuchwissen kaum geben dürfte: eine einzelne Welle, deren Kamm 18,5 Meter über dem Wasserspiegel liegt – vom Tal bis zur Spitze über 25 Meter. Sie war mehr als doppelt so hoch wie ihre Nachbarn.\n\nJahrhundertelang hatten Seeleute von plötzlich auftauchenden Wasserwänden erzählt. Die Wissenschaft hielt das meist für Seemannsgarn, denn die gängigen Wellenmodelle schlossen solche Riesen praktisch aus. Die Plattform selbst war auf eine Welle ausgelegt, die statistisch nur alle 10.000 Jahre vorkommt. Als die Fachleute die Daten sahen, hielten sie zunächst einen Messfehler für wahrscheinlich – doch andere Sensoren bestätigten den Wert. Die Plattform kam mit leichten Schäden davon.\n\nDie Draupner-Welle gilt als erster anerkannter wissenschaftlicher Beweis für Monsterwellen. Seither werden sie intensiv erforscht, Satellitenmessungen zeigten, dass sie häufiger sind als gedacht. Für den Bau von Schiffen und Offshore-Anlagen hat das bis heute Folgen.",
-  "bild": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Wea00800%2C1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "jahr": 1959,
+  "titel": "„Mechta“: Die Mondsonde, die ihr Ziel verfehlte – und zum ersten künstlichen Planeten wurde",
+  "text": "Am 2. Januar 1959 startete in Baikonur die sowjetische Sonde Lunik 1, eine 361 Kilogramm schwere Metallkugel. Ihr Auftrag: auf dem Mond einschlagen und dort Wimpel mit dem Sowjetwappen absetzen. Doch das Funksignal, das die Oberstufe abschalten sollte, kam zu spät. Die Rakete brannte zu lange, und die Sonde raste am 4. Januar in rund 6.000 Kilometern Abstand am Mond vorbei.\n\nAus dem Fehlschlag wurde ein Rekord. Lunik 1 war das erste von Menschen gebaute Objekt, das die Fluchtgeschwindigkeit erreichte und das Schwerefeld der Erde hinter sich ließ. Unterwegs setzte sie ein Kilogramm Natriumgas frei – ein künstlicher „Komet“, der über dem Indischen Ozean kurz am Himmel zu sehen war. Ihre Messgeräte erfassten erstmals direkt den Sonnenwind. Nach 62 Stunden waren die Batterien leer.\n\nSeitdem kreist die Sonde, von der Prawda „Mechta“ (Traum) getauft, zwischen Erde und Mars um die Sonne, in einer Umlaufzeit von rund 450 Tagen. Im Westen wurde der Erfolg zunächst bezweifelt, später anerkannt. Acht Monate danach traf Luna 2 tatsächlich den Mond – der Wettlauf ins All hatte eine neue Stufe erreicht.",
   "quelle": {
-   "name": "Wikipedia: Monsterwelle",
-   "url": "https://de.wikipedia.org/wiki/Monsterwelle"
+   "name": "Wikipedia: Raumsonde",
+   "url": "https://de.wikipedia.org/wiki/Raumsonde"
   }
  }
 }
